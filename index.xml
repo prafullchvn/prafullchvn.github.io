@@ -1,75 +1,468 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Welcome to Prafull's blog</title><link>http://prafullchvn.github.io/</link><description>Recent content on Welcome to Prafull's blog</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 09 Jun 2024 20:44:31 +0530</lastBuildDate><atom:link href="http://prafullchvn.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>Multi architecture management in Colima</title><link>http://prafullchvn.github.io/docker/multi-arch-build-using-colima/</link><pubDate>Sun, 09 Jun 2024 20:44:31 +0530</pubDate><guid>http://prafullchvn.github.io/docker/multi-arch-build-using-colima/</guid><description>Multi-profiles management One of the most exciting Colima features is instances management. To do so, Colima is using profiles.
-To create an instance with a profile name, add the -p flag to the command line. For example, colima start -p funny_profile will create a default instance withfunny_profileas profile name.colima start -p intel -a x86_64 -c 1will start an intel instance with 1 CPU using theintelname.
-You can retrieve your current profiles by running colima list.</description></item><item><title>Multi architecture management in Colima</title><link>http://prafullchvn.github.io/infrastructure-and-devops/building-arch64-images/</link><pubDate>Sun, 09 Jun 2024 20:44:31 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/building-arch64-images/</guid><description>Multi-profiles management One of the most exciting Colima features is instances management. To do so, Colima is using profiles.
-To create an instance with a profile name, add the -p flag to the command line. For example, colima start -p funny_profile will create a default instance withfunny_profileas profile name.colima start -p intel -a x86_64 -c 1will start an intel instance with 1 CPU using theintelname.
-You can retrieve your current profiles by running colima list.</description></item><item><title>Security concepts using springboot</title><link>http://prafullchvn.github.io/springboot/security_concepts_using_springboot/</link><pubDate>Tue, 02 Apr 2024 16:25:46 +0530</pubDate><guid>http://prafullchvn.github.io/springboot/security_concepts_using_springboot/</guid><description>Security Concepts using Spring Boot There are many ways to secure your application using spring boot. Some of the ways are as follows:
-Basic Authentication &amp;amp; Authorization OAuth2 JWT CORS &amp;amp; CSRF Basic Authentication &amp;amp; Authorization Basic Authentication is the simplest way to secure your application. It is based on the username and password. It is not recommended to use this in production as it is not secure. But it is good to use in development environment.</description></item><item><title>Springboot and Kafka</title><link>http://prafullchvn.github.io/springboot/springboot-and-kafka/</link><pubDate>Sat, 03 Feb 2024 08:33:43 +0530</pubDate><guid>http://prafullchvn.github.io/springboot/springboot-and-kafka/</guid><description>As part of this article, we will see how to integrate Kafka with Springboot. You should at least know basics of Springboot and Kafka concepts.
-Let&amp;rsquo;s start with what is kafka.
-Kafka is event streaming platform. It is used for building real-time data pipelines and streaming applications. It is horizontally scalable, fault-tolerant, and extremely fast. It is used for building real-time data pipelines and streaming applications. It is horizontally scalable, fault-tolerant, and extremely fast.</description></item><item><title>Docker Basics</title><link>http://prafullchvn.github.io/infrastructure-and-devops/docker-basics/</link><pubDate>Sun, 26 Feb 2023 17:19:46 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/docker-basics/</guid><description>Docker is prime examle of platform which provides containerisation. There are mainy instances through which we can implement the containers but docker is one of the most popular to do so.
-Docker architecture As you can see in picture, there are two main parts to the docker
-docker CLI docker server We launch container, check their logs using docker CLI which in turns contacts docker server. Docker server is where docker daemon is running.</description></item><item><title>Resource Acronyms in K8</title><link>http://prafullchvn.github.io/infrastructure-and-devops/resource-acronyms-in-k8/</link><pubDate>Fri, 24 Feb 2023 15:56:17 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/resource-acronyms-in-k8/</guid><description> acronym resource po pods svc services ns namespaces rs resplicaset dp deployments sts stateful set ds daemon set</description></item><item><title>K9s Shortcuts</title><link>http://prafullchvn.github.io/infrastructure-and-devops/k9s-shortcuts/</link><pubDate>Fri, 24 Feb 2023 15:29:34 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/k9s-shortcuts/</guid><description>Shortcuts Description Syntax To view all the resources of particular type :&amp;lt;reource-type&amp;gt; To search through resources /&amp;lt;regex&amp;gt; To view &amp;amp; switch all ctx :ctx To switch to antother context :ctx &amp;lt;ctx-name&amp;gt; To switch to antother context :ctx &amp;lt;ctx-name&amp;gt; To describe resource Press d To edit resource Press e To view logs resource Press l To view all namespaces :ns To delete resource ctrl + d To kill resource ctrl + k Toggel wide column ctrl + w To view resources in error mode ctrl + z To view resources in xray mode :xray &amp;lt;resource-type&amp;gt; &amp;lt;namespace&amp;gt;</description></item><item><title>Workspaces in Terraform</title><link>http://prafullchvn.github.io/infrastructure-and-devops/workspaces-in-terraform/</link><pubDate>Wed, 22 Feb 2023 16:17:28 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/workspaces-in-terraform/</guid><description>Workspaces in terraform gives us freedom to have same infrastructure for different environment with different values.
-You can interact with workspaces in terraform using following commands
-For help
-terraform workspace -h
-To view all workspaces
-terraform workspace show
-To select workspace
-terraform workspace select Using variables based on Environment resource &amp;#34;aws_instance&amp;#34; &amp;#34;myec2&amp;#34;{ ami = &amp;#34;something random&amp;#34; instance_type = lookup(var.instance_type,terraform.workspace) } variable &amp;#34;instance_type&amp;#34; { type = &amp;#34;map&amp;#34; default = { default = &amp;#39;t2.</description></item><item><title>Modules in Terraform</title><link>http://prafullchvn.github.io/infrastructure-and-devops/modules-in-terraform/</link><pubDate>Wed, 22 Feb 2023 08:34:41 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/modules-in-terraform/</guid><description>You can reuse the block of terraform configuration code used to create part of infrastructure instead of writing new one. This will initialise that module in your current project.
-Syntax -
-module &amp;#34;name-of-module&amp;#34; { source = &amp;#34;path/to/module&amp;#34; } While initialising project using terraform init this will download the module.
-Using the variables in module In order to make the module more flexible you can parameterise the values of configuration.
-Syntax -</description></item><item><title>Resource Dependencies in Terraform</title><link>http://prafullchvn.github.io/infrastructure-and-devops/implicit-and-explicit-dependency-in-terraform/</link><pubDate>Wed, 22 Feb 2023 08:33:07 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/implicit-and-explicit-dependency-in-terraform/</guid><description>Have you ever wondered how does Terraform knows the order in which to create the resources? When we provision the infra one resource might have depedency on other for e.g. if we have create some resource on azure we need to create resource group first for it and then create the resource under that resource group.
-Terraform uses this dependency information to determine the correct order in which to create the different resources.</description></item><item><title>Attributes and Output Values</title><link>http://prafullchvn.github.io/infrastructure-and-devops/attributes-and-output-values/</link><pubDate>Fri, 17 Feb 2023 08:57:30 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/attributes-and-output-values/</guid><description>TF have capabilities to output the values of resources once they are applied. You can do that using outout block. You can use the attributes that is being created to create other resources.
-E.g.
-resource &amp;#34;azurerm_resource_group&amp;#34; &amp;#34;example&amp;#34; { name = &amp;#34;example-resources&amp;#34; location = &amp;#34;West Europe&amp;#34; } resource &amp;#34;azurerm_dns_zone&amp;#34; &amp;#34;example&amp;#34; { name = &amp;#34;mydomain.com&amp;#34; resource_group_name = azurerm_resource_group.example.name } Here as you can see, first resource group is being created then inside that resource group a DNS zone is being created.</description></item><item><title>Desired State and Current State</title><link>http://prafullchvn.github.io/infrastructure-and-devops/desired-state-and-current-state/</link><pubDate>Fri, 17 Feb 2023 08:45:49 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/desired-state-and-current-state/</guid><description>Desired state One of the primary funciton of Terraform is to create real world resource that is described in Terraform Configuration file.
-Current state This is state of currently running resource.
-Terraform tries to match the desired state mensioned in TF configuration file. So if any property that is mensioned in TF state file is manually changed, TF will try to change it to match the desired state. Note: If some property that is not mensioned in TF configuration is changed then TF won&amp;rsquo;t try to change it because it is not configured in configuratio file.</description></item><item><title>Terraform State File</title><link>http://prafullchvn.github.io/infrastructure-and-devops/tf-state-file/</link><pubDate>Fri, 17 Feb 2023 08:32:10 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/tf-state-file/</guid><description>Terraform stores the state of real world resource created in file called terraform state file. Whenever trying to create the resource it terraform fetches cross checks it against state file. Before doing that it fetches the states from real world i.e. it refreshes the state. It contains the information about all the live resources. It contains all the informtion about the live running resource.</description></item><item><title>Authenticate With Gitlab in Tf</title><link>http://prafullchvn.github.io/infrastructure-and-devops/authenticate-with-gitlab-in-tf/</link><pubDate>Fri, 17 Feb 2023 08:23:58 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/authenticate-with-gitlab-in-tf/</guid><description>How to authenticate with gitlab for fetching module To authenticate with GitLab in Terraform and fetch a module from a GitLab repository, you can use a personal access token. Here are the general steps:
-Generate a personal access token: In GitLab, go to your user settings and generate a personal access token with the &amp;ldquo;api&amp;rdquo; scope. Take note of the token value, as you won&amp;rsquo;t be able to see it again.</description></item><item><title>Provider in Tf</title><link>http://prafullchvn.github.io/infrastructure-and-devops/provider-in-tf/</link><pubDate>Fri, 17 Feb 2023 08:19:09 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/provider-in-tf/</guid><description>TF Provider Plugins to interact with various cloud vendors. Available in TF registry Provider configuration It is generally stored in root directory of module.
-These configuration are global to all files.
-provider &amp;#34;name-of-provider&amp;#34; { # config required by provider lias = &amp;#34;some-alias&amp;#34; vaersion = &amp;#34;~&amp;gt;3.0&amp;#34; } These provider need to be declared in required_provider block of terraform block.
-terraform { required_providers { mycloud = { source = &amp;#34;mycorp/mycloud&amp;#34; version = &amp;#34;~&amp;gt;1.</description></item><item><title>Nodeport Service in K8</title><link>http://prafullchvn.github.io/infrastructure-and-devops/nodeport-service-in-k8/</link><pubDate>Wed, 08 Feb 2023 15:51:55 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/nodeport-service-in-k8/</guid><description>Here to demonstrate the use of nodeport service we will create some nginx pod and nodeport service to access it.
-Deployment file apiVersion: apps/v1 kind: Deployment metadata: name: nginx-deployment labels: app: nginx spec: replicas: 3 selector: matchLabels: app: testing template: metadata: labels: app: testing for: nodeport-svc spec: containers: - name: nginx image: nginx:1.14.2 ports: - containerPort: 80 Here we are creating 3 pods with nginx running inside of it. We have exposed port 80 of container.</description></item><item><title>Yaml in Kubernetes</title><link>http://prafullchvn.github.io/infrastructure-and-devops/yaml-in-kubernetes/</link><pubDate>Mon, 06 Feb 2023 15:43:13 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/yaml-in-kubernetes/</guid><description>Fields in kubernetes Example :
-apiVersion: v1 kind: Pod metadata: name: pod-demo labels: pod-name: yaml-in-k8-tutorial spec: containers: - name: nginx-container image: nginx apiVersion - String Depending on what type of resource you are trying to create apiVersion will change.
-Syntax Description POD v1 Service v1 Replica Set app/v1 Deployment app/v1 How to choose apiVersion if there are two options available:
-Latest Compatiblity Depedency kind - String It is type of resource that we are trying to create.</description></item><item><title>Codepush Setup for Android</title><link>http://prafullchvn.github.io/posts/codepush/</link><pubDate>Thu, 17 Nov 2022 10:50:21 +0530</pubDate><guid>http://prafullchvn.github.io/posts/codepush/</guid><description>Codepush is feature that allows to make changes in code on live application.
-Codepush is microsoft solution to update code. Only JS code (in case of React Native). Fastest way to apply quick changes Codepush supports React Native. In Case of react native, using codepush we can make changes in JS code only. Setting up Codepush
-In order to implement there are 4 broader steps.
-Create app on app center. Implement SDK in project.</description></item><item><title>Destraction Quote</title><link>http://prafullchvn.github.io/posts/destraction-quote/</link><pubDate>Tue, 25 Oct 2022 16:38:16 +0530</pubDate><guid>http://prafullchvn.github.io/posts/destraction-quote/</guid><description>Distaction at its core is just confusion about what matters.</description></item><item><title>Refactoring variable or keyword in Vscode</title><link>http://prafullchvn.github.io/posts/refactoring-var-name-in-vscode/</link><pubDate>Tue, 25 Oct 2022 12:38:08 +0530</pubDate><guid>http://prafullchvn.github.io/posts/refactoring-var-name-in-vscode/</guid><description>To refactor the variable name in particular file in vscode.
-Take cursor to the variable name and press f2 to change name. To see the priview where all the change will be applied press shift + f2.
-Refactoring something which is not the variable name
-Press command + shift + f2 Expanding the drop down you will get an option to replace. If you wanna skip some file, then you can hover over file and press cross in front of that file to skip that file from being changed.</description></item><item><title>Testing in React Native Project</title><link>http://prafullchvn.github.io/posts/testing-in-react-native-project/</link><pubDate>Fri, 21 Oct 2022 08:33:45 +0530</pubDate><guid>http://prafullchvn.github.io/posts/testing-in-react-native-project/</guid><description>Setup npm install --save-dev @testing-library/react-native --legacy-peer-deps Jest function Syntax -
-expecte(actual).______; // where _____ you can put building method to assert further Jest Api functions General functions expect(value).toEqual(someOtherValue); expect(value).toStrictEqual(someOtherValue); expect(value).toMatch(/someRegex/); expect(someObject).toMatchObject(subsetOfObject); expect(value).toBeTruth(); expect(value).toBeFalsy(); expect(value).toBeDefined(); expect(value).toBeUndefined(); expect(value).toBeNull(); expect(value).toBeNaN(); Based on assertion made expect.assertions(3); // ensures that 3 assertion have been made in test expect.hasAssertions(); // ensures that test have at least one assertion Asserting the array You can check whether array have particular value or not.</description></item><item><title>Altriusm Quote by Dalai Lama</title><link>http://prafullchvn.github.io/posts/altriusm-quote-by-dalai-lama/</link><pubDate>Thu, 20 Oct 2022 09:32:28 +0530</pubDate><guid>http://prafullchvn.github.io/posts/altriusm-quote-by-dalai-lama/</guid><description>“Idealistic as it may sound, altruism should be the driving force in business, not just competition and a desire for wealth.”
-&amp;ndash; Dalai Lama</description></item><item><title>Mistakes Done While Using Usestate Hook</title><link>http://prafullchvn.github.io/posts/mistakes-done-while-using-usestate-hook/</link><pubDate>Wed, 19 Oct 2022 16:56:43 +0530</pubDate><guid>http://prafullchvn.github.io/posts/mistakes-done-while-using-usestate-hook/</guid><description>Mistakes while using non primitve state Same reference problem When state is of non primitive type then comparison is done based on reference. So even if value is changed but reference is same then it won&amp;rsquo;t execute the render the component again. To avoid this create copy of the state the pass it to setter of state.
-To avoid this
-In case of object, you can create copy by using spread operator for unchanged part of state and then putting changed part to be merged with it.</description></item><item><title>Useeffect Hook in React</title><link>http://prafullchvn.github.io/posts/useeffect-hook-in-react/</link><pubDate>Wed, 19 Oct 2022 16:31:43 +0530</pubDate><guid>http://prafullchvn.github.io/posts/useeffect-hook-in-react/</guid><description>useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.
-Without dependency Following version of useEffect runs the callback each time the component that it is used in is rendered.
-Syntax -
-useEffect(() =&amp;gt; { /** * some code here */ }); With dependency Following version of useEffect is executed each time depedency is changes.</description></item><item><title>Problems while setting Up React Native developer environment</title><link>http://prafullchvn.github.io/posts/setting-up-react-native-env/</link><pubDate>Tue, 18 Oct 2022 18:21:01 +0530</pubDate><guid>http://prafullchvn.github.io/posts/setting-up-react-native-env/</guid><description>Build failed. Failed to execute the installDebug command in android. This problem happens mainly when your virtual device is running less on memory and is trying to install new build but failing because of insufficient storage.
-To solve this -
-Uninstall the previous build and try running build again. Wipe the data of virtual device You can do this by going to virtual device manager. Then Click vertical ellipsis symbol. Click on option to wipe data.</description></item><item><title>How to Know Worth of Something</title><link>http://prafullchvn.github.io/posts/how-to-know-worth-of-something/</link><pubDate>Sat, 10 Sep 2022 17:00:35 +0530</pubDate><guid>http://prafullchvn.github.io/posts/how-to-know-worth-of-something/</guid><description>Why something is there? Thinking about why something exist, what is need of that thing gives great insights into why something is needed.
-What would happen if somethign is there? This question tells about importance of that thing. What role does it play. Human nature is like it doesn&amp;rsquo;t know value of something until it is not there.</description></item><item><title>Interfaces in Java</title><link>http://prafullchvn.github.io/posts/interfaces-in-java/</link><pubDate>Wed, 07 Sep 2022 12:39:26 +0530</pubDate><guid>http://prafullchvn.github.io/posts/interfaces-in-java/</guid><description>In java, whenever you pass some value to some function, the type of value that you pass to that function defines the contract. As long as your the values satisfies the contract you are good to go.
-Interface is good example of it. Interaface can be created to enforce some contract.
-Let&amp;rsquo;s take example of payment using some payment instrument like credit card, debit card or net banking.
-What contract these all should satisfy so that amount can withdrawn from these.</description></item><item><title>Testing Java Code Using Junit</title><link>http://prafullchvn.github.io/posts/testing-java-code-using-junit/</link><pubDate>Sun, 04 Sep 2022 11:37:32 +0530</pubDate><guid>http://prafullchvn.github.io/posts/testing-java-code-using-junit/</guid><description>Conecpts Container
-A node in test tree that contains other tests or container
-Test
-A method in test tree that checks the assertion.
-Life Cycle methods
-Methods which are executed at particular moment of execution of tree node. Generall they are marked using @BeforeEach, @AfterEach, @BeforeAll and @AfterAll.
-Test Class
-Any top-level class, static member class or nested class that contains at least one method i.e. container. Test classes must not be abstract and must have a single constructor.</description></item><item><title>Separating Src and Class Files in Java</title><link>http://prafullchvn.github.io/posts/separating-src-and-class-files-in-java/</link><pubDate>Sat, 03 Sep 2022 15:54:33 +0530</pubDate><guid>http://prafullchvn.github.io/posts/separating-src-and-class-files-in-java/</guid><description>src directory It is directory where all the .java file are stored. Generally in structure which your package should follow.
-out directory It is directory where all the .class file are stored. It also follows structure of package.
-Example
-├── out │ └── com │ └── tw │ └── step │ └── graphics │ ├── Canvas.class │ ├── ShapesMain.class │ └── shapes │ ├── Circle.class │ └── Rectangle.class ├── shapes.jar └── src └── com └── tw └── step └── graphics ├── Canvas.</description></item><item><title>Jar Files in Java</title><link>http://prafullchvn.github.io/posts/jar-files-in-java/</link><pubDate>Sat, 03 Sep 2022 15:18:53 +0530</pubDate><guid>http://prafullchvn.github.io/posts/jar-files-in-java/</guid><description>JAR file (Java Archive) JAR file is used to bundle the software files. This makes it easier to send across the devices and run it without hussle.
-Syntax jar {ctxui}[vfmn0PMe] [jar-file] [manifest-file] [entry-point] [-C dir] files ... Options c : Create jar file. t : Print content of jar file. C : Change to specified directory. e : To indicate that entry point is mensioned in command. x : To extract the files from jar file.</description></item><item><title>Packages in Java</title><link>http://prafullchvn.github.io/posts/packages-in-java/</link><pubDate>Sat, 03 Sep 2022 11:27:21 +0530</pubDate><guid>http://prafullchvn.github.io/posts/packages-in-java/</guid><description>Package Package is group of related types.
-Types here mean
-classes interfaces E.g. java.lang is package with basec classes of java, java.io is package with reading and writing classes
-Creating package First, you have to decide on package name. You have to mension package name in each file which is to be included in that package.
-package com.example.className; It must be first line of file. Each file can belong to only one package which means we can&amp;rsquo;t write above line more than once in file.</description></item><item><title>Debugging in Chrome</title><link>http://prafullchvn.github.io/posts/debugging-in-chrome/</link><pubDate>Thu, 01 Sep 2022 18:38:52 +0530</pubDate><guid>http://prafullchvn.github.io/posts/debugging-in-chrome/</guid><description>How to debug in chrome? Most obvious answer will be console.log. But writing console.log all over the places can get messy.
-But there are some easy ways to do that.
-Live Expression Open DevTools &amp;gt; Go to console tab &amp;gt; click on eye like symbol
-Type expressin that you wanna watch. This expression will be maintained for all the site you visit. Instead of flooding your console it will show the live value.</description></item><item><title>Isolation Property</title><link>http://prafullchvn.github.io/posts/isolation-property/</link><pubDate>Thu, 01 Sep 2022 17:48:22 +0530</pubDate><guid>http://prafullchvn.github.io/posts/isolation-property/</guid><description>z-index Z index is used to push the element to behind some other element on HTML page.
-Syntax :
-z-index: &amp;lt;number&amp;gt;; But z-index by default pushed it to the back of element with respect to whole document.
-But sometime this is not case. We want to push the element to back in particular group of elements and not with respect to document elements.
-So in that case you can use isolation property on parent element to isolate it from other element in document and then you can put z-index on it.</description></item><item><title>First Post</title><link>http://prafullchvn.github.io/posts/first-post/</link><pubDate>Sat, 27 Aug 2022 17:21:38 +0530</pubDate><guid>http://prafullchvn.github.io/posts/first-post/</guid><description>My favorite quote It is always impossible until it is done. - Nelson Mandela</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Welcome to Prafull's blog</title><link>http://prafullchvn.github.io/</link><description>Recent content on Welcome to Prafull's blog</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sun, 09 Jun 2024 20:44:31 +0530</lastBuildDate><atom:link href="http://prafullchvn.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>Multi architecture management in Colima</title><link>http://prafullchvn.github.io/docker/multi-arch-build-using-colima/</link><pubDate>Sun, 09 Jun 2024 20:44:31 +0530</pubDate><guid>http://prafullchvn.github.io/docker/multi-arch-build-using-colima/</guid><description>&lt;h3 id="multi-profiles-management"&gt;Multi-profiles management&lt;/h3&gt;
+&lt;p&gt;One of the most exciting Colima features is instances management. To do so, Colima is using profiles.&lt;/p&gt;
+&lt;p&gt;To create an instance with a profile name, add the &lt;code&gt;-p&lt;/code&gt; flag to the command line. For example, &lt;code&gt;colima start -p funny_profile&lt;/code&gt; will create a default instance with&lt;code&gt;funny_profile&lt;/code&gt;as profile name.&lt;code&gt;colima start -p intel -a x86_64 -c 1&lt;/code&gt;will start an intel instance with 1 CPU using the&lt;code&gt;intel&lt;/code&gt;name.&lt;/p&gt;
+&lt;p&gt;You can retrieve your current profiles by running &lt;code&gt;colima list&lt;/code&gt;.&lt;/p&gt;</description></item><item><title>Multi architecture management in Colima</title><link>http://prafullchvn.github.io/infrastructure-and-devops/building-arch64-images/</link><pubDate>Sun, 09 Jun 2024 20:44:31 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/building-arch64-images/</guid><description>&lt;h3 id="multi-profiles-management"&gt;Multi-profiles management&lt;/h3&gt;
+&lt;p&gt;One of the most exciting Colima features is instances management. To do so, Colima is using profiles.&lt;/p&gt;
+&lt;p&gt;To create an instance with a profile name, add the &lt;code&gt;-p&lt;/code&gt; flag to the command line. For example, &lt;code&gt;colima start -p funny_profile&lt;/code&gt; will create a default instance with&lt;code&gt;funny_profile&lt;/code&gt;as profile name.&lt;code&gt;colima start -p intel -a x86_64 -c 1&lt;/code&gt;will start an intel instance with 1 CPU using the&lt;code&gt;intel&lt;/code&gt;name.&lt;/p&gt;
+&lt;p&gt;You can retrieve your current profiles by running &lt;code&gt;colima list&lt;/code&gt;.&lt;/p&gt;</description></item><item><title>Security concepts using springboot</title><link>http://prafullchvn.github.io/springboot/security_concepts_using_springboot/</link><pubDate>Tue, 02 Apr 2024 16:25:46 +0530</pubDate><guid>http://prafullchvn.github.io/springboot/security_concepts_using_springboot/</guid><description>&lt;h1 id="security-concepts-using-spring-boot"&gt;Security Concepts using Spring Boot&lt;/h1&gt;
+&lt;p&gt;There are many ways to secure your application using spring boot. Some of the ways are as follows:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Basic Authentication &amp;amp; Authorization&lt;/li&gt;
+&lt;li&gt;OAuth2&lt;/li&gt;
+&lt;li&gt;JWT&lt;/li&gt;
+&lt;li&gt;CORS &amp;amp; CSRF&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="basic-authentication--authorization"&gt;Basic Authentication &amp;amp; Authorization&lt;/h2&gt;
+&lt;p&gt;Basic Authentication is the simplest way to secure your application. It is based on the username and password. It is not recommended to use this in production as it is not secure. But it is good to use in development environment.&lt;/p&gt;</description></item><item><title>Springboot and Kafka</title><link>http://prafullchvn.github.io/springboot/springboot-and-kafka/</link><pubDate>Sat, 03 Feb 2024 08:33:43 +0530</pubDate><guid>http://prafullchvn.github.io/springboot/springboot-and-kafka/</guid><description>&lt;p&gt;As part of this article, we will see how to integrate Kafka with Springboot. You should at least know basics of Springboot and Kafka concepts.&lt;/p&gt;
+&lt;p&gt;Let&amp;rsquo;s start with what is kafka.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Kafka is event streaming platform. It is used for building real-time data pipelines and streaming applications. It is horizontally scalable, fault-tolerant, and extremely fast. It is used for building real-time data pipelines and streaming applications. It is horizontally scalable, fault-tolerant, and extremely fast.&lt;/p&gt;
+&lt;/blockquote&gt;</description></item><item><title>Docker Basics</title><link>http://prafullchvn.github.io/infrastructure-and-devops/docker-basics/</link><pubDate>Sun, 26 Feb 2023 17:19:46 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/docker-basics/</guid><description>&lt;p&gt;Docker is prime examle of platform which provides containerisation. There are mainy instances through which we can implement the containers but docker is one of the most popular to do so.&lt;/p&gt;
+&lt;h1 id="docker-architecture"&gt;Docker architecture&lt;/h1&gt;
+&lt;p&gt;&lt;img alt="Docker architecture" loading="lazy" src="https://www.oreilly.com/api/v2/epubs/9781788992329/files/assets/7310b2e5-4a3d-4ee4-ad85-ee534de55540.png"&gt;&lt;/p&gt;
+&lt;p&gt;As you can see in picture, there are two main parts to the docker&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;docker CLI&lt;/li&gt;
+&lt;li&gt;docker server&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;We launch container, check their logs using docker CLI which in turns contacts docker server. Docker server is where docker daemon is running. Docker server is container runtime which runs all the container on top of it.&lt;/p&gt;</description></item><item><title>Resource Acronyms in K8</title><link>http://prafullchvn.github.io/infrastructure-and-devops/resource-acronyms-in-k8/</link><pubDate>Fri, 24 Feb 2023 15:56:17 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/resource-acronyms-in-k8/</guid><description>&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;acronym&lt;/th&gt;
+&lt;th&gt;resource&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;po&lt;/td&gt;
+&lt;td&gt;pods&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;svc&lt;/td&gt;
+&lt;td&gt;services&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;ns&lt;/td&gt;
+&lt;td&gt;namespaces&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;rs&lt;/td&gt;
+&lt;td&gt;resplicaset&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;dp&lt;/td&gt;
+&lt;td&gt;deployments&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;sts&lt;/td&gt;
+&lt;td&gt;stateful set&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;ds&lt;/td&gt;
+&lt;td&gt;daemon set&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;</description></item><item><title>K9s Shortcuts</title><link>http://prafullchvn.github.io/infrastructure-and-devops/k9s-shortcuts/</link><pubDate>Fri, 24 Feb 2023 15:29:34 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/k9s-shortcuts/</guid><description>&lt;h1 id="shortcuts"&gt;Shortcuts&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Description&lt;/th&gt;
+&lt;th&gt;Syntax&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;To view all the resources of particular type&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;:&amp;lt;reource-type&amp;gt;&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;To search through resources&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;/&amp;lt;regex&amp;gt;&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;To view &amp;amp; switch all ctx&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;:ctx&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;To switch to antother context&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;:ctx &amp;lt;ctx-name&amp;gt;&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;To switch to antother context&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;:ctx &amp;lt;ctx-name&amp;gt;&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;To describe resource&lt;/td&gt;
+&lt;td&gt;Press &lt;code&gt;d&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;To edit resource&lt;/td&gt;
+&lt;td&gt;Press &lt;code&gt;e&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;To view logs resource&lt;/td&gt;
+&lt;td&gt;Press &lt;code&gt;l&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;To view all namespaces&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;:ns&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;To delete resource&lt;/td&gt;
+&lt;td&gt;ctrl + &lt;code&gt;d&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;To kill resource&lt;/td&gt;
+&lt;td&gt;ctrl + &lt;code&gt;k&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Toggel wide column&lt;/td&gt;
+&lt;td&gt;ctrl + &lt;code&gt;w&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;To view resources in error mode&lt;/td&gt;
+&lt;td&gt;ctrl + &lt;code&gt;z&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;To view resources in xray mode&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;:xray &amp;lt;resource-type&amp;gt; &amp;lt;namespace&amp;gt;&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;</description></item><item><title>Workspaces in Terraform</title><link>http://prafullchvn.github.io/infrastructure-and-devops/workspaces-in-terraform/</link><pubDate>Wed, 22 Feb 2023 16:17:28 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/workspaces-in-terraform/</guid><description>&lt;p&gt;Workspaces in terraform gives us freedom to have same infrastructure for different environment with different values.&lt;/p&gt;
+&lt;p&gt;You can interact with workspaces in terraform using following commands&lt;/p&gt;
+&lt;p&gt;For help&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;terraform workspace -h&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;To view all workspaces&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;terraform workspace show&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;To select workspace&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;terraform workspace select &lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id="using-variables-based-on-environment"&gt;Using variables based on Environment&lt;/h1&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;resource &amp;#34;aws_instance&amp;#34; &amp;#34;myec2&amp;#34;{
+ami = &amp;#34;something random&amp;#34;
+instance_type = lookup(var.instance_type,terraform.workspace)
+}
+variable &amp;#34;instance_type&amp;#34; {
+type = &amp;#34;map&amp;#34;
+default = {
+default = &amp;#39;t2.nano&amp;#39;
+dev = &amp;#39;t2.micro&amp;#39;
+prd = &amp;#39;t2.large&amp;#39;
+}
+}
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Here instance_type is selected based on workspace which is currently active. In order to select that we are using lookup function. For more on lookup function refer to link given in reference. Using the workspacesk creates different tfstate files which are stored in directory &lt;code&gt;terraform.tfstate.d&lt;/code&gt; inside that separate directory for each environment.&lt;/p&gt;</description></item><item><title>Modules in Terraform</title><link>http://prafullchvn.github.io/infrastructure-and-devops/modules-in-terraform/</link><pubDate>Wed, 22 Feb 2023 08:34:41 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/modules-in-terraform/</guid><description>&lt;p&gt;You can reuse the block of terraform configuration code used to create part of infrastructure instead of writing new one. This will initialise that module in your current project.&lt;/p&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;module &amp;#34;name-of-module&amp;#34; {
+source = &amp;#34;path/to/module&amp;#34;
+}
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;While initialising project using &lt;code&gt;terraform init&lt;/code&gt; this will download the module.&lt;/p&gt;
+&lt;h1 id="using-the-variables-in-module"&gt;Using the variables in module&lt;/h1&gt;
+&lt;p&gt;In order to make the module more flexible you can parameterise the values of configuration.&lt;/p&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;module &amp;#34;name-of-module&amp;#34; {
+source = &amp;#34;path/to/module&amp;#34;
+parameter = var.var_name_used_in_module
+}
+&lt;/code&gt;&lt;/pre&gt;&lt;h1 id="using-locals-in-module"&gt;Using locals in module&lt;/h1&gt;
+&lt;p&gt;Sometimes we want to take advantage of using varibles in module but don&amp;rsquo;t want user to override the changes. In such case we can make use of local variables. Disadvantage with above method is that user is able to override the variable.&lt;/p&gt;</description></item><item><title>Resource Dependencies in Terraform</title><link>http://prafullchvn.github.io/infrastructure-and-devops/implicit-and-explicit-dependency-in-terraform/</link><pubDate>Wed, 22 Feb 2023 08:33:07 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/implicit-and-explicit-dependency-in-terraform/</guid><description>&lt;p&gt;Have you ever wondered how does Terraform knows the order in which to create the resources? When we provision the infra one resource might have depedency on other for e.g. if we have create some resource on azure we need to create resource group first for it and then create the resource under that resource group.&lt;/p&gt;
+&lt;p&gt;Terraform uses this dependency information to determine the correct order in which to create the different resources. To do so, it creates a dependency graph of all of the resources defined by the configuration&lt;/p&gt;</description></item><item><title>Attributes and Output Values</title><link>http://prafullchvn.github.io/infrastructure-and-devops/attributes-and-output-values/</link><pubDate>Fri, 17 Feb 2023 08:57:30 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/attributes-and-output-values/</guid><description>&lt;p&gt;TF have capabilities to output the values of resources once they are applied. You can do that using &lt;code&gt;outout&lt;/code&gt; block. You can use the attributes that is being created to create other resources.&lt;/p&gt;
+&lt;p&gt;E.g.&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;resource &amp;#34;azurerm_resource_group&amp;#34; &amp;#34;example&amp;#34; {
+name = &amp;#34;example-resources&amp;#34;
+location = &amp;#34;West Europe&amp;#34;
+}
+resource &amp;#34;azurerm_dns_zone&amp;#34; &amp;#34;example&amp;#34; {
+name = &amp;#34;mydomain.com&amp;#34;
+resource_group_name = azurerm_resource_group.example.name
+}
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Here as you can see, first resource group is being created then inside that resource group a DNS zone is being created. Resource group is mensioned by &lt;code&gt;&amp;lt;resource_type&amp;gt;.&amp;lt;resource_name&amp;gt;.&amp;lt;property&amp;gt;&lt;/code&gt;. You can see what all property are accessible to output block in it&amp;rsquo;s documentation.&lt;/p&gt;</description></item><item><title>Desired State and Current State</title><link>http://prafullchvn.github.io/infrastructure-and-devops/desired-state-and-current-state/</link><pubDate>Fri, 17 Feb 2023 08:45:49 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/desired-state-and-current-state/</guid><description>&lt;h1 id="desired-state"&gt;Desired state&lt;/h1&gt;
+&lt;p&gt;One of the primary funciton of Terraform is to create real world resource that is described in Terraform Configuration file.&lt;/p&gt;
+&lt;h1 id="current-state"&gt;Current state&lt;/h1&gt;
+&lt;p&gt;This is state of currently running resource.&lt;/p&gt;
+&lt;p&gt;Terraform tries to match the desired state mensioned in TF configuration file. So if any property that is mensioned in TF state file is manually changed, TF will try to change it to match the desired state. Note: &lt;em&gt;If some property that is not mensioned in TF configuration is changed then TF won&amp;rsquo;t try to change it because it is not configured in configuratio file.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Terraform State File</title><link>http://prafullchvn.github.io/infrastructure-and-devops/tf-state-file/</link><pubDate>Fri, 17 Feb 2023 08:32:10 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/tf-state-file/</guid><description>&lt;p&gt;Terraform stores the state of real world resource created in file called terraform state file.
+Whenever trying to create the resource it terraform fetches cross checks it against state file. Before doing that it fetches the states from real world i.e. it refreshes the state. It contains the information about all the live resources. It contains all the informtion about the live running resource.&lt;/p&gt;</description></item><item><title>Authenticate With Gitlab in Tf</title><link>http://prafullchvn.github.io/infrastructure-and-devops/authenticate-with-gitlab-in-tf/</link><pubDate>Fri, 17 Feb 2023 08:23:58 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/authenticate-with-gitlab-in-tf/</guid><description>&lt;h1 id="how-to-authenticate-with-gitlab-for-fetching-module"&gt;How to authenticate with gitlab for fetching module&lt;/h1&gt;
+&lt;p&gt;To authenticate with GitLab in Terraform and fetch a module from a GitLab repository, you can use a personal access token. Here are the general steps:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Generate a personal access token: In GitLab, go to your user settings and generate a personal access token with the &amp;ldquo;api&amp;rdquo; scope. Take note of the token value, as you won&amp;rsquo;t be able to see it again.&lt;/li&gt;
+&lt;li&gt;Set the GitLab access token as an environment variable: In the shell or environment where you will run Terraform, set the &lt;strong&gt;&lt;code&gt;TF_CLI_CONFIG_FILE&lt;/code&gt;&lt;/strong&gt; environment variable to point to a file where you will store the Terraform configuration. Then add the GitLab access token as a variable to the &lt;strong&gt;&lt;code&gt;credentials&lt;/code&gt;&lt;/strong&gt; section of this file. For example, if you are using the Bash shell:&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;bashCopy code
+export TF_CLI_CONFIG_FILE=&amp;#34;$HOME/.terraformrc&amp;#34;
+echo &amp;#39;credentials &amp;#34;gitlab.com&amp;#34; {
+token = &amp;#34;&amp;lt;your-personal-access-token&amp;gt;&amp;#34;
+}&amp;#39; &amp;gt;&amp;gt; &amp;#34;$TF_CLI_CONFIG_FILE&amp;#34;
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;This will create a &lt;strong&gt;&lt;code&gt;~/.terraformrc&lt;/code&gt;&lt;/strong&gt; file with the GitLab personal access token.&lt;/p&gt;</description></item><item><title>Provider in Tf</title><link>http://prafullchvn.github.io/infrastructure-and-devops/provider-in-tf/</link><pubDate>Fri, 17 Feb 2023 08:19:09 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/provider-in-tf/</guid><description>&lt;h1 id="tf-provider"&gt;TF Provider&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;Plugins to interact with various cloud vendors.&lt;/li&gt;
+&lt;li&gt;Available in TF registry&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id="provider-configuration"&gt;Provider configuration&lt;/h1&gt;
+&lt;p&gt;It is generally stored in root directory of module.&lt;/p&gt;
+&lt;p&gt;These configuration are global to all files.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-yaml" data-lang="yaml"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#ae81ff"&gt;provider &amp;#34;name-of-provider&amp;#34; {&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#75715e"&gt;# config required by provider&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#ae81ff"&gt;lias = &amp;#34;some-alias&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#ae81ff"&gt;vaersion = &amp;#34;~&amp;gt;3.0&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;These provider need to be declared in &lt;code&gt;required_provider&lt;/code&gt; block of &lt;code&gt;terraform&lt;/code&gt; block.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-yaml" data-lang="yaml"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#ae81ff"&gt;terraform {&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#ae81ff"&gt;required_providers {&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#ae81ff"&gt;mycloud = {&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#ae81ff"&gt;source = &amp;#34;mycorp/mycloud&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#ae81ff"&gt;version = &amp;#34;~&amp;gt;1.0&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Here mycloud is local name that can be used to refer within module.&lt;/p&gt;</description></item><item><title>Nodeport Service in K8</title><link>http://prafullchvn.github.io/infrastructure-and-devops/nodeport-service-in-k8/</link><pubDate>Wed, 08 Feb 2023 15:51:55 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/nodeport-service-in-k8/</guid><description>&lt;p&gt;Here to demonstrate the use of nodeport service we will create some nginx pod and nodeport service to access it.&lt;/p&gt;
+&lt;h1 id="deployment-file"&gt;Deployment file&lt;/h1&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-yml" data-lang="yml"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;apiVersion&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;apps/v1&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;kind&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;Deployment&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;metadata&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;name&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;nginx-deployment&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;labels&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;app&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;nginx&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;spec&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;replicas&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;3&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;selector&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;matchLabels&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;app&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;testing&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;template&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;metadata&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;labels&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;app&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;testing&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;for&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;nodeport-svc&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;spec&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;containers&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; - &lt;span style="color:#f92672"&gt;name&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;nginx&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;image&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;nginx:1.14.2&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;ports&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; - &lt;span style="color:#f92672"&gt;containerPort&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;80&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Here we are creating 3 pods with nginx running inside of it. We have exposed port 80 of container.
+Nginx service runs by default on port 80 hence port 80.&lt;/p&gt;</description></item><item><title>Yaml in Kubernetes</title><link>http://prafullchvn.github.io/infrastructure-and-devops/yaml-in-kubernetes/</link><pubDate>Mon, 06 Feb 2023 15:43:13 +0530</pubDate><guid>http://prafullchvn.github.io/infrastructure-and-devops/yaml-in-kubernetes/</guid><description>&lt;h1 id="fields-in-kubernetes"&gt;Fields in kubernetes&lt;/h1&gt;
+&lt;p&gt;Example :&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-yml" data-lang="yml"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;apiVersion&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;v1&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;kind&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;Pod&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;metadata&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;name&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;pod-demo&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;labels&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;pod-name&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;yaml-in-k8-tutorial&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;spec&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;containers&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; - &lt;span style="color:#f92672"&gt;name&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;nginx-container&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;image&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;nginx&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="apiversion---string"&gt;&lt;code&gt;apiVersion&lt;/code&gt; - String&lt;/h2&gt;
+&lt;p&gt;Depending on what type of resource you are trying to create apiVersion will change.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Syntax&lt;/th&gt;
+&lt;th&gt;Description&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;POD&lt;/td&gt;
+&lt;td&gt;v1&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Service&lt;/td&gt;
+&lt;td&gt;v1&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Replica Set&lt;/td&gt;
+&lt;td&gt;app/v1&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Deployment&lt;/td&gt;
+&lt;td&gt;app/v1&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;How to choose apiVersion if there are two options available:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Latest&lt;/li&gt;
+&lt;li&gt;Compatiblity&lt;/li&gt;
+&lt;li&gt;Depedency&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="kind---string"&gt;&lt;code&gt;kind&lt;/code&gt; - String&lt;/h2&gt;
+&lt;p&gt;It is type of resource that we are trying to create. It can be replica set, deployment, service, job etc.&lt;/p&gt;</description></item><item><title>Codepush Setup for Android</title><link>http://prafullchvn.github.io/posts/codepush/</link><pubDate>Thu, 17 Nov 2022 10:50:21 +0530</pubDate><guid>http://prafullchvn.github.io/posts/codepush/</guid><description>&lt;p&gt;Codepush is feature that allows to make changes in code on live application.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Codepush is microsoft solution to update code.&lt;/li&gt;
+&lt;li&gt;Only JS code (in case of React Native).&lt;/li&gt;
+&lt;li&gt;Fastest way to apply quick changes&lt;/li&gt;
+&lt;li&gt;Codepush supports React Native.&lt;/li&gt;
+&lt;li&gt;In Case of react native, using codepush we can make changes in JS code only.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img loading="lazy" src="http://prafullchvn.github.io/images/codepush-setup/codepush.jpeg"&gt;&lt;/p&gt;
+&lt;p&gt;Setting up Codepush&lt;/p&gt;
+&lt;p&gt;In order to implement there are 4 broader steps.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Create app on app center.&lt;/li&gt;
+&lt;li&gt;Implement SDK in project.&lt;/li&gt;
+&lt;li&gt;Uploading changes to app center.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Before diving deeper in installation, you need react-native version 69 or lower for codepush to work.&lt;/p&gt;</description></item><item><title>Destraction Quote</title><link>http://prafullchvn.github.io/posts/destraction-quote/</link><pubDate>Tue, 25 Oct 2022 16:38:16 +0530</pubDate><guid>http://prafullchvn.github.io/posts/destraction-quote/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;Distaction at its core is just confusion about what matters.&lt;/p&gt;
+&lt;/blockquote&gt;</description></item><item><title>Refactoring variable or keyword in Vscode</title><link>http://prafullchvn.github.io/posts/refactoring-var-name-in-vscode/</link><pubDate>Tue, 25 Oct 2022 12:38:08 +0530</pubDate><guid>http://prafullchvn.github.io/posts/refactoring-var-name-in-vscode/</guid><description>&lt;p&gt;To refactor the variable name in particular file in vscode.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Take cursor to the variable name and press f2 to change name.
+To see the priview where all the change will be applied press shift + f2.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Refactoring something which is not the variable name&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Press command + shift + f2&lt;/li&gt;
+&lt;li&gt;Expanding the drop down you will get an option to replace.&lt;/li&gt;
+&lt;li&gt;If you wanna skip some file, then you can hover over file and press cross in front of that file to skip that file from being changed.&lt;/li&gt;
+&lt;li&gt;Here you get optin to change selective file by hovering over search results.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>Testing in React Native Project</title><link>http://prafullchvn.github.io/posts/testing-in-react-native-project/</link><pubDate>Fri, 21 Oct 2022 08:33:45 +0530</pubDate><guid>http://prafullchvn.github.io/posts/testing-in-react-native-project/</guid><description>&lt;h1 id="setup"&gt;Setup&lt;/h1&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-sh" data-lang="sh"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;npm install --save-dev @testing-library/react-native --legacy-peer-deps
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id="jest-function"&gt;Jest function&lt;/h1&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-js" data-lang="js"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expecte&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;actual&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;______&lt;/span&gt;; &lt;span style="color:#75715e"&gt;// where _____ you can put building method to assert further
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="jest-api-functions"&gt;Jest Api functions&lt;/h2&gt;
+&lt;h3 id="general-functions"&gt;General functions&lt;/h3&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-js" data-lang="js"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toEqual&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;someOtherValue&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toStrictEqual&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;someOtherValue&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toMatch&lt;/span&gt;(&lt;span style="color:#e6db74"&gt;/someRegex/&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;someObject&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toMatchObject&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;subsetOfObject&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toBeTruth&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toBeFalsy&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toBeDefined&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toBeUndefined&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toBeNull&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toBeNaN&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="based-on-assertion-made"&gt;Based on assertion made&lt;/h3&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-js" data-lang="js"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;assertions&lt;/span&gt;(&lt;span style="color:#ae81ff"&gt;3&lt;/span&gt;); &lt;span style="color:#75715e"&gt;// ensures that 3 assertion have been made in test
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;hasAssertions&lt;/span&gt;(); &lt;span style="color:#75715e"&gt;// ensures that test have at least one assertion
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="asserting-the-array"&gt;Asserting the array&lt;/h3&gt;
+&lt;p&gt;You can check whether array have particular value or not.&lt;/p&gt;</description></item><item><title>Altriusm Quote by Dalai Lama</title><link>http://prafullchvn.github.io/posts/altriusm-quote-by-dalai-lama/</link><pubDate>Thu, 20 Oct 2022 09:32:28 +0530</pubDate><guid>http://prafullchvn.github.io/posts/altriusm-quote-by-dalai-lama/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;“Idealistic as it may sound, altruism should be the driving force in business, not just competition and a desire for wealth.”&lt;/p&gt;
+&lt;p&gt;&amp;ndash; &lt;!-- raw HTML omitted --&gt;Dalai Lama&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description></item><item><title>Mistakes Done While Using Usestate Hook</title><link>http://prafullchvn.github.io/posts/mistakes-done-while-using-usestate-hook/</link><pubDate>Wed, 19 Oct 2022 16:56:43 +0530</pubDate><guid>http://prafullchvn.github.io/posts/mistakes-done-while-using-usestate-hook/</guid><description>&lt;h1 id="mistakes-while-using-non-primitve-state"&gt;Mistakes while using non primitve state&lt;/h1&gt;
+&lt;h2 id="same-reference-problem"&gt;Same reference problem&lt;/h2&gt;
+&lt;p&gt;When state is of non primitive type then comparison is done based on reference. So even if value is changed but reference is same then it won&amp;rsquo;t execute the render the component again. To avoid this create copy of the state the pass it to setter of state.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;To avoid this&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;In case of object, you can create copy by using spread operator for unchanged part of state and then putting changed part to be merged with it.&lt;/li&gt;
+&lt;li&gt;In case of array, you can spread elements using spread operator or use slice function to create copy.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="different-reference-but-same-values"&gt;Different reference but same values&lt;/h2&gt;
+&lt;p&gt;When values of object is same but reference is changed even then it will execute callback again.&lt;/p&gt;</description></item><item><title>Useeffect Hook in React</title><link>http://prafullchvn.github.io/posts/useeffect-hook-in-react/</link><pubDate>Wed, 19 Oct 2022 16:31:43 +0530</pubDate><guid>http://prafullchvn.github.io/posts/useeffect-hook-in-react/</guid><description>&lt;p&gt;useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.&lt;/p&gt;
+&lt;h1 id="without-dependency"&gt;Without dependency&lt;/h1&gt;
+&lt;p&gt;Following version of useEffect runs the callback each time the component that it is used in is rendered.&lt;/p&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-js" data-lang="js"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;useEffect&lt;/span&gt;(() =&amp;gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#75715e"&gt;/**
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt; * some code here
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt; */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;});
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id="with-dependency"&gt;With dependency&lt;/h1&gt;
+&lt;p&gt;Following version of useEffect is executed each time depedency is changes. Dependency are passed as second argument to useEffect hook in form of array.&lt;/p&gt;</description></item><item><title>Problems while setting Up React Native developer environment</title><link>http://prafullchvn.github.io/posts/setting-up-react-native-env/</link><pubDate>Tue, 18 Oct 2022 18:21:01 +0530</pubDate><guid>http://prafullchvn.github.io/posts/setting-up-react-native-env/</guid><description>&lt;h1 id="build-failed-failed-to-execute-the-installdebug-command-in-android"&gt;Build failed. Failed to execute the installDebug command in android.&lt;/h1&gt;
+&lt;p&gt;This problem happens mainly when your virtual device is running less on memory and is trying to install new build but failing because of insufficient storage.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;To solve this -&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Uninstall the previous build and try running build again.&lt;/li&gt;
+&lt;li&gt;Wipe the data of virtual device
+&lt;ol&gt;
+&lt;li&gt;You can do this by going to virtual device manager.&lt;/li&gt;
+&lt;li&gt;Then Click vertical ellipsis symbol.&lt;/li&gt;
+&lt;li&gt;Click on option to wipe data.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;If above steps doesn&amp;rsquo;t work then re-create the virtual device.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;To avoid this problem -&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>How to Know Worth of Something</title><link>http://prafullchvn.github.io/posts/how-to-know-worth-of-something/</link><pubDate>Sat, 10 Sep 2022 17:00:35 +0530</pubDate><guid>http://prafullchvn.github.io/posts/how-to-know-worth-of-something/</guid><description>&lt;h1 id="why-something-is-there"&gt;Why something is there?&lt;/h1&gt;
+&lt;p&gt;Thinking about why something exist, what is need of that thing gives great insights into why something is needed.&lt;/p&gt;
+&lt;h1 id="what-would-happen-if-somethign-is-there"&gt;What would happen if somethign is there?&lt;/h1&gt;
+&lt;p&gt;This question tells about importance of that thing. What role does it play. Human nature is like it doesn&amp;rsquo;t know value of something until it is not there.&lt;/p&gt;</description></item><item><title>Interfaces in Java</title><link>http://prafullchvn.github.io/posts/interfaces-in-java/</link><pubDate>Wed, 07 Sep 2022 12:39:26 +0530</pubDate><guid>http://prafullchvn.github.io/posts/interfaces-in-java/</guid><description>&lt;p&gt;In java, whenever you pass some value to some function, the type of value that you pass to that function defines the contract. As long as your the values satisfies the contract you are good to go.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;Interface&lt;/code&gt; is good example of it. Interaface can be created to enforce some contract.&lt;/p&gt;
+&lt;p&gt;Let&amp;rsquo;s take example of payment using some payment instrument like credit card, debit card or net banking.&lt;/p&gt;
+&lt;p&gt;What contract these all should satisfy so that amount can withdrawn from these. It can be that amount should be debitable. As long as all these satisfy debitable contract they can be used for withdrawing money.&lt;/p&gt;</description></item><item><title>Testing Java Code Using Junit</title><link>http://prafullchvn.github.io/posts/testing-java-code-using-junit/</link><pubDate>Sun, 04 Sep 2022 11:37:32 +0530</pubDate><guid>http://prafullchvn.github.io/posts/testing-java-code-using-junit/</guid><description>&lt;h2 id="conecpts"&gt;Conecpts&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Container&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A node in test tree that contains other tests or container&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Test&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A method in test tree that checks the assertion.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Life Cycle methods&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Methods which are executed at particular moment of execution of tree node. Generall they are marked using &lt;code&gt;@BeforeEach&lt;/code&gt;, &lt;code&gt;@AfterEach&lt;/code&gt;, &lt;code&gt;@BeforeAll&lt;/code&gt; and &lt;code&gt;@AfterAll&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Test Class&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Any top-level class, static member class or nested class that contains at least one method i.e. container. Test classes must not be abstract and must have a single constructor.&lt;/p&gt;</description></item><item><title>Separating Src and Class Files in Java</title><link>http://prafullchvn.github.io/posts/separating-src-and-class-files-in-java/</link><pubDate>Sat, 03 Sep 2022 15:54:33 +0530</pubDate><guid>http://prafullchvn.github.io/posts/separating-src-and-class-files-in-java/</guid><description>&lt;h1 id="src-directory"&gt;src directory&lt;/h1&gt;
+&lt;p&gt;It is directory where all the &lt;code&gt;.java&lt;/code&gt; file are stored. Generally in structure which your package should follow.&lt;/p&gt;
+&lt;h1 id="out-directory"&gt;out directory&lt;/h1&gt;
+&lt;p&gt;It is directory where all the &lt;code&gt;.class&lt;/code&gt; file are stored. It also follows structure of package.&lt;/p&gt;
+&lt;p&gt;Example&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-sh" data-lang="sh"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;├── out
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   └── com
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   └── tw
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   └── step
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   └── graphics
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   ├── Canvas.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   ├── ShapesMain.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   └── shapes
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   ├── Circle.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   └── Rectangle.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;├── shapes.jar
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;└── src
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; └── com
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; └── tw
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; └── step
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; └── graphics
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; ├── Canvas.java
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; ├── ShapesMain.java
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; └── shapes
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; ├── Circle.java
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; └── Rectangle.java
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id="how-to-separate"&gt;How to separate&lt;/h1&gt;
+&lt;h2 id="compiling"&gt;Compiling&lt;/h2&gt;
+&lt;p&gt;While compiling use follow following structure.&lt;/p&gt;</description></item><item><title>Jar Files in Java</title><link>http://prafullchvn.github.io/posts/jar-files-in-java/</link><pubDate>Sat, 03 Sep 2022 15:18:53 +0530</pubDate><guid>http://prafullchvn.github.io/posts/jar-files-in-java/</guid><description>&lt;h1 id="jar-file-java-archive"&gt;JAR file (Java Archive)&lt;/h1&gt;
+&lt;p&gt;JAR file is used to bundle the software files. This makes it easier to send across the devices and run it without hussle.&lt;/p&gt;
+&lt;h3 id="syntax"&gt;Syntax&lt;/h3&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-sh" data-lang="sh"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;jar &lt;span style="color:#f92672"&gt;{&lt;/span&gt;ctxui&lt;span style="color:#f92672"&gt;}[&lt;/span&gt;vfmn0PMe&lt;span style="color:#f92672"&gt;]&lt;/span&gt; &lt;span style="color:#f92672"&gt;[&lt;/span&gt;jar-file&lt;span style="color:#f92672"&gt;]&lt;/span&gt; &lt;span style="color:#f92672"&gt;[&lt;/span&gt;manifest-file&lt;span style="color:#f92672"&gt;]&lt;/span&gt; &lt;span style="color:#f92672"&gt;[&lt;/span&gt;entry-point&lt;span style="color:#f92672"&gt;]&lt;/span&gt; &lt;span style="color:#f92672"&gt;[&lt;/span&gt;-C dir&lt;span style="color:#f92672"&gt;]&lt;/span&gt; files ...
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="options"&gt;Options&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;c&lt;/code&gt; : Create jar file.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;t&lt;/code&gt; : Print content of jar file.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;C&lt;/code&gt; : Change to specified directory.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;e&lt;/code&gt; : To indicate that entry point is mensioned in command.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;x&lt;/code&gt; : To extract the files from jar file.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;u&lt;/code&gt; : To update the existing archive.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;m&lt;/code&gt; : To specify the manifest file path.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;E.g.&lt;/p&gt;</description></item><item><title>Packages in Java</title><link>http://prafullchvn.github.io/posts/packages-in-java/</link><pubDate>Sat, 03 Sep 2022 11:27:21 +0530</pubDate><guid>http://prafullchvn.github.io/posts/packages-in-java/</guid><description>&lt;h1 id="package"&gt;Package&lt;/h1&gt;
+&lt;p&gt;Package is group of related types.&lt;/p&gt;
+&lt;p&gt;Types here mean&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;classes&lt;/li&gt;
+&lt;li&gt;interfaces&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;E.g. &lt;code&gt;java.lang&lt;/code&gt; is package with basec classes of java, &lt;code&gt;java.io&lt;/code&gt; is package with reading and writing classes&lt;/p&gt;
+&lt;h1 id="creating-package"&gt;Creating package&lt;/h1&gt;
+&lt;p&gt;First, you have to decide on package name. You have to mension package name in each file which is to be included in that package.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-java" data-lang="java"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;package&lt;/span&gt; com.example.className;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;It must be first line of file. Each file can belong to only one package which means we can&amp;rsquo;t write above line more than once in file.&lt;/p&gt;</description></item><item><title>Debugging in Chrome</title><link>http://prafullchvn.github.io/posts/debugging-in-chrome/</link><pubDate>Thu, 01 Sep 2022 18:38:52 +0530</pubDate><guid>http://prafullchvn.github.io/posts/debugging-in-chrome/</guid><description>&lt;p&gt;How to debug in chrome? Most obvious answer will be &lt;code&gt;console.log&lt;/code&gt;.
+But writing console.log all over the places can get messy.&lt;/p&gt;
+&lt;p&gt;But there are some easy ways to do that.&lt;/p&gt;
+&lt;h1 id="live-expression"&gt;Live Expression&lt;/h1&gt;
+&lt;p&gt;Open DevTools &amp;gt; Go to console tab &amp;gt; click on eye like symbol&lt;/p&gt;
+&lt;p&gt;&lt;img loading="lazy" src="http://prafullchvn.github.io/images/debugging-in-chrome/live-expression-eye-symbol.png"&gt;&lt;/p&gt;
+&lt;p&gt;Type expressin that you wanna watch. This expression will be maintained for all the site you visit. Instead of flooding your console it will show the live value.&lt;/p&gt;</description></item><item><title>Isolation Property</title><link>http://prafullchvn.github.io/posts/isolation-property/</link><pubDate>Thu, 01 Sep 2022 17:48:22 +0530</pubDate><guid>http://prafullchvn.github.io/posts/isolation-property/</guid><description>&lt;h3 id="z-index"&gt;z-index&lt;/h3&gt;
+&lt;p&gt;Z index is used to push the element to behind some other element on HTML page.&lt;/p&gt;
+&lt;p&gt;Syntax :&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-css" data-lang="css"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;z-index&lt;/span&gt;&lt;span style="color:#f92672"&gt;:&lt;/span&gt; &lt;span style="color:#f92672"&gt;&amp;lt;&lt;/span&gt;&lt;span style="color:#f92672"&gt;number&lt;/span&gt;&lt;span style="color:#f92672"&gt;&amp;gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;But z-index by default pushed it to the back of element with respect to whole document.&lt;/p&gt;
+&lt;p&gt;But sometime this is not case. We want to push the element to back in particular group of elements and not with respect to document elements.&lt;/p&gt;
+&lt;p&gt;So in that case you can use isolation property on parent element to isolate it from other element in document and then you can put z-index on it.
+Isolation property takes value &lt;code&gt;isolate&lt;/code&gt;, &lt;code&gt;revert&lt;/code&gt;, &lt;code&gt;revert-layer&lt;/code&gt;.
+To make make z-index work relative to particular group of elements then use &lt;code&gt;isolate&lt;/code&gt; value with &lt;code&gt;isolation&lt;/code&gt;&lt;/p&gt;</description></item><item><title>First Post</title><link>http://prafullchvn.github.io/posts/first-post/</link><pubDate>Sat, 27 Aug 2022 17:21:38 +0530</pubDate><guid>http://prafullchvn.github.io/posts/first-post/</guid><description>&lt;h1 id="my-favorite-quote"&gt;My favorite quote&lt;/h1&gt;
+&lt;p&gt;It is always impossible until it is done. - Nelson Mandela&lt;/p&gt;</description></item></channel></rss>
