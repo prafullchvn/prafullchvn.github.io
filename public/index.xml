@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Welcome to Prafull&#39;s blog</title>
     <link>http://localhost:1313/</link>
     <description>Recent content on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
-    <language>en</language>
+    <language>en-us</language>
     <lastBuildDate>Sun, 09 Jun 2024 20:44:31 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,28 +13,46 @@
       <link>http://localhost:1313/docker/multi-arch-build-using-colima/</link>
       <pubDate>Sun, 09 Jun 2024 20:44:31 +0530</pubDate>
       <guid>http://localhost:1313/docker/multi-arch-build-using-colima/</guid>
-      <description>Multi-profiles management One of the most exciting Colima features is instances management. To do so, Colima is using profiles.&#xA;To create an instance with a profile name, add the -p flag to the command line. For example, colima start -p funny_profile will create a default instance withfunny_profileas profile name.colima start -p intel -a x86_64 -c 1will start an intel instance with 1 CPU using theintelname.&#xA;You can retrieve your current profiles by running colima list.</description>
+      <description>&lt;h3 id=&#34;multi-profiles-management&#34;&gt;Multi-profiles management&lt;/h3&gt;
+&lt;p&gt;One of the most exciting Colima features is instances management. To do so, Colima is using profiles.&lt;/p&gt;
+&lt;p&gt;To create an instance with a profile name, add the &lt;code&gt;-p&lt;/code&gt; flag to the command line. For example, &lt;code&gt;colima start -p funny_profile&lt;/code&gt; will create a default instance with&lt;code&gt;funny_profile&lt;/code&gt;as profile name.&lt;code&gt;colima start -p intel -a x86_64 -c 1&lt;/code&gt;will start an intel instance with 1 CPU using the&lt;code&gt;intel&lt;/code&gt;name.&lt;/p&gt;
+&lt;p&gt;You can retrieve your current profiles by running &lt;code&gt;colima list&lt;/code&gt;.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Multi architecture management in Colima</title>
       <link>http://localhost:1313/infrastructure-and-devops/building-arch64-images/</link>
       <pubDate>Sun, 09 Jun 2024 20:44:31 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/building-arch64-images/</guid>
-      <description>Multi-profiles management One of the most exciting Colima features is instances management. To do so, Colima is using profiles.&#xA;To create an instance with a profile name, add the -p flag to the command line. For example, colima start -p funny_profile will create a default instance withfunny_profileas profile name.colima start -p intel -a x86_64 -c 1will start an intel instance with 1 CPU using theintelname.&#xA;You can retrieve your current profiles by running colima list.</description>
+      <description>&lt;h3 id=&#34;multi-profiles-management&#34;&gt;Multi-profiles management&lt;/h3&gt;
+&lt;p&gt;One of the most exciting Colima features is instances management. To do so, Colima is using profiles.&lt;/p&gt;
+&lt;p&gt;To create an instance with a profile name, add the &lt;code&gt;-p&lt;/code&gt; flag to the command line. For example, &lt;code&gt;colima start -p funny_profile&lt;/code&gt; will create a default instance with&lt;code&gt;funny_profile&lt;/code&gt;as profile name.&lt;code&gt;colima start -p intel -a x86_64 -c 1&lt;/code&gt;will start an intel instance with 1 CPU using the&lt;code&gt;intel&lt;/code&gt;name.&lt;/p&gt;
+&lt;p&gt;You can retrieve your current profiles by running &lt;code&gt;colima list&lt;/code&gt;.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Security concepts using springboot</title>
       <link>http://localhost:1313/springboot/security_concepts_using_springboot/</link>
       <pubDate>Tue, 02 Apr 2024 16:25:46 +0530</pubDate>
       <guid>http://localhost:1313/springboot/security_concepts_using_springboot/</guid>
-      <description>Security Concepts using Spring Boot There are many ways to secure your application using spring boot. Some of the ways are as follows:&#xA;Basic Authentication &amp;amp; Authorization OAuth2 JWT CORS &amp;amp; CSRF Basic Authentication &amp;amp; Authorization Basic Authentication is the simplest way to secure your application. It is based on the username and password. It is not recommended to use this in production as it is not secure. But it is good to use in development environment.</description>
+      <description>&lt;h1 id=&#34;security-concepts-using-spring-boot&#34;&gt;Security Concepts using Spring Boot&lt;/h1&gt;
+&lt;p&gt;There are many ways to secure your application using spring boot. Some of the ways are as follows:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Basic Authentication &amp;amp; Authorization&lt;/li&gt;
+&lt;li&gt;OAuth2&lt;/li&gt;
+&lt;li&gt;JWT&lt;/li&gt;
+&lt;li&gt;CORS &amp;amp; CSRF&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;basic-authentication--authorization&#34;&gt;Basic Authentication &amp;amp; Authorization&lt;/h2&gt;
+&lt;p&gt;Basic Authentication is the simplest way to secure your application. It is based on the username and password. It is not recommended to use this in production as it is not secure. But it is good to use in development environment.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Springboot and Kafka</title>
       <link>http://localhost:1313/springboot/springboot-and-kafka/</link>
       <pubDate>Sat, 03 Feb 2024 08:33:43 +0530</pubDate>
       <guid>http://localhost:1313/springboot/springboot-and-kafka/</guid>
-      <description>As part of this article, we will see how to integrate Kafka with Springboot. You should at least know basics of Springboot and Kafka concepts.&#xA;Let&amp;rsquo;s start with what is kafka.&#xA;Kafka is event streaming platform. It is used for building real-time data pipelines and streaming applications. It is horizontally scalable, fault-tolerant, and extremely fast. It is used for building real-time data pipelines and streaming applications. It is horizontally scalable, fault-tolerant, and extremely fast.</description>
+      <description>&lt;p&gt;As part of this article, we will see how to integrate Kafka with Springboot. You should at least know basics of Springboot and Kafka concepts.&lt;/p&gt;
+&lt;p&gt;Let&amp;rsquo;s start with what is kafka.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Kafka is event streaming platform. It is used for building real-time data pipelines and streaming applications. It is horizontally scalable, fault-tolerant, and extremely fast. It is used for building real-time data pipelines and streaming applications. It is horizontally scalable, fault-tolerant, and extremely fast.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Volumes in Docker</title>
@@ -48,224 +66,694 @@
       <link>http://localhost:1313/infrastructure-and-devops/docker-basics/</link>
       <pubDate>Sun, 26 Feb 2023 17:19:46 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/docker-basics/</guid>
-      <description>Docker is prime examle of platform which provides containerisation. There are mainy instances through which we can implement the containers but docker is one of the most popular to do so.&#xA;Docker architecture As you can see in picture, there are two main parts to the docker&#xA;docker CLI docker server We launch container, check their logs using docker CLI which in turns contacts docker server. Docker server is where docker daemon is running.</description>
+      <description>&lt;p&gt;Docker is prime examle of platform which provides containerisation. There are mainy instances through which we can implement the containers but docker is one of the most popular to do so.&lt;/p&gt;
+&lt;h1 id=&#34;docker-architecture&#34;&gt;Docker architecture&lt;/h1&gt;
+&lt;p&gt;&lt;img alt=&#34;Docker architecture&#34; loading=&#34;lazy&#34; src=&#34;https://www.oreilly.com/api/v2/epubs/9781788992329/files/assets/7310b2e5-4a3d-4ee4-ad85-ee534de55540.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;As you can see in picture, there are two main parts to the docker&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;docker CLI&lt;/li&gt;
+&lt;li&gt;docker server&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;We launch container, check their logs using docker CLI which in turns contacts docker server. Docker server is where docker daemon is running. Docker server is container runtime which runs all the container on top of it.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Resource Acronyms in K8</title>
       <link>http://localhost:1313/infrastructure-and-devops/resource-acronyms-in-k8/</link>
       <pubDate>Fri, 24 Feb 2023 15:56:17 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/resource-acronyms-in-k8/</guid>
-      <description> acronym resource po pods svc services ns namespaces rs resplicaset dp deployments sts stateful set ds daemon set </description>
+      <description>&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;acronym&lt;/th&gt;
+					&lt;th&gt;resource&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;po&lt;/td&gt;
+					&lt;td&gt;pods&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;svc&lt;/td&gt;
+					&lt;td&gt;services&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;ns&lt;/td&gt;
+					&lt;td&gt;namespaces&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;rs&lt;/td&gt;
+					&lt;td&gt;resplicaset&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;dp&lt;/td&gt;
+					&lt;td&gt;deployments&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;sts&lt;/td&gt;
+					&lt;td&gt;stateful set&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;ds&lt;/td&gt;
+					&lt;td&gt;daemon set&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;</description>
     </item>
     <item>
       <title>K9s Shortcuts</title>
       <link>http://localhost:1313/infrastructure-and-devops/k9s-shortcuts/</link>
       <pubDate>Fri, 24 Feb 2023 15:29:34 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/k9s-shortcuts/</guid>
-      <description>Shortcuts Description Syntax To view all the resources of particular type :&amp;lt;reource-type&amp;gt; To search through resources /&amp;lt;regex&amp;gt; To view &amp;amp; switch all ctx :ctx To switch to antother context :ctx &amp;lt;ctx-name&amp;gt; To switch to antother context :ctx &amp;lt;ctx-name&amp;gt; To describe resource Press d To edit resource Press e To view logs resource Press l To view all namespaces :ns To delete resource ctrl + d To kill resource ctrl + k Toggel wide column ctrl + w To view resources in error mode ctrl + z To view resources in xray mode :xray &amp;lt;resource-type&amp;gt; &amp;lt;namespace&amp;gt; </description>
+      <description>&lt;h1 id=&#34;shortcuts&#34;&gt;Shortcuts&lt;/h1&gt;
+&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;Description&lt;/th&gt;
+					&lt;th&gt;Syntax&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;To view all the resources of particular type&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;:&amp;lt;reource-type&amp;gt;&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;To search through resources&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;/&amp;lt;regex&amp;gt;&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;To view &amp;amp; switch all ctx&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;:ctx&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;To switch to antother context&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;:ctx &amp;lt;ctx-name&amp;gt;&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;To switch to antother context&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;:ctx &amp;lt;ctx-name&amp;gt;&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;To describe resource&lt;/td&gt;
+					&lt;td&gt;Press &lt;code&gt;d&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;To edit resource&lt;/td&gt;
+					&lt;td&gt;Press &lt;code&gt;e&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;To view logs resource&lt;/td&gt;
+					&lt;td&gt;Press &lt;code&gt;l&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;To view all namespaces&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;:ns&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;To delete resource&lt;/td&gt;
+					&lt;td&gt;ctrl + &lt;code&gt;d&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;To kill resource&lt;/td&gt;
+					&lt;td&gt;ctrl + &lt;code&gt;k&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Toggel wide column&lt;/td&gt;
+					&lt;td&gt;ctrl + &lt;code&gt;w&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;To view resources in error mode&lt;/td&gt;
+					&lt;td&gt;ctrl + &lt;code&gt;z&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;To view resources in xray mode&lt;/td&gt;
+					&lt;td&gt;&lt;code&gt;:xray &amp;lt;resource-type&amp;gt; &amp;lt;namespace&amp;gt;&lt;/code&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;</description>
     </item>
     <item>
       <title>Intro to Helm</title>
       <link>http://localhost:1313/infrastructure-and-devops/intro-to-helm/</link>
       <pubDate>Fri, 24 Feb 2023 09:05:31 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/intro-to-helm/</guid>
-      <description>Helm acts like package manager for kubernetes. Kubernetes at its core doesn&amp;rsquo;t care about application as whole. It just cares that all the deployment told to it are up and running. But for us creating those resources one by one and applying them is tedious job especially in case of application with various resources such as ConfigMap, Secretes, Services etc.&#xA;Suppose you have to create resources for wordpress&#xA;helm install wordpress</description>
+      <description>&lt;p&gt;Helm acts like package manager for kubernetes. Kubernetes at its core doesn&amp;rsquo;t care about application as whole. It just cares that all the deployment told to it are up and running. But for us creating those resources one by one and applying them is tedious job especially in case of application with various resources such as ConfigMap, Secretes, Services etc.&lt;/p&gt;
+&lt;p&gt;Suppose you have to create resources for wordpress&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;helm install wordpress&lt;/p&gt;</description>
     </item>
     <item>
       <title>Workspaces in Terraform</title>
       <link>http://localhost:1313/infrastructure-and-devops/workspaces-in-terraform/</link>
       <pubDate>Wed, 22 Feb 2023 16:17:28 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/workspaces-in-terraform/</guid>
-      <description>Workspaces in terraform gives us freedom to have same infrastructure for different environment with different values.&#xA;You can interact with workspaces in terraform using following commands&#xA;For help&#xA;terraform workspace -h&#xA;To view all workspaces&#xA;terraform workspace show&#xA;To select workspace&#xA;terraform workspace select Using variables based on Environment resource &amp;#34;aws_instance&amp;#34; &amp;#34;myec2&amp;#34;{ ami = &amp;#34;something random&amp;#34; instance_type = lookup(var.instance_type,terraform.workspace) } variable &amp;#34;instance_type&amp;#34; { type = &amp;#34;map&amp;#34; default = { default = &amp;#39;t2.</description>
+      <description>&lt;p&gt;Workspaces in terraform gives us freedom to have same infrastructure for different environment with different values.&lt;/p&gt;
+&lt;p&gt;You can interact with workspaces in terraform using following commands&lt;/p&gt;
+&lt;p&gt;For help&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;terraform workspace -h&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;To view all workspaces&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;terraform workspace show&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;To select workspace&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;terraform workspace select &lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h1 id=&#34;using-variables-based-on-environment&#34;&gt;Using variables based on Environment&lt;/h1&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;resource &amp;#34;aws_instance&amp;#34; &amp;#34;myec2&amp;#34;{
+  ami           = &amp;#34;something random&amp;#34;
+  instance_type = lookup(var.instance_type,terraform.workspace)
+}
+
+variable &amp;#34;instance_type&amp;#34; {
+  type  = &amp;#34;map&amp;#34;
+  default = {
+    default = &amp;#39;t2.nano&amp;#39;
+    dev     = &amp;#39;t2.micro&amp;#39;
+    prd     = &amp;#39;t2.large&amp;#39;
+  }
+}
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Here instance_type is selected based on workspace which is currently active. In order to select that we are using lookup function. For more on lookup function refer to link given in reference. Using the workspacesk creates different tfstate files which are stored in directory &lt;code&gt;terraform.tfstate.d&lt;/code&gt; inside that separate directory for each environment.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Modules in Terraform</title>
       <link>http://localhost:1313/infrastructure-and-devops/modules-in-terraform/</link>
       <pubDate>Wed, 22 Feb 2023 08:34:41 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/modules-in-terraform/</guid>
-      <description>You can reuse the block of terraform configuration code used to create part of infrastructure instead of writing new one. This will initialise that module in your current project.&#xA;Syntax -&#xA;module &amp;#34;name-of-module&amp;#34; { source = &amp;#34;path/to/module&amp;#34; } While initialising project using terraform init this will download the module.&#xA;Using the variables in module In order to make the module more flexible you can parameterise the values of configuration.&#xA;Syntax -</description>
+      <description>&lt;p&gt;You can reuse the block of terraform configuration code used to create part of infrastructure instead of writing new one. This will initialise that module in your current project.&lt;/p&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;module &amp;#34;name-of-module&amp;#34; {
+  source = &amp;#34;path/to/module&amp;#34;
+}
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;While initialising project using &lt;code&gt;terraform init&lt;/code&gt; this will download the module.&lt;/p&gt;
+&lt;h1 id=&#34;using-the-variables-in-module&#34;&gt;Using the variables in module&lt;/h1&gt;
+&lt;p&gt;In order to make the module more flexible you can parameterise the values of configuration.&lt;/p&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;module &amp;#34;name-of-module&amp;#34; {
+  source = &amp;#34;path/to/module&amp;#34;
+  parameter = var.var_name_used_in_module
+}
+&lt;/code&gt;&lt;/pre&gt;&lt;h1 id=&#34;using-locals-in-module&#34;&gt;Using locals in module&lt;/h1&gt;
+&lt;p&gt;Sometimes we want to take advantage of using varibles in module but don&amp;rsquo;t want user to override the changes. In such case we can make use of local variables. Disadvantage with above method is that user is able to override the variable.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Resource Dependencies in Terraform</title>
       <link>http://localhost:1313/infrastructure-and-devops/implicit-and-explicit-dependency-in-terraform/</link>
       <pubDate>Wed, 22 Feb 2023 08:33:07 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/implicit-and-explicit-dependency-in-terraform/</guid>
-      <description>Have you ever wondered how does Terraform knows the order in which to create the resources? When we provision the infra one resource might have depedency on other for e.g. if we have create some resource on azure we need to create resource group first for it and then create the resource under that resource group.&#xA;Terraform uses this dependency information to determine the correct order in which to create the different resources.</description>
+      <description>&lt;p&gt;Have you ever wondered how does Terraform knows the order in which to create the resources? When we provision the infra one resource might have depedency on other for e.g. if we have create some resource on azure we need to create resource group first for it and then create the resource under that resource group.&lt;/p&gt;
+&lt;p&gt;Terraform uses this dependency information to determine the correct order in which to create the different resources. To do so, it creates a dependency graph of all of the resources defined by the configuration&lt;/p&gt;</description>
     </item>
     <item>
       <title>Attributes and Output Values</title>
       <link>http://localhost:1313/infrastructure-and-devops/attributes-and-output-values/</link>
       <pubDate>Fri, 17 Feb 2023 08:57:30 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/attributes-and-output-values/</guid>
-      <description>TF have capabilities to output the values of resources once they are applied. You can do that using outout block. You can use the attributes that is being created to create other resources.&#xA;E.g.&#xA;resource &amp;#34;azurerm_resource_group&amp;#34; &amp;#34;example&amp;#34; { name = &amp;#34;example-resources&amp;#34; location = &amp;#34;West Europe&amp;#34; } resource &amp;#34;azurerm_dns_zone&amp;#34; &amp;#34;example&amp;#34; { name = &amp;#34;mydomain.com&amp;#34; resource_group_name = azurerm_resource_group.example.name } Here as you can see, first resource group is being created then inside that resource group a DNS zone is being created.</description>
+      <description>&lt;p&gt;TF have capabilities to output the values of resources once they are applied. You can do that using &lt;code&gt;outout&lt;/code&gt; block. You can use the attributes that is being created to create other resources.&lt;/p&gt;
+&lt;p&gt;E.g.&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;resource &amp;#34;azurerm_resource_group&amp;#34; &amp;#34;example&amp;#34; {
+  name     = &amp;#34;example-resources&amp;#34;
+  location = &amp;#34;West Europe&amp;#34;
+}
+
+resource &amp;#34;azurerm_dns_zone&amp;#34; &amp;#34;example&amp;#34; {
+  name                = &amp;#34;mydomain.com&amp;#34;
+  resource_group_name = azurerm_resource_group.example.name
+}
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Here as you can see, first resource group is being created then inside that resource group a DNS zone is being created. Resource group is mensioned by &lt;code&gt;&amp;lt;resource_type&amp;gt;.&amp;lt;resource_name&amp;gt;.&amp;lt;property&amp;gt;&lt;/code&gt;. You can see what all property are accessible to output block in it&amp;rsquo;s documentation.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Desired State and Current State</title>
       <link>http://localhost:1313/infrastructure-and-devops/desired-state-and-current-state/</link>
       <pubDate>Fri, 17 Feb 2023 08:45:49 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/desired-state-and-current-state/</guid>
-      <description>Desired state One of the primary funciton of Terraform is to create real world resource that is described in Terraform Configuration file.&#xA;Current state This is state of currently running resource.&#xA;Terraform tries to match the desired state mensioned in TF configuration file. So if any property that is mensioned in TF state file is manually changed, TF will try to change it to match the desired state. Note: If some property that is not mensioned in TF configuration is changed then TF won&amp;rsquo;t try to change it because it is not configured in configuratio file.</description>
+      <description>&lt;h1 id=&#34;desired-state&#34;&gt;Desired state&lt;/h1&gt;
+&lt;p&gt;One of the primary funciton of Terraform is to create real world resource that is described in Terraform Configuration file.&lt;/p&gt;
+&lt;h1 id=&#34;current-state&#34;&gt;Current state&lt;/h1&gt;
+&lt;p&gt;This is state of currently running resource.&lt;/p&gt;
+&lt;p&gt;Terraform tries to match the desired state mensioned in TF configuration file. So if any property that is mensioned in TF state file is manually changed, TF will try to change it to match the desired state. Note: &lt;em&gt;If some property that is not mensioned in TF configuration is changed then TF won&amp;rsquo;t try to change it because it is not configured in configuratio file.&lt;/em&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Terraform State File</title>
       <link>http://localhost:1313/infrastructure-and-devops/tf-state-file/</link>
       <pubDate>Fri, 17 Feb 2023 08:32:10 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/tf-state-file/</guid>
-      <description>Terraform stores the state of real world resource created in file called terraform state file. Whenever trying to create the resource it terraform fetches cross checks it against state file. Before doing that it fetches the states from real world i.e. it refreshes the state. It contains the information about all the live resources. It contains all the informtion about the live running resource.</description>
+      <description>&lt;p&gt;Terraform stores the state of real world resource created in file called terraform state file.
+Whenever trying to create the resource it terraform fetches cross checks it against state file. Before doing that it fetches the states from real world i.e. it refreshes the state. It contains the information about all the live resources. It contains all the informtion about the live running resource.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Authenticate With Gitlab in Tf</title>
       <link>http://localhost:1313/infrastructure-and-devops/authenticate-with-gitlab-in-tf/</link>
       <pubDate>Fri, 17 Feb 2023 08:23:58 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/authenticate-with-gitlab-in-tf/</guid>
-      <description>How to authenticate with gitlab for fetching module To authenticate with GitLab in Terraform and fetch a module from a GitLab repository, you can use a personal access token. Here are the general steps:&#xA;Generate a personal access token: In GitLab, go to your user settings and generate a personal access token with the &amp;ldquo;api&amp;rdquo; scope. Take note of the token value, as you won&amp;rsquo;t be able to see it again.</description>
+      <description>&lt;h1 id=&#34;how-to-authenticate-with-gitlab-for-fetching-module&#34;&gt;How to authenticate with gitlab for fetching module&lt;/h1&gt;
+&lt;p&gt;To authenticate with GitLab in Terraform and fetch a module from a GitLab repository, you can use a personal access token. Here are the general steps:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Generate a personal access token: In GitLab, go to your user settings and generate a personal access token with the &amp;ldquo;api&amp;rdquo; scope. Take note of the token value, as you won&amp;rsquo;t be able to see it again.&lt;/li&gt;
+&lt;li&gt;Set the GitLab access token as an environment variable: In the shell or environment where you will run Terraform, set the &lt;strong&gt;&lt;code&gt;TF_CLI_CONFIG_FILE&lt;/code&gt;&lt;/strong&gt; environment variable to point to a file where you will store the Terraform configuration. Then add the GitLab access token as a variable to the &lt;strong&gt;&lt;code&gt;credentials&lt;/code&gt;&lt;/strong&gt; section of this file. For example, if you are using the Bash shell:&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;bashCopy code
+export TF_CLI_CONFIG_FILE=&amp;#34;$HOME/.terraformrc&amp;#34;
+echo &amp;#39;credentials &amp;#34;gitlab.com&amp;#34; {
+  token = &amp;#34;&amp;lt;your-personal-access-token&amp;gt;&amp;#34;
+}&amp;#39; &amp;gt;&amp;gt; &amp;#34;$TF_CLI_CONFIG_FILE&amp;#34;
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;This will create a &lt;strong&gt;&lt;code&gt;~/.terraformrc&lt;/code&gt;&lt;/strong&gt; file with the GitLab personal access token.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Provider in Tf</title>
       <link>http://localhost:1313/infrastructure-and-devops/provider-in-tf/</link>
       <pubDate>Fri, 17 Feb 2023 08:19:09 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/provider-in-tf/</guid>
-      <description>TF Provider Plugins to interact with various cloud vendors. Available in TF registry Provider configuration It is generally stored in root directory of module.&#xA;These configuration are global to all files.&#xA;provider &amp;#34;name-of-provider&amp;#34; { # config required by provider lias = &amp;#34;some-alias&amp;#34; vaersion = &amp;#34;~&amp;gt;3.0&amp;#34; } These provider need to be declared in required_provider block of terraform block.&#xA;terraform { required_providers { mycloud = { source = &amp;#34;mycorp/mycloud&amp;#34; version = &amp;#34;~&amp;gt;1.</description>
+      <description>&lt;h1 id=&#34;tf-provider&#34;&gt;TF Provider&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;Plugins to interact with various cloud vendors.&lt;/li&gt;
+&lt;li&gt;Available in TF registry&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;provider-configuration&#34;&gt;Provider configuration&lt;/h1&gt;
+&lt;p&gt;It is generally stored in root directory of module.&lt;/p&gt;
+&lt;p&gt;These configuration are global to all files.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-yaml&#34; data-lang=&#34;yaml&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#ae81ff&#34;&gt;provider &amp;#34;name-of-provider&amp;#34; {&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;	&lt;span style=&#34;color:#75715e&#34;&gt;# config required by provider&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;		&lt;span style=&#34;color:#ae81ff&#34;&gt;lias   = &amp;#34;some-alias&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;	&lt;span style=&#34;color:#ae81ff&#34;&gt;vaersion = &amp;#34;~&amp;gt;3.0&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;These provider need to be declared in &lt;code&gt;required_provider&lt;/code&gt; block of &lt;code&gt;terraform&lt;/code&gt; block.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-yaml&#34; data-lang=&#34;yaml&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#ae81ff&#34;&gt;terraform {&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#ae81ff&#34;&gt;required_providers {&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#ae81ff&#34;&gt;mycloud = {&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#ae81ff&#34;&gt;source  = &amp;#34;mycorp/mycloud&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#ae81ff&#34;&gt;version = &amp;#34;~&amp;gt;1.0&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Here mycloud is local name that can be used to refer within module.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Nodeport Service in K8</title>
       <link>http://localhost:1313/infrastructure-and-devops/nodeport-service-in-k8/</link>
       <pubDate>Wed, 08 Feb 2023 15:51:55 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/nodeport-service-in-k8/</guid>
-      <description>Here to demonstrate the use of nodeport service we will create some nginx pod and nodeport service to access it.&#xA;Deployment file apiVersion: apps/v1 kind: Deployment metadata: name: nginx-deployment labels: app: nginx spec: replicas: 3 selector: matchLabels: app: testing template: metadata: labels: app: testing for: nodeport-svc spec: containers: - name: nginx image: nginx:1.14.2 ports: - containerPort: 80 Here we are creating 3 pods with nginx running inside of it. We have exposed port 80 of container.</description>
+      <description>&lt;p&gt;Here to demonstrate the use of nodeport service we will create some nginx pod and nodeport service to access it.&lt;/p&gt;
+&lt;h1 id=&#34;deployment-file&#34;&gt;Deployment file&lt;/h1&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-yml&#34; data-lang=&#34;yml&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;apiVersion&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;apps/v1&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;kind&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;Deployment&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;metadata&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;name&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;nginx-deployment&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;labels&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;app&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;nginx&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;spec&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;replicas&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;3&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;selector&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;matchLabels&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#f92672&#34;&gt;app&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;testing&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;template&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;metadata&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#f92672&#34;&gt;labels&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#f92672&#34;&gt;app&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;testing&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#f92672&#34;&gt;for&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;nodeport-svc&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;spec&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#f92672&#34;&gt;containers&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        - &lt;span style=&#34;color:#f92672&#34;&gt;name&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;nginx&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          &lt;span style=&#34;color:#f92672&#34;&gt;image&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;nginx:1.14.2&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          &lt;span style=&#34;color:#f92672&#34;&gt;ports&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            - &lt;span style=&#34;color:#f92672&#34;&gt;containerPort&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;80&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Here we are creating 3 pods with nginx running inside of it. We have exposed port 80 of container.
+Nginx service runs by default on port 80 hence port 80.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Functions in Gitlab</title>
       <link>http://localhost:1313/infrastructure-and-devops/functions-in-gitlab/</link>
       <pubDate>Wed, 08 Feb 2023 10:41:29 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/functions-in-gitlab/</guid>
-      <description>setup.yml image: alpine .setup: script: - echo &amp;#34;in setup action&amp;#34; - echo &amp;#34;ending setup action&amp;#34; .teardown: script: - echo &amp;#34;in teardown action&amp;#34; - echo &amp;#34;ending teardown action&amp;#34; use of it setup.yml include: - setup.yml test: script: - echo &amp;#34;before running setup - !reference [.setup, script] - !reference [.teardown, script] </description>
+      <description>&lt;h2 id=&#34;setupyml&#34;&gt;setup.yml&lt;/h2&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-yml&#34; data-lang=&#34;yml&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;image&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;alpine&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;.setup&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;script&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    - &lt;span style=&#34;color:#ae81ff&#34;&gt;echo &amp;#34;in setup action&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    - &lt;span style=&#34;color:#ae81ff&#34;&gt;echo &amp;#34;ending setup action&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;.teardown&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;script&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    - &lt;span style=&#34;color:#ae81ff&#34;&gt;echo &amp;#34;in teardown action&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    - &lt;span style=&#34;color:#ae81ff&#34;&gt;echo &amp;#34;ending teardown action&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;use-of-it-setupyml&#34;&gt;use of it &lt;code&gt;setup.yml&lt;/code&gt;&lt;/h2&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-yml&#34; data-lang=&#34;yml&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;include&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  - &lt;span style=&#34;color:#ae81ff&#34;&gt;setup.yml&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;test&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;script&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    - &lt;span style=&#34;color:#ae81ff&#34;&gt;echo &amp;#34;before running setup&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    - !&lt;span style=&#34;color:#ae81ff&#34;&gt;reference [.setup, script]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    - !&lt;span style=&#34;color:#ae81ff&#34;&gt;reference [.teardown, script]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
     </item>
     <item>
       <title>Stages in Gitlab Pipeline</title>
       <link>http://localhost:1313/infrastructure-and-devops/stages-in-gitlab-pipeline/</link>
       <pubDate>Wed, 08 Feb 2023 09:58:26 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/stages-in-gitlab-pipeline/</guid>
-      <description>allow_failure If value to this stage is set to&#xA;true : even if that job fails then rest of the pipeline will continue. false : then pipeline will fail &amp;amp; will be marked as failed. when This field is used to configure when that particular job must run. We can give following values to this field&#xA;on_success : run when all jobs in prior stage have succed. manual : run when someone manually triggers it.</description>
+      <description>&lt;h1 id=&#34;allow_failure&#34;&gt;&lt;code&gt;allow_failure&lt;/code&gt;&lt;/h1&gt;
+&lt;p&gt;If value to this stage is set to&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;true&lt;/code&gt; : even if that job fails then rest of the pipeline will continue.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;false&lt;/code&gt; : then pipeline will fail &amp;amp; will be marked as failed.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;when&#34;&gt;&lt;code&gt;when&lt;/code&gt;&lt;/h1&gt;
+&lt;p&gt;This field is used to configure when that particular job must run. We can give following values to this field&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;on_success&lt;/code&gt; : run when all jobs in prior stage have succed.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;manual&lt;/code&gt; : run when someone manually triggers it.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;always&lt;/code&gt; : run regardless of status of previous stage.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;on_failure&lt;/code&gt; : run when at least one job have failed in prior stage.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;delayed&lt;/code&gt; : delay the execution of job for specific period of time.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;never&lt;/code&gt; : never run the job.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;depedency&#34;&gt;&lt;code&gt;depedency&lt;/code&gt;&lt;/h1&gt;</description>
     </item>
     <item>
       <title>Yaml in Kubernetes</title>
       <link>http://localhost:1313/infrastructure-and-devops/yaml-in-kubernetes/</link>
       <pubDate>Mon, 06 Feb 2023 15:43:13 +0530</pubDate>
       <guid>http://localhost:1313/infrastructure-and-devops/yaml-in-kubernetes/</guid>
-      <description>Fields in kubernetes Example :&#xA;apiVersion: v1 kind: Pod metadata: name: pod-demo labels: pod-name: yaml-in-k8-tutorial spec: containers: - name: nginx-container image: nginx apiVersion - String Depending on what type of resource you are trying to create apiVersion will change.&#xA;Syntax Description POD v1 Service v1 Replica Set app/v1 Deployment app/v1 How to choose apiVersion if there are two options available:&#xA;Latest Compatiblity Depedency kind - String It is type of resource that we are trying to create.</description>
+      <description>&lt;h1 id=&#34;fields-in-kubernetes&#34;&gt;Fields in kubernetes&lt;/h1&gt;
+&lt;p&gt;Example :&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-yml&#34; data-lang=&#34;yml&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;apiVersion&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;v1&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;kind&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;Pod&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;metadata&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;name&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;pod-demo&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;labels&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;pod-name&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;yaml-in-k8-tutorial&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;spec&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;containers&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    - &lt;span style=&#34;color:#f92672&#34;&gt;name&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;nginx-container&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#f92672&#34;&gt;image&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;nginx&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;apiversion---string&#34;&gt;&lt;code&gt;apiVersion&lt;/code&gt; - String&lt;/h2&gt;
+&lt;p&gt;Depending on what type of resource you are trying to create apiVersion will change.&lt;/p&gt;
+&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;Syntax&lt;/th&gt;
+					&lt;th&gt;Description&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;POD&lt;/td&gt;
+					&lt;td&gt;v1&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Service&lt;/td&gt;
+					&lt;td&gt;v1&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Replica Set&lt;/td&gt;
+					&lt;td&gt;app/v1&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Deployment&lt;/td&gt;
+					&lt;td&gt;app/v1&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;How to choose apiVersion if there are two options available:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Latest&lt;/li&gt;
+&lt;li&gt;Compatiblity&lt;/li&gt;
+&lt;li&gt;Depedency&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;kind---string&#34;&gt;&lt;code&gt;kind&lt;/code&gt; - String&lt;/h2&gt;
+&lt;p&gt;It is type of resource that we are trying to create. It can be replica set, deployment, service, job etc.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Kubernetes References</title>
       <link>http://localhost:1313/posts/kubernetes-references/</link>
       <pubDate>Fri, 13 Jan 2023 16:45:36 +0530</pubDate>
       <guid>http://localhost:1313/posts/kubernetes-references/</guid>
-      <description>Kubernetes working https://www.ibm.com/topics/kubernetes&#xA;Docker vs Kubernetes https://www.atlassian.com/microservices/microservices-architecture/kubernetes-vs-docker&#xA;https://azure.microsoft.com/en-in/solutions/kubernetes-vs-docker/#:~:text=Kubernetes%20is%20open%2Dsource%20orchestration,containers%2C%20deployed%20across%20multiple%20servers.&#xA;Kubernetes Namespace https://www.vmware.com/topics/glossary/content/kubernetes-namespace.html#:~:text=Namespaces%20are%20a%20way%20to,to%20communicate%20with%20each%20other.&#xA;Kubectl https://kubernetes.io/docs/reference/kubectl/#in-cluster-authentication-and-namespace-overrides</description>
+      <description>&lt;h1 id=&#34;kubernetes-working&#34;&gt;Kubernetes working&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.ibm.com/topics/kubernetes&#34;&gt;https://www.ibm.com/topics/kubernetes&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id=&#34;docker-vs-kubernetes&#34;&gt;Docker vs Kubernetes&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.atlassian.com/microservices/microservices-architecture/kubernetes-vs-docker&#34;&gt;https://www.atlassian.com/microservices/microservices-architecture/kubernetes-vs-docker&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://azure.microsoft.com/en-in/solutions/kubernetes-vs-docker/#:~:text=Kubernetes%20is%20open%2Dsource%20orchestration,containers%2C%20deployed%20across%20multiple%20servers&#34;&gt;https://azure.microsoft.com/en-in/solutions/kubernetes-vs-docker/#:~:text=Kubernetes%20is%20open%2Dsource%20orchestration,containers%2C%20deployed%20across%20multiple%20servers&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;kubernetes-namespace&#34;&gt;Kubernetes Namespace&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.vmware.com/topics/glossary/content/kubernetes-namespace.html#:~:text=Namespaces%20are%20a%20way%20to,to%20communicate%20with%20each%20other&#34;&gt;https://www.vmware.com/topics/glossary/content/kubernetes-namespace.html#:~:text=Namespaces%20are%20a%20way%20to,to%20communicate%20with%20each%20other&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;kubectl&#34;&gt;Kubectl&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://kubernetes.io/docs/reference/kubectl/#in-cluster-authentication-and-namespace-overrides&#34;&gt;https://kubernetes.io/docs/reference/kubectl/#in-cluster-authentication-and-namespace-overrides&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Docker References</title>
       <link>http://localhost:1313/posts/docker-references/</link>
       <pubDate>Thu, 12 Jan 2023 17:28:43 +0530</pubDate>
       <guid>http://localhost:1313/posts/docker-references/</guid>
-      <description>What are layers in docker image? https://www.howtogeek.com/devops/what-are-docker-image-layers/#:~:text=What%20are%20Layers%3F,don&#39;t%20affect%20the%20filesystem.&#xA;Ways of communication between docker cli and docker api Docker overview https://docs.docker.com/get-started/overview/#:~:text=The%20Docker%20client%20and%20daemon%20communicate%20using%20a%20REST%20API,of%20a%20set%20of%20containers.&#xA;Docker cheetsheat https://collabnix.com/docker-cheatsheet/&#xA;Docker tag https://www.baeldung.com/ops/docker-tag#:~:text=The%20Docker%20tag%20helps%20maintain,similar%20to%20a%20specific%20commit.</description>
+      <description>&lt;h1 id=&#34;what-are-layers-in-docker-image&#34;&gt;What are layers in docker image?&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.howtogeek.com/devops/what-are-docker-image-layers/#:~:text=What%20are%20Layers%3F,don%27t%20affect%20the%20filesystem&#34;&gt;https://www.howtogeek.com/devops/what-are-docker-image-layers/#:~:text=What%20are%20Layers%3F,don&#39;t%20affect%20the%20filesystem&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;ways-of-communication-between-docker-cli-and-docker-api&#34;&gt;Ways of communication between docker cli and docker api&lt;/h1&gt;
+&lt;h1 id=&#34;docker-overview&#34;&gt;Docker overview&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://docs.docker.com/get-started/overview/#:~:text=The%20Docker%20client%20and%20daemon%20communicate%20using%20a%20REST%20API,of%20a%20set%20of%20containers&#34;&gt;https://docs.docker.com/get-started/overview/#:~:text=The%20Docker%20client%20and%20daemon%20communicate%20using%20a%20REST%20API,of%20a%20set%20of%20containers&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;docker-cheetsheat&#34;&gt;Docker cheetsheat&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://collabnix.com/docker-cheatsheet/&#34;&gt;https://collabnix.com/docker-cheatsheet/&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id=&#34;docker-tag&#34;&gt;Docker tag&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.baeldung.com/ops/docker-tag#:~:text=The%20Docker%20tag%20helps%20maintain,similar%20to%20a%20specific%20commit&#34;&gt;https://www.baeldung.com/ops/docker-tag#:~:text=The%20Docker%20tag%20helps%20maintain,similar%20to%20a%20specific%20commit&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Codepush Setup for Android</title>
       <link>http://localhost:1313/posts/codepush/</link>
       <pubDate>Thu, 17 Nov 2022 10:50:21 +0530</pubDate>
       <guid>http://localhost:1313/posts/codepush/</guid>
-      <description>Codepush is feature that allows to make changes in code on live application.&#xA;Codepush is microsoft solution to update code. Only JS code (in case of React Native). Fastest way to apply quick changes Codepush supports React Native. In Case of react native, using codepush we can make changes in JS code only. Setting up Codepush&#xA;In order to implement there are 4 broader steps.&#xA;Create app on app center. Implement SDK in project.</description>
+      <description>&lt;p&gt;Codepush is feature that allows to make changes in code on live application.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Codepush is microsoft solution to update code.&lt;/li&gt;
+&lt;li&gt;Only JS code (in case of React Native).&lt;/li&gt;
+&lt;li&gt;Fastest way to apply quick changes&lt;/li&gt;
+&lt;li&gt;Codepush supports React Native.&lt;/li&gt;
+&lt;li&gt;In Case of react native, using codepush we can make changes in JS code only.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/codepush-setup/codepush.jpeg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;Setting up Codepush&lt;/p&gt;
+&lt;p&gt;In order to implement there are 4 broader steps.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Create app on app center.&lt;/li&gt;
+&lt;li&gt;Implement SDK in project.&lt;/li&gt;
+&lt;li&gt;Uploading changes to app center.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Before diving deeper in installation, you need react-native version 69 or lower for codepush to work.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Destraction Quote</title>
       <link>http://localhost:1313/posts/destraction-quote/</link>
       <pubDate>Tue, 25 Oct 2022 16:38:16 +0530</pubDate>
       <guid>http://localhost:1313/posts/destraction-quote/</guid>
-      <description>Distaction at its core is just confusion about what matters.</description>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Distaction at its core is just confusion about what matters.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Refactoring variable or keyword in Vscode</title>
       <link>http://localhost:1313/posts/refactoring-var-name-in-vscode/</link>
       <pubDate>Tue, 25 Oct 2022 12:38:08 +0530</pubDate>
       <guid>http://localhost:1313/posts/refactoring-var-name-in-vscode/</guid>
-      <description>To refactor the variable name in particular file in vscode.&#xA;Take cursor to the variable name and press f2 to change name. To see the priview where all the change will be applied press shift + f2.&#xA;Refactoring something which is not the variable name&#xA;Press command + shift + f2 Expanding the drop down you will get an option to replace. If you wanna skip some file, then you can hover over file and press cross in front of that file to skip that file from being changed.</description>
+      <description>&lt;p&gt;To refactor the variable name in particular file in vscode.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Take cursor to the variable name and press f2 to change name.
+To see the priview where all the change will be applied press shift + f2.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Refactoring something which is not the variable name&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Press command + shift + f2&lt;/li&gt;
+&lt;li&gt;Expanding the drop down you will get an option to replace.&lt;/li&gt;
+&lt;li&gt;If you wanna skip some file, then you can hover over file and press cross in front of that file to skip that file from being changed.&lt;/li&gt;
+&lt;li&gt;Here you get optin to change selective file by hovering over search results.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     <item>
       <title>Testing in React Native Project</title>
       <link>http://localhost:1313/posts/testing-in-react-native-project/</link>
       <pubDate>Fri, 21 Oct 2022 08:33:45 +0530</pubDate>
       <guid>http://localhost:1313/posts/testing-in-react-native-project/</guid>
-      <description>Setup npm install --save-dev @testing-library/react-native --legacy-peer-deps Jest function Syntax -&#xA;expecte(actual).______; // where _____ you can put building method to assert further Jest Api functions General functions expect(value).toEqual(someOtherValue); expect(value).toStrictEqual(someOtherValue); expect(value).toMatch(/someRegex/); expect(someObject).toMatchObject(subsetOfObject); expect(value).toBeTruth(); expect(value).toBeFalsy(); expect(value).toBeDefined(); expect(value).toBeUndefined(); expect(value).toBeNull(); expect(value).toBeNaN(); Based on assertion made expect.assertions(3); // ensures that 3 assertion have been made in test expect.hasAssertions(); // ensures that test have at least one assertion Asserting the array You can check whether array have particular value or not.</description>
+      <description>&lt;h1 id=&#34;setup&#34;&gt;Setup&lt;/h1&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npm install --save-dev @testing-library/react-native --legacy-peer-deps
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;jest-function&#34;&gt;Jest function&lt;/h1&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expecte&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;actual&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;______&lt;/span&gt;; &lt;span style=&#34;color:#75715e&#34;&gt;// where _____ you can put building method to assert further
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;jest-api-functions&#34;&gt;Jest Api functions&lt;/h2&gt;
+&lt;h3 id=&#34;general-functions&#34;&gt;General functions&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toEqual&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;someOtherValue&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toStrictEqual&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;someOtherValue&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toMatch&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;/someRegex/&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;someObject&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toMatchObject&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;subsetOfObject&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeTruth&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeFalsy&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeDefined&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeUndefined&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeNull&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeNaN&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;based-on-assertion-made&#34;&gt;Based on assertion made&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;assertions&lt;/span&gt;(&lt;span style=&#34;color:#ae81ff&#34;&gt;3&lt;/span&gt;); &lt;span style=&#34;color:#75715e&#34;&gt;// ensures that 3 assertion have been made in test
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;hasAssertions&lt;/span&gt;(); &lt;span style=&#34;color:#75715e&#34;&gt;// ensures that test have at least one assertion
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;asserting-the-array&#34;&gt;Asserting the array&lt;/h3&gt;
+&lt;p&gt;You can check whether array have particular value or not.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Altriusm Quote by Dalai Lama</title>
       <link>http://localhost:1313/posts/altriusm-quote-by-dalai-lama/</link>
       <pubDate>Thu, 20 Oct 2022 09:32:28 +0530</pubDate>
       <guid>http://localhost:1313/posts/altriusm-quote-by-dalai-lama/</guid>
-      <description>“Idealistic as it may sound, altruism should be the driving force in business, not just competition and a desire for wealth.”&#xA;&amp;ndash; Dalai Lama</description>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;“Idealistic as it may sound, altruism should be the driving force in business, not just competition and a desire for wealth.”&lt;/p&gt;
+&lt;p&gt;&amp;ndash; &lt;!-- raw HTML omitted --&gt;Dalai Lama&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Mistakes Done While Using Usestate Hook</title>
       <link>http://localhost:1313/posts/mistakes-done-while-using-usestate-hook/</link>
       <pubDate>Wed, 19 Oct 2022 16:56:43 +0530</pubDate>
       <guid>http://localhost:1313/posts/mistakes-done-while-using-usestate-hook/</guid>
-      <description>Mistakes while using non primitve state Same reference problem When state is of non primitive type then comparison is done based on reference. So even if value is changed but reference is same then it won&amp;rsquo;t execute the render the component again. To avoid this create copy of the state the pass it to setter of state.&#xA;To avoid this&#xA;In case of object, you can create copy by using spread operator for unchanged part of state and then putting changed part to be merged with it.</description>
+      <description>&lt;h1 id=&#34;mistakes-while-using-non-primitve-state&#34;&gt;Mistakes while using non primitve state&lt;/h1&gt;
+&lt;h2 id=&#34;same-reference-problem&#34;&gt;Same reference problem&lt;/h2&gt;
+&lt;p&gt;When state is of non primitive type then comparison is done based on reference. So even if value is changed but reference is same then it won&amp;rsquo;t execute the render the component again. To avoid this create copy of the state the pass it to setter of state.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;To avoid this&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;In case of object, you can create copy by using spread operator for unchanged part of state and then putting changed part to be merged with it.&lt;/li&gt;
+&lt;li&gt;In case of array, you can spread elements using spread operator or use slice function to create copy.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;different-reference-but-same-values&#34;&gt;Different reference but same values&lt;/h2&gt;
+&lt;p&gt;When values of object is same but reference is changed even then it will execute callback again.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Useeffect Hook in React</title>
       <link>http://localhost:1313/posts/useeffect-hook-in-react/</link>
       <pubDate>Wed, 19 Oct 2022 16:31:43 +0530</pubDate>
       <guid>http://localhost:1313/posts/useeffect-hook-in-react/</guid>
-      <description>useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.&#xA;Without dependency Following version of useEffect runs the callback each time the component that it is used in is rendered.&#xA;Syntax -&#xA;useEffect(() =&amp;gt; { /** * some code here */ }); With dependency Following version of useEffect is executed each time depedency is changes.</description>
+      <description>&lt;p&gt;useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.&lt;/p&gt;
+&lt;h1 id=&#34;without-dependency&#34;&gt;Without dependency&lt;/h1&gt;
+&lt;p&gt;Following version of useEffect runs the callback each time the component that it is used in is rendered.&lt;/p&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;useEffect&lt;/span&gt;(() =&amp;gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#75715e&#34;&gt;/**
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;   * some code here
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;   */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;});
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;with-dependency&#34;&gt;With dependency&lt;/h1&gt;
+&lt;p&gt;Following version of useEffect is executed each time depedency is changes. Dependency are passed as second argument to useEffect hook in form of array.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Problems while setting Up React Native developer environment</title>
       <link>http://localhost:1313/posts/setting-up-react-native-env/</link>
       <pubDate>Tue, 18 Oct 2022 18:21:01 +0530</pubDate>
       <guid>http://localhost:1313/posts/setting-up-react-native-env/</guid>
-      <description>Build failed. Failed to execute the installDebug command in android. This problem happens mainly when your virtual device is running less on memory and is trying to install new build but failing because of insufficient storage.&#xA;To solve this -&#xA;Uninstall the previous build and try running build again. Wipe the data of virtual device You can do this by going to virtual device manager. Then Click vertical ellipsis symbol. Click on option to wipe data.</description>
+      <description>&lt;h1 id=&#34;build-failed-failed-to-execute-the-installdebug-command-in-android&#34;&gt;Build failed. Failed to execute the installDebug command in android.&lt;/h1&gt;
+&lt;p&gt;This problem happens mainly when your virtual device is running less on memory and is trying to install new build but failing because of insufficient storage.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;To solve this -&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Uninstall the previous build and try running build again.&lt;/li&gt;
+&lt;li&gt;Wipe the data of virtual device
+&lt;ol&gt;
+&lt;li&gt;You can do this by going to virtual device manager.&lt;/li&gt;
+&lt;li&gt;Then Click vertical ellipsis symbol.&lt;/li&gt;
+&lt;li&gt;Click on option to wipe data.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;If above steps doesn&amp;rsquo;t work then re-create the virtual device.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;To avoid this problem -&lt;/strong&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Things to Know When Programming in Oop</title>
       <link>http://localhost:1313/posts/things-to-know-when-programming-in-oop/</link>
       <pubDate>Fri, 16 Sep 2022 08:52:59 +0530</pubDate>
       <guid>http://localhost:1313/posts/things-to-know-when-programming-in-oop/</guid>
-      <description>Things to keep in mind Read the problem statement correctly&#xA;Think in the domain&#xA;Use constants instead of magic numbers&#xA;Avoid using primitives&#xA;Law of demeter ( don&amp;rsquo;t talk to friends of friends )&#xA;Avoid using static methods&#xA;Tell don&amp;rsquo;t ask rule&#xA;Structuring tests i.e. arrangement, action and assertion (3A rule)&#xA;Have richer exceptions i.e. capture data in the exceptions. Suffix exception classes with Exception&#xA;Use this to invoke method in a method if it is taking argument of the same type</description>
+      <description>&lt;h1 id=&#34;things-to-keep-in-mind&#34;&gt;Things to keep in mind&lt;/h1&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Read the problem statement correctly&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Think in the domain&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Use constants instead of magic numbers&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Avoid using primitives&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Law of demeter ( don&amp;rsquo;t talk to friends of friends )&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Avoid using static methods&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Tell don&amp;rsquo;t ask rule&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Structuring tests i.e. arrangement, action and assertion (3A rule)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Have richer exceptions i.e. capture data in the exceptions. Suffix exception classes with &lt;code&gt;Exception&lt;/code&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Use &lt;code&gt;this&lt;/code&gt; to invoke method in a method if it is taking argument of the same type&lt;/p&gt;</description>
     </item>
     <item>
       <title>Multithreading in Java</title>
       <link>http://localhost:1313/posts/multithreading-in-java/</link>
       <pubDate>Tue, 13 Sep 2022 14:07:57 +0530</pubDate>
       <guid>http://localhost:1313/posts/multithreading-in-java/</guid>
-      <description>References Concurrency&#xA;Higher Level Concurrency Object</description>
+      <description>&lt;h1 id=&#34;references&#34;&gt;References&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html&#34;&gt;Concurrency&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/javase/tutorial/essential/concurrency/highlevel.html&#34;&gt;Higher Level Concurrency Object&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Exception in Java</title>
       <link>http://localhost:1313/posts/exception-in-java/</link>
       <pubDate>Tue, 13 Sep 2022 09:03:42 +0530</pubDate>
       <guid>http://localhost:1313/posts/exception-in-java/</guid>
-      <description>Catch or Specify Requirement Types of Exeception Checked Exception E.g. Reading file whose path is given by user. Requires Catch or Specify Requirement.&#xA;Unchecked Exception Don&amp;rsquo;t requires Catch or Specify Requirement. Indication of bug present in application. If application throw this kind of exception then application logic should be changed in such way that it doesn&amp;rsquo;t cause exception. These are internal to application and application can not anticipate or recover from.</description>
+      <description>&lt;h1 id=&#34;catch-or-specify-requirement&#34;&gt;Catch or Specify Requirement&lt;/h1&gt;
+&lt;h1 id=&#34;types-of-exeception&#34;&gt;Types of Exeception&lt;/h1&gt;
+&lt;h2 id=&#34;checked-exception&#34;&gt;Checked Exception&lt;/h2&gt;
+&lt;p&gt;E.g. Reading file whose path is given by user.
+Requires Catch or Specify Requirement.&lt;/p&gt;
+&lt;h2 id=&#34;unchecked-exception&#34;&gt;Unchecked Exception&lt;/h2&gt;
+&lt;p&gt;Don&amp;rsquo;t requires Catch or Specify Requirement.
+Indication of bug present in application.
+If application throw this kind of exception then application logic should be changed in such way that it doesn&amp;rsquo;t cause exception.
+These are internal to application and application can not anticipate or recover from.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Collection Data Structure</title>
       <link>http://localhost:1313/posts/collection-data-structure/</link>
       <pubDate>Sat, 10 Sep 2022 17:04:31 +0530</pubDate>
       <guid>http://localhost:1313/posts/collection-data-structure/</guid>
-      <description>Hierarchy Interface </description>
+      <description>&lt;h1 id=&#34;hierarchy&#34;&gt;Hierarchy&lt;/h1&gt;
+&lt;h2 id=&#34;interface&#34;&gt;Interface&lt;/h2&gt;
+&lt;h2&gt;&lt;/h2&gt;</description>
     </item>
     <item>
       <title>How to Know Worth of Something</title>
       <link>http://localhost:1313/posts/how-to-know-worth-of-something/</link>
       <pubDate>Sat, 10 Sep 2022 17:00:35 +0530</pubDate>
       <guid>http://localhost:1313/posts/how-to-know-worth-of-something/</guid>
-      <description>Why something is there? Thinking about why something exist, what is need of that thing gives great insights into why something is needed.&#xA;What would happen if somethign is there? This question tells about importance of that thing. What role does it play. Human nature is like it doesn&amp;rsquo;t know value of something until it is not there.</description>
+      <description>&lt;h1 id=&#34;why-something-is-there&#34;&gt;Why something is there?&lt;/h1&gt;
+&lt;p&gt;Thinking about why something exist, what is need of that thing gives great insights into why something is needed.&lt;/p&gt;
+&lt;h1 id=&#34;what-would-happen-if-somethign-is-there&#34;&gt;What would happen if somethign is there?&lt;/h1&gt;
+&lt;p&gt;This question tells about importance of that thing. What role does it play. Human nature is like it doesn&amp;rsquo;t know value of something until it is not there.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Interfaces in Java</title>
       <link>http://localhost:1313/posts/interfaces-in-java/</link>
       <pubDate>Wed, 07 Sep 2022 12:39:26 +0530</pubDate>
       <guid>http://localhost:1313/posts/interfaces-in-java/</guid>
-      <description>In java, whenever you pass some value to some function, the type of value that you pass to that function defines the contract. As long as your the values satisfies the contract you are good to go.&#xA;Interface is good example of it. Interaface can be created to enforce some contract.&#xA;Let&amp;rsquo;s take example of payment using some payment instrument like credit card, debit card or net banking.&#xA;What contract these all should satisfy so that amount can withdrawn from these.</description>
+      <description>&lt;p&gt;In java, whenever you pass some value to some function, the type of value that you pass to that function defines the contract. As long as your the values satisfies the contract you are good to go.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;Interface&lt;/code&gt; is good example of it. Interaface can be created to enforce some contract.&lt;/p&gt;
+&lt;p&gt;Let&amp;rsquo;s take example of payment using some payment instrument like credit card, debit card or net banking.&lt;/p&gt;
+&lt;p&gt;What contract these all should satisfy so that amount can withdrawn from these. It can be that amount should be debitable. As long as all these satisfy debitable contract they can be used for withdrawing money.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Abstract Class and Methods</title>
@@ -279,70 +767,163 @@
       <link>http://localhost:1313/posts/enum-in-java/</link>
       <pubDate>Tue, 06 Sep 2022 18:51:14 +0530</pubDate>
       <guid>http://localhost:1313/posts/enum-in-java/</guid>
-      <description>Often, in a project you have some constants that you use often. Most of the time they can be string and can have some data associated with them. In those cases, creating constant for them helps. Java provides something called enum classes.&#xA;enum Declaration enum instance methods boolean equals(Object obj) int compareTo(Object obj) String name(Object obj) int ordinal(Objec obj) static methods Object[] values() Object valueOf(String str) Reference Enum In Java</description>
+      <description>&lt;p&gt;Often, in a project you have some constants that you use often. Most of the time they can be string and can have some data associated with them. In those cases, creating constant for them helps. Java provides something called enum classes.&lt;/p&gt;
+&lt;h1 id=&#34;enum-declaration&#34;&gt;enum Declaration&lt;/h1&gt;
+&lt;h1 id=&#34;enum-instance-methods&#34;&gt;enum instance methods&lt;/h1&gt;
+&lt;h2 id=&#34;boolean-equalsobject-obj&#34;&gt;boolean equals(Object obj)&lt;/h2&gt;
+&lt;h2 id=&#34;int-comparetoobject-obj&#34;&gt;int compareTo(Object obj)&lt;/h2&gt;
+&lt;h2 id=&#34;string-nameobject-obj&#34;&gt;String name(Object obj)&lt;/h2&gt;
+&lt;h2 id=&#34;int-ordinalobjec-obj&#34;&gt;int ordinal(Objec obj)&lt;/h2&gt;
+&lt;h1 id=&#34;static-methods&#34;&gt;static methods&lt;/h1&gt;
+&lt;h2 id=&#34;object-values&#34;&gt;Object[] values()&lt;/h2&gt;
+&lt;h2 id=&#34;object-valueofstring-str&#34;&gt;Object valueOf(String str)&lt;/h2&gt;
+&lt;h1 id=&#34;reference&#34;&gt;Reference&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/javase/tutorial/java/javaOO/enum.html&#34;&gt;Enum In Java&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Surely You Are Joking Mr Feynman</title>
       <link>http://localhost:1313/posts/surely-you-are-joking-mr-feynman/</link>
       <pubDate>Tue, 06 Sep 2022 09:02:02 +0530</pubDate>
       <guid>http://localhost:1313/posts/surely-you-are-joking-mr-feynman/</guid>
-      <description>Don&amp;rsquo;t belive blindly in someone&amp;rsquo;s expertise, often people with most experience can be wrong don&amp;rsquo;t forget to have your own opinion and verify it.&#xA;While learning something you require toolbox, it can be book, person, habit or experience.</description>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Don&amp;rsquo;t belive blindly in someone&amp;rsquo;s expertise, often people with most experience can be wrong don&amp;rsquo;t forget to have your own opinion and verify it.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;While learning something you require toolbox, it can be book, person, habit or experience.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Testing Java Code Using Junit</title>
       <link>http://localhost:1313/posts/testing-java-code-using-junit/</link>
       <pubDate>Sun, 04 Sep 2022 11:37:32 +0530</pubDate>
       <guid>http://localhost:1313/posts/testing-java-code-using-junit/</guid>
-      <description>Conecpts Container&#xA;A node in test tree that contains other tests or container&#xA;Test&#xA;A method in test tree that checks the assertion.&#xA;Life Cycle methods&#xA;Methods which are executed at particular moment of execution of tree node. Generall they are marked using @BeforeEach, @AfterEach, @BeforeAll and @AfterAll.&#xA;Test Class&#xA;Any top-level class, static member class or nested class that contains at least one method i.e. container. Test classes must not be abstract and must have a single constructor.</description>
+      <description>&lt;h2 id=&#34;conecpts&#34;&gt;Conecpts&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Container&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A node in test tree that contains other tests or container&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Test&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A method in test tree that checks the assertion.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Life Cycle methods&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Methods which are executed at particular moment of execution of tree node. Generall they are marked using &lt;code&gt;@BeforeEach&lt;/code&gt;, &lt;code&gt;@AfterEach&lt;/code&gt;, &lt;code&gt;@BeforeAll&lt;/code&gt; and &lt;code&gt;@AfterAll&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Test Class&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Any top-level class, static member class or nested class that contains at least one method i.e. container. Test classes must not be abstract and must have a single constructor.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Separating Src and Class Files in Java</title>
       <link>http://localhost:1313/posts/separating-src-and-class-files-in-java/</link>
       <pubDate>Sat, 03 Sep 2022 15:54:33 +0530</pubDate>
       <guid>http://localhost:1313/posts/separating-src-and-class-files-in-java/</guid>
-      <description>src directory It is directory where all the .java file are stored. Generally in structure which your package should follow.&#xA;out directory It is directory where all the .class file are stored. It also follows structure of package.&#xA;Example&#xA;├── out │ └── com │ └── tw │ └── step │ └── graphics │ ├── Canvas.class │ ├── ShapesMain.class │ └── shapes │ ├── Circle.class │ └── Rectangle.class ├── shapes.jar └── src └── com └── tw └── step └── graphics ├── Canvas.</description>
+      <description>&lt;h1 id=&#34;src-directory&#34;&gt;src directory&lt;/h1&gt;
+&lt;p&gt;It is directory where all the &lt;code&gt;.java&lt;/code&gt; file are stored. Generally in structure which your package should follow.&lt;/p&gt;
+&lt;h1 id=&#34;out-directory&#34;&gt;out directory&lt;/h1&gt;
+&lt;p&gt;It is directory where all the &lt;code&gt;.class&lt;/code&gt; file are stored. It also follows structure of package.&lt;/p&gt;
+&lt;p&gt;Example&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;├── out
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│   └── com
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│       └── tw
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│           └── step
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│               └── graphics
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│                   ├── Canvas.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│                   ├── ShapesMain.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│                   └── shapes
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│                       ├── Circle.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│                       └── Rectangle.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;├── shapes.jar
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└── src
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    └── com
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        └── tw
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            └── step
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                └── graphics
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                    ├── Canvas.java
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                    ├── ShapesMain.java
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                    └── shapes
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                        ├── Circle.java
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                        └── Rectangle.java
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;how-to-separate&#34;&gt;How to separate&lt;/h1&gt;
+&lt;h2 id=&#34;compiling&#34;&gt;Compiling&lt;/h2&gt;
+&lt;p&gt;While compiling use follow following structure.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Jar Files in Java</title>
       <link>http://localhost:1313/posts/jar-files-in-java/</link>
       <pubDate>Sat, 03 Sep 2022 15:18:53 +0530</pubDate>
       <guid>http://localhost:1313/posts/jar-files-in-java/</guid>
-      <description>JAR file (Java Archive) JAR file is used to bundle the software files. This makes it easier to send across the devices and run it without hussle.&#xA;Syntax jar {ctxui}[vfmn0PMe] [jar-file] [manifest-file] [entry-point] [-C dir] files ... Options c : Create jar file. t : Print content of jar file. C : Change to specified directory. e : To indicate that entry point is mensioned in command. x : To extract the files from jar file.</description>
+      <description>&lt;h1 id=&#34;jar-file-java-archive&#34;&gt;JAR file (Java Archive)&lt;/h1&gt;
+&lt;p&gt;JAR file is used to bundle the software files. This makes it easier to send across the devices and run it without hussle.&lt;/p&gt;
+&lt;h3 id=&#34;syntax&#34;&gt;Syntax&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;jar &lt;span style=&#34;color:#f92672&#34;&gt;{&lt;/span&gt;ctxui&lt;span style=&#34;color:#f92672&#34;&gt;}[&lt;/span&gt;vfmn0PMe&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;jar-file&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;manifest-file&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;entry-point&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;-C dir&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; files ...
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;options&#34;&gt;Options&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;c&lt;/code&gt; : Create jar file.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;t&lt;/code&gt; : Print content of jar file.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;C&lt;/code&gt; : Change to specified directory.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;e&lt;/code&gt; : To indicate that entry point is mensioned in command.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;x&lt;/code&gt; : To extract the files from jar file.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;u&lt;/code&gt; : To update the existing archive.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;m&lt;/code&gt; : To specify the manifest file path.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;E.g.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Packages in Java</title>
       <link>http://localhost:1313/posts/packages-in-java/</link>
       <pubDate>Sat, 03 Sep 2022 11:27:21 +0530</pubDate>
       <guid>http://localhost:1313/posts/packages-in-java/</guid>
-      <description>Package Package is group of related types.&#xA;Types here mean&#xA;classes interfaces E.g. java.lang is package with basec classes of java, java.io is package with reading and writing classes&#xA;Creating package First, you have to decide on package name. You have to mension package name in each file which is to be included in that package.&#xA;package com.example.className; It must be first line of file. Each file can belong to only one package which means we can&amp;rsquo;t write above line more than once in file.</description>
+      <description>&lt;h1 id=&#34;package&#34;&gt;Package&lt;/h1&gt;
+&lt;p&gt;Package is group of related types.&lt;/p&gt;
+&lt;p&gt;Types here mean&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;classes&lt;/li&gt;
+&lt;li&gt;interfaces&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;E.g. &lt;code&gt;java.lang&lt;/code&gt; is package with basec classes of java, &lt;code&gt;java.io&lt;/code&gt; is package with reading and writing classes&lt;/p&gt;
+&lt;h1 id=&#34;creating-package&#34;&gt;Creating package&lt;/h1&gt;
+&lt;p&gt;First, you have to decide on package name. You have to mension package name in each file which is to be included in that package.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-java&#34; data-lang=&#34;java&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;package&lt;/span&gt; com.example.className;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;It must be first line of file. Each file can belong to only one package which means we can&amp;rsquo;t write above line more than once in file.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Debugging in Chrome</title>
       <link>http://localhost:1313/posts/debugging-in-chrome/</link>
       <pubDate>Thu, 01 Sep 2022 18:38:52 +0530</pubDate>
       <guid>http://localhost:1313/posts/debugging-in-chrome/</guid>
-      <description>How to debug in chrome? Most obvious answer will be console.log. But writing console.log all over the places can get messy.&#xA;But there are some easy ways to do that.&#xA;Live Expression Open DevTools &amp;gt; Go to console tab &amp;gt; click on eye like symbol&#xA;Type expressin that you wanna watch. This expression will be maintained for all the site you visit. Instead of flooding your console it will show the live value.</description>
+      <description>&lt;p&gt;How to debug in chrome? Most obvious answer will be &lt;code&gt;console.log&lt;/code&gt;.
+But writing console.log all over the places can get messy.&lt;/p&gt;
+&lt;p&gt;But there are some easy ways to do that.&lt;/p&gt;
+&lt;h1 id=&#34;live-expression&#34;&gt;Live Expression&lt;/h1&gt;
+&lt;p&gt;Open DevTools &amp;gt; Go to console tab &amp;gt; click on eye like symbol&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/debugging-in-chrome/live-expression-eye-symbol.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;Type expressin that you wanna watch. This expression will be maintained for all the site you visit. Instead of flooding your console it will show the live value.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Isolation Property</title>
       <link>http://localhost:1313/posts/isolation-property/</link>
       <pubDate>Thu, 01 Sep 2022 17:48:22 +0530</pubDate>
       <guid>http://localhost:1313/posts/isolation-property/</guid>
-      <description>z-index Z index is used to push the element to behind some other element on HTML page.&#xA;Syntax :&#xA;z-index: &amp;lt;number&amp;gt;; But z-index by default pushed it to the back of element with respect to whole document.&#xA;But sometime this is not case. We want to push the element to back in particular group of elements and not with respect to document elements.&#xA;So in that case you can use isolation property on parent element to isolate it from other element in document and then you can put z-index on it.</description>
+      <description>&lt;h3 id=&#34;z-index&#34;&gt;z-index&lt;/h3&gt;
+&lt;p&gt;Z index is used to push the element to behind some other element on HTML page.&lt;/p&gt;
+&lt;p&gt;Syntax :&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;z-index&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;:&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;number&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;But z-index by default pushed it to the back of element with respect to whole document.&lt;/p&gt;
+&lt;p&gt;But sometime this is not case. We want to push the element to back in particular group of elements and not with respect to document elements.&lt;/p&gt;
+&lt;p&gt;So in that case you can use isolation property on parent element to isolate it from other element in document and then you can put z-index on it.
+Isolation property takes value &lt;code&gt;isolate&lt;/code&gt;, &lt;code&gt;revert&lt;/code&gt;, &lt;code&gt;revert-layer&lt;/code&gt;.
+To make make z-index work relative to particular group of elements then use &lt;code&gt;isolate&lt;/code&gt; value with &lt;code&gt;isolation&lt;/code&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Design Paradigm</title>
       <link>http://localhost:1313/posts/design-paradigm/</link>
       <pubDate>Sat, 27 Aug 2022 17:54:59 +0530</pubDate>
       <guid>http://localhost:1313/posts/design-paradigm/</guid>
-      <description>I have always had problem with finding the right way to make data and UI interact. There are many front end framework that makes this problem easier like React, Angular, vue etc. But I always wanted to discover pattern myself to solve this problem. That pattern should be elegant enough to solve this problem but should make it easier to add new problem.</description>
+      <description>&lt;p&gt;I have always had problem with finding the right way to make data and UI interact.
+There are many front end framework that makes this problem easier like React, Angular, vue etc. But I always wanted to discover pattern myself to solve this problem. That pattern should be elegant enough to solve this problem but should make it easier to add new problem.&lt;/p&gt;</description>
     </item>
     <item>
       <title>First Post</title>
       <link>http://localhost:1313/posts/first-post/</link>
       <pubDate>Sat, 27 Aug 2022 17:21:38 +0530</pubDate>
       <guid>http://localhost:1313/posts/first-post/</guid>
-      <description>My favorite quote It is always impossible until it is done. - Nelson Mandela</description>
+      <description>&lt;h1 id=&#34;my-favorite-quote&#34;&gt;My favorite quote&lt;/h1&gt;
+&lt;p&gt;It is always impossible until it is done. - Nelson Mandela&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

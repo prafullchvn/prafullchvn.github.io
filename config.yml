@@ -3,8 +3,6 @@ languageCode: en-us
 title: Welcome to Prafull's blog
 theme: paperMod
 params:
-  comments: true
-  ShowShareButtons: true
   ShowCodeCopyButtons: true
   profileMode:
     enabled: true
@@ -15,12 +13,10 @@ params:
     imageWidth: 120 # custom size
     imageHeight: 120 # custom size
     buttons:
-      # - name: Archive
-      #   url: '/archive'
+      - name: Archive
+        url: '/archive'
       - name: Infrastructure & Devops
         url: '/infra'
-      - name: Posts
-        url: '/posts'
       - name: Github
         url: 'https://github.com/prafullchvn'
 
@@ -39,6 +35,5 @@ languages:
       series: series
     menu:
       main:
-        - name: Posts
-          url: /posts
-disqusShortname: prafullchvn-github-io-1
+        - name: Archive
+          url: /archive

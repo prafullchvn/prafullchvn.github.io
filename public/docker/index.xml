@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Dockers on Welcome to Prafull&#39;s blog</title>
     <link>http://localhost:1313/docker/</link>
     <description>Recent content in Dockers on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
-    <language>en</language>
+    <language>en-us</language>
     <lastBuildDate>Sun, 09 Jun 2024 20:44:31 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/docker/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +13,10 @@
       <link>http://localhost:1313/docker/multi-arch-build-using-colima/</link>
       <pubDate>Sun, 09 Jun 2024 20:44:31 +0530</pubDate>
       <guid>http://localhost:1313/docker/multi-arch-build-using-colima/</guid>
-      <description>Multi-profiles management One of the most exciting Colima features is instances management. To do so, Colima is using profiles.&#xA;To create an instance with a profile name, add the -p flag to the command line. For example, colima start -p funny_profile will create a default instance withfunny_profileas profile name.colima start -p intel -a x86_64 -c 1will start an intel instance with 1 CPU using theintelname.&#xA;You can retrieve your current profiles by running colima list.</description>
+      <description>&lt;h3 id=&#34;multi-profiles-management&#34;&gt;Multi-profiles management&lt;/h3&gt;
+&lt;p&gt;One of the most exciting Colima features is instances management. To do so, Colima is using profiles.&lt;/p&gt;
+&lt;p&gt;To create an instance with a profile name, add the &lt;code&gt;-p&lt;/code&gt; flag to the command line. For example, &lt;code&gt;colima start -p funny_profile&lt;/code&gt; will create a default instance with&lt;code&gt;funny_profile&lt;/code&gt;as profile name.&lt;code&gt;colima start -p intel -a x86_64 -c 1&lt;/code&gt;will start an intel instance with 1 CPU using the&lt;code&gt;intel&lt;/code&gt;name.&lt;/p&gt;
+&lt;p&gt;You can retrieve your current profiles by running &lt;code&gt;colima list&lt;/code&gt;.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

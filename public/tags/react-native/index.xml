@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>React-Native on Welcome to Prafull&#39;s blog</title>
     <link>http://localhost:1313/tags/react-native/</link>
     <description>Recent content in React-Native on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
-    <language>en</language>
+    <language>en-us</language>
     <lastBuildDate>Thu, 17 Nov 2022 10:50:21 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/react-native/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,28 +13,92 @@
       <link>http://localhost:1313/posts/codepush/</link>
       <pubDate>Thu, 17 Nov 2022 10:50:21 +0530</pubDate>
       <guid>http://localhost:1313/posts/codepush/</guid>
-      <description>Codepush is feature that allows to make changes in code on live application.&#xA;Codepush is microsoft solution to update code. Only JS code (in case of React Native). Fastest way to apply quick changes Codepush supports React Native. In Case of react native, using codepush we can make changes in JS code only. Setting up Codepush&#xA;In order to implement there are 4 broader steps.&#xA;Create app on app center. Implement SDK in project.</description>
+      <description>&lt;p&gt;Codepush is feature that allows to make changes in code on live application.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Codepush is microsoft solution to update code.&lt;/li&gt;
+&lt;li&gt;Only JS code (in case of React Native).&lt;/li&gt;
+&lt;li&gt;Fastest way to apply quick changes&lt;/li&gt;
+&lt;li&gt;Codepush supports React Native.&lt;/li&gt;
+&lt;li&gt;In Case of react native, using codepush we can make changes in JS code only.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/codepush-setup/codepush.jpeg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;Setting up Codepush&lt;/p&gt;
+&lt;p&gt;In order to implement there are 4 broader steps.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Create app on app center.&lt;/li&gt;
+&lt;li&gt;Implement SDK in project.&lt;/li&gt;
+&lt;li&gt;Uploading changes to app center.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Before diving deeper in installation, you need react-native version 69 or lower for codepush to work.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Testing in React Native Project</title>
       <link>http://localhost:1313/posts/testing-in-react-native-project/</link>
       <pubDate>Fri, 21 Oct 2022 08:33:45 +0530</pubDate>
       <guid>http://localhost:1313/posts/testing-in-react-native-project/</guid>
-      <description>Setup npm install --save-dev @testing-library/react-native --legacy-peer-deps Jest function Syntax -&#xA;expecte(actual).______; // where _____ you can put building method to assert further Jest Api functions General functions expect(value).toEqual(someOtherValue); expect(value).toStrictEqual(someOtherValue); expect(value).toMatch(/someRegex/); expect(someObject).toMatchObject(subsetOfObject); expect(value).toBeTruth(); expect(value).toBeFalsy(); expect(value).toBeDefined(); expect(value).toBeUndefined(); expect(value).toBeNull(); expect(value).toBeNaN(); Based on assertion made expect.assertions(3); // ensures that 3 assertion have been made in test expect.hasAssertions(); // ensures that test have at least one assertion Asserting the array You can check whether array have particular value or not.</description>
+      <description>&lt;h1 id=&#34;setup&#34;&gt;Setup&lt;/h1&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npm install --save-dev @testing-library/react-native --legacy-peer-deps
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;jest-function&#34;&gt;Jest function&lt;/h1&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expecte&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;actual&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;______&lt;/span&gt;; &lt;span style=&#34;color:#75715e&#34;&gt;// where _____ you can put building method to assert further
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;jest-api-functions&#34;&gt;Jest Api functions&lt;/h2&gt;
+&lt;h3 id=&#34;general-functions&#34;&gt;General functions&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toEqual&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;someOtherValue&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toStrictEqual&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;someOtherValue&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toMatch&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;/someRegex/&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;someObject&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toMatchObject&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;subsetOfObject&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeTruth&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeFalsy&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeDefined&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeUndefined&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeNull&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeNaN&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;based-on-assertion-made&#34;&gt;Based on assertion made&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;assertions&lt;/span&gt;(&lt;span style=&#34;color:#ae81ff&#34;&gt;3&lt;/span&gt;); &lt;span style=&#34;color:#75715e&#34;&gt;// ensures that 3 assertion have been made in test
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;hasAssertions&lt;/span&gt;(); &lt;span style=&#34;color:#75715e&#34;&gt;// ensures that test have at least one assertion
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;asserting-the-array&#34;&gt;Asserting the array&lt;/h3&gt;
+&lt;p&gt;You can check whether array have particular value or not.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Useeffect Hook in React</title>
       <link>http://localhost:1313/posts/useeffect-hook-in-react/</link>
       <pubDate>Wed, 19 Oct 2022 16:31:43 +0530</pubDate>
       <guid>http://localhost:1313/posts/useeffect-hook-in-react/</guid>
-      <description>useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.&#xA;Without dependency Following version of useEffect runs the callback each time the component that it is used in is rendered.&#xA;Syntax -&#xA;useEffect(() =&amp;gt; { /** * some code here */ }); With dependency Following version of useEffect is executed each time depedency is changes.</description>
+      <description>&lt;p&gt;useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.&lt;/p&gt;
+&lt;h1 id=&#34;without-dependency&#34;&gt;Without dependency&lt;/h1&gt;
+&lt;p&gt;Following version of useEffect runs the callback each time the component that it is used in is rendered.&lt;/p&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;useEffect&lt;/span&gt;(() =&amp;gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#75715e&#34;&gt;/**
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;   * some code here
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;   */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;});
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;with-dependency&#34;&gt;With dependency&lt;/h1&gt;
+&lt;p&gt;Following version of useEffect is executed each time depedency is changes. Dependency are passed as second argument to useEffect hook in form of array.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Problems while setting Up React Native developer environment</title>
       <link>http://localhost:1313/posts/setting-up-react-native-env/</link>
       <pubDate>Tue, 18 Oct 2022 18:21:01 +0530</pubDate>
       <guid>http://localhost:1313/posts/setting-up-react-native-env/</guid>
-      <description>Build failed. Failed to execute the installDebug command in android. This problem happens mainly when your virtual device is running less on memory and is trying to install new build but failing because of insufficient storage.&#xA;To solve this -&#xA;Uninstall the previous build and try running build again. Wipe the data of virtual device You can do this by going to virtual device manager. Then Click vertical ellipsis symbol. Click on option to wipe data.</description>
+      <description>&lt;h1 id=&#34;build-failed-failed-to-execute-the-installdebug-command-in-android&#34;&gt;Build failed. Failed to execute the installDebug command in android.&lt;/h1&gt;
+&lt;p&gt;This problem happens mainly when your virtual device is running less on memory and is trying to install new build but failing because of insufficient storage.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;To solve this -&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Uninstall the previous build and try running build again.&lt;/li&gt;
+&lt;li&gt;Wipe the data of virtual device
+&lt;ol&gt;
+&lt;li&gt;You can do this by going to virtual device manager.&lt;/li&gt;
+&lt;li&gt;Then Click vertical ellipsis symbol.&lt;/li&gt;
+&lt;li&gt;Click on option to wipe data.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;If above steps doesn&amp;rsquo;t work then re-create the virtual device.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;To avoid this problem -&lt;/strong&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posts on Welcome to Prafull&#39;s blog</title>
     <link>http://localhost:1313/posts/</link>
     <description>Recent content in Posts on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
-    <language>en</language>
+    <language>en-us</language>
     <lastBuildDate>Fri, 13 Jan 2023 16:45:36 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,112 +13,270 @@
       <link>http://localhost:1313/posts/kubernetes-references/</link>
       <pubDate>Fri, 13 Jan 2023 16:45:36 +0530</pubDate>
       <guid>http://localhost:1313/posts/kubernetes-references/</guid>
-      <description>Kubernetes working https://www.ibm.com/topics/kubernetes&#xA;Docker vs Kubernetes https://www.atlassian.com/microservices/microservices-architecture/kubernetes-vs-docker&#xA;https://azure.microsoft.com/en-in/solutions/kubernetes-vs-docker/#:~:text=Kubernetes%20is%20open%2Dsource%20orchestration,containers%2C%20deployed%20across%20multiple%20servers.&#xA;Kubernetes Namespace https://www.vmware.com/topics/glossary/content/kubernetes-namespace.html#:~:text=Namespaces%20are%20a%20way%20to,to%20communicate%20with%20each%20other.&#xA;Kubectl https://kubernetes.io/docs/reference/kubectl/#in-cluster-authentication-and-namespace-overrides</description>
+      <description>&lt;h1 id=&#34;kubernetes-working&#34;&gt;Kubernetes working&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.ibm.com/topics/kubernetes&#34;&gt;https://www.ibm.com/topics/kubernetes&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id=&#34;docker-vs-kubernetes&#34;&gt;Docker vs Kubernetes&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.atlassian.com/microservices/microservices-architecture/kubernetes-vs-docker&#34;&gt;https://www.atlassian.com/microservices/microservices-architecture/kubernetes-vs-docker&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://azure.microsoft.com/en-in/solutions/kubernetes-vs-docker/#:~:text=Kubernetes%20is%20open%2Dsource%20orchestration,containers%2C%20deployed%20across%20multiple%20servers&#34;&gt;https://azure.microsoft.com/en-in/solutions/kubernetes-vs-docker/#:~:text=Kubernetes%20is%20open%2Dsource%20orchestration,containers%2C%20deployed%20across%20multiple%20servers&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;kubernetes-namespace&#34;&gt;Kubernetes Namespace&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.vmware.com/topics/glossary/content/kubernetes-namespace.html#:~:text=Namespaces%20are%20a%20way%20to,to%20communicate%20with%20each%20other&#34;&gt;https://www.vmware.com/topics/glossary/content/kubernetes-namespace.html#:~:text=Namespaces%20are%20a%20way%20to,to%20communicate%20with%20each%20other&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;kubectl&#34;&gt;Kubectl&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://kubernetes.io/docs/reference/kubectl/#in-cluster-authentication-and-namespace-overrides&#34;&gt;https://kubernetes.io/docs/reference/kubectl/#in-cluster-authentication-and-namespace-overrides&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Docker References</title>
       <link>http://localhost:1313/posts/docker-references/</link>
       <pubDate>Thu, 12 Jan 2023 17:28:43 +0530</pubDate>
       <guid>http://localhost:1313/posts/docker-references/</guid>
-      <description>What are layers in docker image? https://www.howtogeek.com/devops/what-are-docker-image-layers/#:~:text=What%20are%20Layers%3F,don&#39;t%20affect%20the%20filesystem.&#xA;Ways of communication between docker cli and docker api Docker overview https://docs.docker.com/get-started/overview/#:~:text=The%20Docker%20client%20and%20daemon%20communicate%20using%20a%20REST%20API,of%20a%20set%20of%20containers.&#xA;Docker cheetsheat https://collabnix.com/docker-cheatsheet/&#xA;Docker tag https://www.baeldung.com/ops/docker-tag#:~:text=The%20Docker%20tag%20helps%20maintain,similar%20to%20a%20specific%20commit.</description>
+      <description>&lt;h1 id=&#34;what-are-layers-in-docker-image&#34;&gt;What are layers in docker image?&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.howtogeek.com/devops/what-are-docker-image-layers/#:~:text=What%20are%20Layers%3F,don%27t%20affect%20the%20filesystem&#34;&gt;https://www.howtogeek.com/devops/what-are-docker-image-layers/#:~:text=What%20are%20Layers%3F,don&#39;t%20affect%20the%20filesystem&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;ways-of-communication-between-docker-cli-and-docker-api&#34;&gt;Ways of communication between docker cli and docker api&lt;/h1&gt;
+&lt;h1 id=&#34;docker-overview&#34;&gt;Docker overview&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://docs.docker.com/get-started/overview/#:~:text=The%20Docker%20client%20and%20daemon%20communicate%20using%20a%20REST%20API,of%20a%20set%20of%20containers&#34;&gt;https://docs.docker.com/get-started/overview/#:~:text=The%20Docker%20client%20and%20daemon%20communicate%20using%20a%20REST%20API,of%20a%20set%20of%20containers&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;docker-cheetsheat&#34;&gt;Docker cheetsheat&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://collabnix.com/docker-cheatsheet/&#34;&gt;https://collabnix.com/docker-cheatsheet/&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id=&#34;docker-tag&#34;&gt;Docker tag&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.baeldung.com/ops/docker-tag#:~:text=The%20Docker%20tag%20helps%20maintain,similar%20to%20a%20specific%20commit&#34;&gt;https://www.baeldung.com/ops/docker-tag#:~:text=The%20Docker%20tag%20helps%20maintain,similar%20to%20a%20specific%20commit&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Codepush Setup for Android</title>
       <link>http://localhost:1313/posts/codepush/</link>
       <pubDate>Thu, 17 Nov 2022 10:50:21 +0530</pubDate>
       <guid>http://localhost:1313/posts/codepush/</guid>
-      <description>Codepush is feature that allows to make changes in code on live application.&#xA;Codepush is microsoft solution to update code. Only JS code (in case of React Native). Fastest way to apply quick changes Codepush supports React Native. In Case of react native, using codepush we can make changes in JS code only. Setting up Codepush&#xA;In order to implement there are 4 broader steps.&#xA;Create app on app center. Implement SDK in project.</description>
+      <description>&lt;p&gt;Codepush is feature that allows to make changes in code on live application.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Codepush is microsoft solution to update code.&lt;/li&gt;
+&lt;li&gt;Only JS code (in case of React Native).&lt;/li&gt;
+&lt;li&gt;Fastest way to apply quick changes&lt;/li&gt;
+&lt;li&gt;Codepush supports React Native.&lt;/li&gt;
+&lt;li&gt;In Case of react native, using codepush we can make changes in JS code only.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/codepush-setup/codepush.jpeg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;Setting up Codepush&lt;/p&gt;
+&lt;p&gt;In order to implement there are 4 broader steps.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Create app on app center.&lt;/li&gt;
+&lt;li&gt;Implement SDK in project.&lt;/li&gt;
+&lt;li&gt;Uploading changes to app center.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Before diving deeper in installation, you need react-native version 69 or lower for codepush to work.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Destraction Quote</title>
       <link>http://localhost:1313/posts/destraction-quote/</link>
       <pubDate>Tue, 25 Oct 2022 16:38:16 +0530</pubDate>
       <guid>http://localhost:1313/posts/destraction-quote/</guid>
-      <description>Distaction at its core is just confusion about what matters.</description>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Distaction at its core is just confusion about what matters.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Refactoring variable or keyword in Vscode</title>
       <link>http://localhost:1313/posts/refactoring-var-name-in-vscode/</link>
       <pubDate>Tue, 25 Oct 2022 12:38:08 +0530</pubDate>
       <guid>http://localhost:1313/posts/refactoring-var-name-in-vscode/</guid>
-      <description>To refactor the variable name in particular file in vscode.&#xA;Take cursor to the variable name and press f2 to change name. To see the priview where all the change will be applied press shift + f2.&#xA;Refactoring something which is not the variable name&#xA;Press command + shift + f2 Expanding the drop down you will get an option to replace. If you wanna skip some file, then you can hover over file and press cross in front of that file to skip that file from being changed.</description>
+      <description>&lt;p&gt;To refactor the variable name in particular file in vscode.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Take cursor to the variable name and press f2 to change name.
+To see the priview where all the change will be applied press shift + f2.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Refactoring something which is not the variable name&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Press command + shift + f2&lt;/li&gt;
+&lt;li&gt;Expanding the drop down you will get an option to replace.&lt;/li&gt;
+&lt;li&gt;If you wanna skip some file, then you can hover over file and press cross in front of that file to skip that file from being changed.&lt;/li&gt;
+&lt;li&gt;Here you get optin to change selective file by hovering over search results.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     <item>
       <title>Testing in React Native Project</title>
       <link>http://localhost:1313/posts/testing-in-react-native-project/</link>
       <pubDate>Fri, 21 Oct 2022 08:33:45 +0530</pubDate>
       <guid>http://localhost:1313/posts/testing-in-react-native-project/</guid>
-      <description>Setup npm install --save-dev @testing-library/react-native --legacy-peer-deps Jest function Syntax -&#xA;expecte(actual).______; // where _____ you can put building method to assert further Jest Api functions General functions expect(value).toEqual(someOtherValue); expect(value).toStrictEqual(someOtherValue); expect(value).toMatch(/someRegex/); expect(someObject).toMatchObject(subsetOfObject); expect(value).toBeTruth(); expect(value).toBeFalsy(); expect(value).toBeDefined(); expect(value).toBeUndefined(); expect(value).toBeNull(); expect(value).toBeNaN(); Based on assertion made expect.assertions(3); // ensures that 3 assertion have been made in test expect.hasAssertions(); // ensures that test have at least one assertion Asserting the array You can check whether array have particular value or not.</description>
+      <description>&lt;h1 id=&#34;setup&#34;&gt;Setup&lt;/h1&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npm install --save-dev @testing-library/react-native --legacy-peer-deps
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;jest-function&#34;&gt;Jest function&lt;/h1&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expecte&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;actual&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;______&lt;/span&gt;; &lt;span style=&#34;color:#75715e&#34;&gt;// where _____ you can put building method to assert further
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;jest-api-functions&#34;&gt;Jest Api functions&lt;/h2&gt;
+&lt;h3 id=&#34;general-functions&#34;&gt;General functions&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toEqual&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;someOtherValue&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toStrictEqual&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;someOtherValue&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toMatch&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;/someRegex/&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;someObject&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toMatchObject&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;subsetOfObject&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeTruth&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeFalsy&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeDefined&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeUndefined&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeNull&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;).&lt;span style=&#34;color:#a6e22e&#34;&gt;toBeNaN&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;based-on-assertion-made&#34;&gt;Based on assertion made&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;assertions&lt;/span&gt;(&lt;span style=&#34;color:#ae81ff&#34;&gt;3&lt;/span&gt;); &lt;span style=&#34;color:#75715e&#34;&gt;// ensures that 3 assertion have been made in test
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;expect&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;hasAssertions&lt;/span&gt;(); &lt;span style=&#34;color:#75715e&#34;&gt;// ensures that test have at least one assertion
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;asserting-the-array&#34;&gt;Asserting the array&lt;/h3&gt;
+&lt;p&gt;You can check whether array have particular value or not.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Altriusm Quote by Dalai Lama</title>
       <link>http://localhost:1313/posts/altriusm-quote-by-dalai-lama/</link>
       <pubDate>Thu, 20 Oct 2022 09:32:28 +0530</pubDate>
       <guid>http://localhost:1313/posts/altriusm-quote-by-dalai-lama/</guid>
-      <description>“Idealistic as it may sound, altruism should be the driving force in business, not just competition and a desire for wealth.”&#xA;&amp;ndash; Dalai Lama</description>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;“Idealistic as it may sound, altruism should be the driving force in business, not just competition and a desire for wealth.”&lt;/p&gt;
+&lt;p&gt;&amp;ndash; &lt;!-- raw HTML omitted --&gt;Dalai Lama&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Mistakes Done While Using Usestate Hook</title>
       <link>http://localhost:1313/posts/mistakes-done-while-using-usestate-hook/</link>
       <pubDate>Wed, 19 Oct 2022 16:56:43 +0530</pubDate>
       <guid>http://localhost:1313/posts/mistakes-done-while-using-usestate-hook/</guid>
-      <description>Mistakes while using non primitve state Same reference problem When state is of non primitive type then comparison is done based on reference. So even if value is changed but reference is same then it won&amp;rsquo;t execute the render the component again. To avoid this create copy of the state the pass it to setter of state.&#xA;To avoid this&#xA;In case of object, you can create copy by using spread operator for unchanged part of state and then putting changed part to be merged with it.</description>
+      <description>&lt;h1 id=&#34;mistakes-while-using-non-primitve-state&#34;&gt;Mistakes while using non primitve state&lt;/h1&gt;
+&lt;h2 id=&#34;same-reference-problem&#34;&gt;Same reference problem&lt;/h2&gt;
+&lt;p&gt;When state is of non primitive type then comparison is done based on reference. So even if value is changed but reference is same then it won&amp;rsquo;t execute the render the component again. To avoid this create copy of the state the pass it to setter of state.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;To avoid this&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;In case of object, you can create copy by using spread operator for unchanged part of state and then putting changed part to be merged with it.&lt;/li&gt;
+&lt;li&gt;In case of array, you can spread elements using spread operator or use slice function to create copy.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;different-reference-but-same-values&#34;&gt;Different reference but same values&lt;/h2&gt;
+&lt;p&gt;When values of object is same but reference is changed even then it will execute callback again.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Useeffect Hook in React</title>
       <link>http://localhost:1313/posts/useeffect-hook-in-react/</link>
       <pubDate>Wed, 19 Oct 2022 16:31:43 +0530</pubDate>
       <guid>http://localhost:1313/posts/useeffect-hook-in-react/</guid>
-      <description>useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.&#xA;Without dependency Following version of useEffect runs the callback each time the component that it is used in is rendered.&#xA;Syntax -&#xA;useEffect(() =&amp;gt; { /** * some code here */ }); With dependency Following version of useEffect is executed each time depedency is changes.</description>
+      <description>&lt;p&gt;useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.&lt;/p&gt;
+&lt;h1 id=&#34;without-dependency&#34;&gt;Without dependency&lt;/h1&gt;
+&lt;p&gt;Following version of useEffect runs the callback each time the component that it is used in is rendered.&lt;/p&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;useEffect&lt;/span&gt;(() =&amp;gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#75715e&#34;&gt;/**
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;   * some code here
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;   */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;});
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;with-dependency&#34;&gt;With dependency&lt;/h1&gt;
+&lt;p&gt;Following version of useEffect is executed each time depedency is changes. Dependency are passed as second argument to useEffect hook in form of array.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Problems while setting Up React Native developer environment</title>
       <link>http://localhost:1313/posts/setting-up-react-native-env/</link>
       <pubDate>Tue, 18 Oct 2022 18:21:01 +0530</pubDate>
       <guid>http://localhost:1313/posts/setting-up-react-native-env/</guid>
-      <description>Build failed. Failed to execute the installDebug command in android. This problem happens mainly when your virtual device is running less on memory and is trying to install new build but failing because of insufficient storage.&#xA;To solve this -&#xA;Uninstall the previous build and try running build again. Wipe the data of virtual device You can do this by going to virtual device manager. Then Click vertical ellipsis symbol. Click on option to wipe data.</description>
+      <description>&lt;h1 id=&#34;build-failed-failed-to-execute-the-installdebug-command-in-android&#34;&gt;Build failed. Failed to execute the installDebug command in android.&lt;/h1&gt;
+&lt;p&gt;This problem happens mainly when your virtual device is running less on memory and is trying to install new build but failing because of insufficient storage.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;To solve this -&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Uninstall the previous build and try running build again.&lt;/li&gt;
+&lt;li&gt;Wipe the data of virtual device
+&lt;ol&gt;
+&lt;li&gt;You can do this by going to virtual device manager.&lt;/li&gt;
+&lt;li&gt;Then Click vertical ellipsis symbol.&lt;/li&gt;
+&lt;li&gt;Click on option to wipe data.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;If above steps doesn&amp;rsquo;t work then re-create the virtual device.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;To avoid this problem -&lt;/strong&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Things to Know When Programming in Oop</title>
       <link>http://localhost:1313/posts/things-to-know-when-programming-in-oop/</link>
       <pubDate>Fri, 16 Sep 2022 08:52:59 +0530</pubDate>
       <guid>http://localhost:1313/posts/things-to-know-when-programming-in-oop/</guid>
-      <description>Things to keep in mind Read the problem statement correctly&#xA;Think in the domain&#xA;Use constants instead of magic numbers&#xA;Avoid using primitives&#xA;Law of demeter ( don&amp;rsquo;t talk to friends of friends )&#xA;Avoid using static methods&#xA;Tell don&amp;rsquo;t ask rule&#xA;Structuring tests i.e. arrangement, action and assertion (3A rule)&#xA;Have richer exceptions i.e. capture data in the exceptions. Suffix exception classes with Exception&#xA;Use this to invoke method in a method if it is taking argument of the same type</description>
+      <description>&lt;h1 id=&#34;things-to-keep-in-mind&#34;&gt;Things to keep in mind&lt;/h1&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Read the problem statement correctly&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Think in the domain&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Use constants instead of magic numbers&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Avoid using primitives&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Law of demeter ( don&amp;rsquo;t talk to friends of friends )&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Avoid using static methods&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Tell don&amp;rsquo;t ask rule&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Structuring tests i.e. arrangement, action and assertion (3A rule)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Have richer exceptions i.e. capture data in the exceptions. Suffix exception classes with &lt;code&gt;Exception&lt;/code&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Use &lt;code&gt;this&lt;/code&gt; to invoke method in a method if it is taking argument of the same type&lt;/p&gt;</description>
     </item>
     <item>
       <title>Multithreading in Java</title>
       <link>http://localhost:1313/posts/multithreading-in-java/</link>
       <pubDate>Tue, 13 Sep 2022 14:07:57 +0530</pubDate>
       <guid>http://localhost:1313/posts/multithreading-in-java/</guid>
-      <description>References Concurrency&#xA;Higher Level Concurrency Object</description>
+      <description>&lt;h1 id=&#34;references&#34;&gt;References&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html&#34;&gt;Concurrency&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/javase/tutorial/essential/concurrency/highlevel.html&#34;&gt;Higher Level Concurrency Object&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Exception in Java</title>
       <link>http://localhost:1313/posts/exception-in-java/</link>
       <pubDate>Tue, 13 Sep 2022 09:03:42 +0530</pubDate>
       <guid>http://localhost:1313/posts/exception-in-java/</guid>
-      <description>Catch or Specify Requirement Types of Exeception Checked Exception E.g. Reading file whose path is given by user. Requires Catch or Specify Requirement.&#xA;Unchecked Exception Don&amp;rsquo;t requires Catch or Specify Requirement. Indication of bug present in application. If application throw this kind of exception then application logic should be changed in such way that it doesn&amp;rsquo;t cause exception. These are internal to application and application can not anticipate or recover from.</description>
+      <description>&lt;h1 id=&#34;catch-or-specify-requirement&#34;&gt;Catch or Specify Requirement&lt;/h1&gt;
+&lt;h1 id=&#34;types-of-exeception&#34;&gt;Types of Exeception&lt;/h1&gt;
+&lt;h2 id=&#34;checked-exception&#34;&gt;Checked Exception&lt;/h2&gt;
+&lt;p&gt;E.g. Reading file whose path is given by user.
+Requires Catch or Specify Requirement.&lt;/p&gt;
+&lt;h2 id=&#34;unchecked-exception&#34;&gt;Unchecked Exception&lt;/h2&gt;
+&lt;p&gt;Don&amp;rsquo;t requires Catch or Specify Requirement.
+Indication of bug present in application.
+If application throw this kind of exception then application logic should be changed in such way that it doesn&amp;rsquo;t cause exception.
+These are internal to application and application can not anticipate or recover from.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Collection Data Structure</title>
       <link>http://localhost:1313/posts/collection-data-structure/</link>
       <pubDate>Sat, 10 Sep 2022 17:04:31 +0530</pubDate>
       <guid>http://localhost:1313/posts/collection-data-structure/</guid>
-      <description>Hierarchy Interface </description>
+      <description>&lt;h1 id=&#34;hierarchy&#34;&gt;Hierarchy&lt;/h1&gt;
+&lt;h2 id=&#34;interface&#34;&gt;Interface&lt;/h2&gt;
+&lt;h2&gt;&lt;/h2&gt;</description>
     </item>
     <item>
       <title>How to Know Worth of Something</title>
       <link>http://localhost:1313/posts/how-to-know-worth-of-something/</link>
       <pubDate>Sat, 10 Sep 2022 17:00:35 +0530</pubDate>
       <guid>http://localhost:1313/posts/how-to-know-worth-of-something/</guid>
-      <description>Why something is there? Thinking about why something exist, what is need of that thing gives great insights into why something is needed.&#xA;What would happen if somethign is there? This question tells about importance of that thing. What role does it play. Human nature is like it doesn&amp;rsquo;t know value of something until it is not there.</description>
+      <description>&lt;h1 id=&#34;why-something-is-there&#34;&gt;Why something is there?&lt;/h1&gt;
+&lt;p&gt;Thinking about why something exist, what is need of that thing gives great insights into why something is needed.&lt;/p&gt;
+&lt;h1 id=&#34;what-would-happen-if-somethign-is-there&#34;&gt;What would happen if somethign is there?&lt;/h1&gt;
+&lt;p&gt;This question tells about importance of that thing. What role does it play. Human nature is like it doesn&amp;rsquo;t know value of something until it is not there.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Interfaces in Java</title>
       <link>http://localhost:1313/posts/interfaces-in-java/</link>
       <pubDate>Wed, 07 Sep 2022 12:39:26 +0530</pubDate>
       <guid>http://localhost:1313/posts/interfaces-in-java/</guid>
-      <description>In java, whenever you pass some value to some function, the type of value that you pass to that function defines the contract. As long as your the values satisfies the contract you are good to go.&#xA;Interface is good example of it. Interaface can be created to enforce some contract.&#xA;Let&amp;rsquo;s take example of payment using some payment instrument like credit card, debit card or net banking.&#xA;What contract these all should satisfy so that amount can withdrawn from these.</description>
+      <description>&lt;p&gt;In java, whenever you pass some value to some function, the type of value that you pass to that function defines the contract. As long as your the values satisfies the contract you are good to go.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;Interface&lt;/code&gt; is good example of it. Interaface can be created to enforce some contract.&lt;/p&gt;
+&lt;p&gt;Let&amp;rsquo;s take example of payment using some payment instrument like credit card, debit card or net banking.&lt;/p&gt;
+&lt;p&gt;What contract these all should satisfy so that amount can withdrawn from these. It can be that amount should be debitable. As long as all these satisfy debitable contract they can be used for withdrawing money.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Abstract Class and Methods</title>
@@ -132,70 +290,163 @@
       <link>http://localhost:1313/posts/enum-in-java/</link>
       <pubDate>Tue, 06 Sep 2022 18:51:14 +0530</pubDate>
       <guid>http://localhost:1313/posts/enum-in-java/</guid>
-      <description>Often, in a project you have some constants that you use often. Most of the time they can be string and can have some data associated with them. In those cases, creating constant for them helps. Java provides something called enum classes.&#xA;enum Declaration enum instance methods boolean equals(Object obj) int compareTo(Object obj) String name(Object obj) int ordinal(Objec obj) static methods Object[] values() Object valueOf(String str) Reference Enum In Java</description>
+      <description>&lt;p&gt;Often, in a project you have some constants that you use often. Most of the time they can be string and can have some data associated with them. In those cases, creating constant for them helps. Java provides something called enum classes.&lt;/p&gt;
+&lt;h1 id=&#34;enum-declaration&#34;&gt;enum Declaration&lt;/h1&gt;
+&lt;h1 id=&#34;enum-instance-methods&#34;&gt;enum instance methods&lt;/h1&gt;
+&lt;h2 id=&#34;boolean-equalsobject-obj&#34;&gt;boolean equals(Object obj)&lt;/h2&gt;
+&lt;h2 id=&#34;int-comparetoobject-obj&#34;&gt;int compareTo(Object obj)&lt;/h2&gt;
+&lt;h2 id=&#34;string-nameobject-obj&#34;&gt;String name(Object obj)&lt;/h2&gt;
+&lt;h2 id=&#34;int-ordinalobjec-obj&#34;&gt;int ordinal(Objec obj)&lt;/h2&gt;
+&lt;h1 id=&#34;static-methods&#34;&gt;static methods&lt;/h1&gt;
+&lt;h2 id=&#34;object-values&#34;&gt;Object[] values()&lt;/h2&gt;
+&lt;h2 id=&#34;object-valueofstring-str&#34;&gt;Object valueOf(String str)&lt;/h2&gt;
+&lt;h1 id=&#34;reference&#34;&gt;Reference&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/javase/tutorial/java/javaOO/enum.html&#34;&gt;Enum In Java&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Surely You Are Joking Mr Feynman</title>
       <link>http://localhost:1313/posts/surely-you-are-joking-mr-feynman/</link>
       <pubDate>Tue, 06 Sep 2022 09:02:02 +0530</pubDate>
       <guid>http://localhost:1313/posts/surely-you-are-joking-mr-feynman/</guid>
-      <description>Don&amp;rsquo;t belive blindly in someone&amp;rsquo;s expertise, often people with most experience can be wrong don&amp;rsquo;t forget to have your own opinion and verify it.&#xA;While learning something you require toolbox, it can be book, person, habit or experience.</description>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Don&amp;rsquo;t belive blindly in someone&amp;rsquo;s expertise, often people with most experience can be wrong don&amp;rsquo;t forget to have your own opinion and verify it.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;While learning something you require toolbox, it can be book, person, habit or experience.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Testing Java Code Using Junit</title>
       <link>http://localhost:1313/posts/testing-java-code-using-junit/</link>
       <pubDate>Sun, 04 Sep 2022 11:37:32 +0530</pubDate>
       <guid>http://localhost:1313/posts/testing-java-code-using-junit/</guid>
-      <description>Conecpts Container&#xA;A node in test tree that contains other tests or container&#xA;Test&#xA;A method in test tree that checks the assertion.&#xA;Life Cycle methods&#xA;Methods which are executed at particular moment of execution of tree node. Generall they are marked using @BeforeEach, @AfterEach, @BeforeAll and @AfterAll.&#xA;Test Class&#xA;Any top-level class, static member class or nested class that contains at least one method i.e. container. Test classes must not be abstract and must have a single constructor.</description>
+      <description>&lt;h2 id=&#34;conecpts&#34;&gt;Conecpts&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Container&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A node in test tree that contains other tests or container&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Test&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A method in test tree that checks the assertion.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Life Cycle methods&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Methods which are executed at particular moment of execution of tree node. Generall they are marked using &lt;code&gt;@BeforeEach&lt;/code&gt;, &lt;code&gt;@AfterEach&lt;/code&gt;, &lt;code&gt;@BeforeAll&lt;/code&gt; and &lt;code&gt;@AfterAll&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Test Class&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Any top-level class, static member class or nested class that contains at least one method i.e. container. Test classes must not be abstract and must have a single constructor.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Separating Src and Class Files in Java</title>
       <link>http://localhost:1313/posts/separating-src-and-class-files-in-java/</link>
       <pubDate>Sat, 03 Sep 2022 15:54:33 +0530</pubDate>
       <guid>http://localhost:1313/posts/separating-src-and-class-files-in-java/</guid>
-      <description>src directory It is directory where all the .java file are stored. Generally in structure which your package should follow.&#xA;out directory It is directory where all the .class file are stored. It also follows structure of package.&#xA;Example&#xA;├── out │ └── com │ └── tw │ └── step │ └── graphics │ ├── Canvas.class │ ├── ShapesMain.class │ └── shapes │ ├── Circle.class │ └── Rectangle.class ├── shapes.jar └── src └── com └── tw └── step └── graphics ├── Canvas.</description>
+      <description>&lt;h1 id=&#34;src-directory&#34;&gt;src directory&lt;/h1&gt;
+&lt;p&gt;It is directory where all the &lt;code&gt;.java&lt;/code&gt; file are stored. Generally in structure which your package should follow.&lt;/p&gt;
+&lt;h1 id=&#34;out-directory&#34;&gt;out directory&lt;/h1&gt;
+&lt;p&gt;It is directory where all the &lt;code&gt;.class&lt;/code&gt; file are stored. It also follows structure of package.&lt;/p&gt;
+&lt;p&gt;Example&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;├── out
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│   └── com
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│       └── tw
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│           └── step
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│               └── graphics
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│                   ├── Canvas.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│                   ├── ShapesMain.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│                   └── shapes
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│                       ├── Circle.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│                       └── Rectangle.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;├── shapes.jar
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└── src
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    └── com
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        └── tw
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            └── step
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                └── graphics
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                    ├── Canvas.java
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                    ├── ShapesMain.java
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                    └── shapes
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                        ├── Circle.java
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                        └── Rectangle.java
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;how-to-separate&#34;&gt;How to separate&lt;/h1&gt;
+&lt;h2 id=&#34;compiling&#34;&gt;Compiling&lt;/h2&gt;
+&lt;p&gt;While compiling use follow following structure.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Jar Files in Java</title>
       <link>http://localhost:1313/posts/jar-files-in-java/</link>
       <pubDate>Sat, 03 Sep 2022 15:18:53 +0530</pubDate>
       <guid>http://localhost:1313/posts/jar-files-in-java/</guid>
-      <description>JAR file (Java Archive) JAR file is used to bundle the software files. This makes it easier to send across the devices and run it without hussle.&#xA;Syntax jar {ctxui}[vfmn0PMe] [jar-file] [manifest-file] [entry-point] [-C dir] files ... Options c : Create jar file. t : Print content of jar file. C : Change to specified directory. e : To indicate that entry point is mensioned in command. x : To extract the files from jar file.</description>
+      <description>&lt;h1 id=&#34;jar-file-java-archive&#34;&gt;JAR file (Java Archive)&lt;/h1&gt;
+&lt;p&gt;JAR file is used to bundle the software files. This makes it easier to send across the devices and run it without hussle.&lt;/p&gt;
+&lt;h3 id=&#34;syntax&#34;&gt;Syntax&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;jar &lt;span style=&#34;color:#f92672&#34;&gt;{&lt;/span&gt;ctxui&lt;span style=&#34;color:#f92672&#34;&gt;}[&lt;/span&gt;vfmn0PMe&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;jar-file&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;manifest-file&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;entry-point&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;-C dir&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; files ...
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;options&#34;&gt;Options&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;c&lt;/code&gt; : Create jar file.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;t&lt;/code&gt; : Print content of jar file.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;C&lt;/code&gt; : Change to specified directory.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;e&lt;/code&gt; : To indicate that entry point is mensioned in command.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;x&lt;/code&gt; : To extract the files from jar file.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;u&lt;/code&gt; : To update the existing archive.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;m&lt;/code&gt; : To specify the manifest file path.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;E.g.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Packages in Java</title>
       <link>http://localhost:1313/posts/packages-in-java/</link>
       <pubDate>Sat, 03 Sep 2022 11:27:21 +0530</pubDate>
       <guid>http://localhost:1313/posts/packages-in-java/</guid>
-      <description>Package Package is group of related types.&#xA;Types here mean&#xA;classes interfaces E.g. java.lang is package with basec classes of java, java.io is package with reading and writing classes&#xA;Creating package First, you have to decide on package name. You have to mension package name in each file which is to be included in that package.&#xA;package com.example.className; It must be first line of file. Each file can belong to only one package which means we can&amp;rsquo;t write above line more than once in file.</description>
+      <description>&lt;h1 id=&#34;package&#34;&gt;Package&lt;/h1&gt;
+&lt;p&gt;Package is group of related types.&lt;/p&gt;
+&lt;p&gt;Types here mean&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;classes&lt;/li&gt;
+&lt;li&gt;interfaces&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;E.g. &lt;code&gt;java.lang&lt;/code&gt; is package with basec classes of java, &lt;code&gt;java.io&lt;/code&gt; is package with reading and writing classes&lt;/p&gt;
+&lt;h1 id=&#34;creating-package&#34;&gt;Creating package&lt;/h1&gt;
+&lt;p&gt;First, you have to decide on package name. You have to mension package name in each file which is to be included in that package.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-java&#34; data-lang=&#34;java&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;package&lt;/span&gt; com.example.className;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;It must be first line of file. Each file can belong to only one package which means we can&amp;rsquo;t write above line more than once in file.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Debugging in Chrome</title>
       <link>http://localhost:1313/posts/debugging-in-chrome/</link>
       <pubDate>Thu, 01 Sep 2022 18:38:52 +0530</pubDate>
       <guid>http://localhost:1313/posts/debugging-in-chrome/</guid>
-      <description>How to debug in chrome? Most obvious answer will be console.log. But writing console.log all over the places can get messy.&#xA;But there are some easy ways to do that.&#xA;Live Expression Open DevTools &amp;gt; Go to console tab &amp;gt; click on eye like symbol&#xA;Type expressin that you wanna watch. This expression will be maintained for all the site you visit. Instead of flooding your console it will show the live value.</description>
+      <description>&lt;p&gt;How to debug in chrome? Most obvious answer will be &lt;code&gt;console.log&lt;/code&gt;.
+But writing console.log all over the places can get messy.&lt;/p&gt;
+&lt;p&gt;But there are some easy ways to do that.&lt;/p&gt;
+&lt;h1 id=&#34;live-expression&#34;&gt;Live Expression&lt;/h1&gt;
+&lt;p&gt;Open DevTools &amp;gt; Go to console tab &amp;gt; click on eye like symbol&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/debugging-in-chrome/live-expression-eye-symbol.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;Type expressin that you wanna watch. This expression will be maintained for all the site you visit. Instead of flooding your console it will show the live value.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Isolation Property</title>
       <link>http://localhost:1313/posts/isolation-property/</link>
       <pubDate>Thu, 01 Sep 2022 17:48:22 +0530</pubDate>
       <guid>http://localhost:1313/posts/isolation-property/</guid>
-      <description>z-index Z index is used to push the element to behind some other element on HTML page.&#xA;Syntax :&#xA;z-index: &amp;lt;number&amp;gt;; But z-index by default pushed it to the back of element with respect to whole document.&#xA;But sometime this is not case. We want to push the element to back in particular group of elements and not with respect to document elements.&#xA;So in that case you can use isolation property on parent element to isolate it from other element in document and then you can put z-index on it.</description>
+      <description>&lt;h3 id=&#34;z-index&#34;&gt;z-index&lt;/h3&gt;
+&lt;p&gt;Z index is used to push the element to behind some other element on HTML page.&lt;/p&gt;
+&lt;p&gt;Syntax :&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;z-index&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;:&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;number&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;But z-index by default pushed it to the back of element with respect to whole document.&lt;/p&gt;
+&lt;p&gt;But sometime this is not case. We want to push the element to back in particular group of elements and not with respect to document elements.&lt;/p&gt;
+&lt;p&gt;So in that case you can use isolation property on parent element to isolate it from other element in document and then you can put z-index on it.
+Isolation property takes value &lt;code&gt;isolate&lt;/code&gt;, &lt;code&gt;revert&lt;/code&gt;, &lt;code&gt;revert-layer&lt;/code&gt;.
+To make make z-index work relative to particular group of elements then use &lt;code&gt;isolate&lt;/code&gt; value with &lt;code&gt;isolation&lt;/code&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Design Paradigm</title>
       <link>http://localhost:1313/posts/design-paradigm/</link>
       <pubDate>Sat, 27 Aug 2022 17:54:59 +0530</pubDate>
       <guid>http://localhost:1313/posts/design-paradigm/</guid>
-      <description>I have always had problem with finding the right way to make data and UI interact. There are many front end framework that makes this problem easier like React, Angular, vue etc. But I always wanted to discover pattern myself to solve this problem. That pattern should be elegant enough to solve this problem but should make it easier to add new problem.</description>
+      <description>&lt;p&gt;I have always had problem with finding the right way to make data and UI interact.
+There are many front end framework that makes this problem easier like React, Angular, vue etc. But I always wanted to discover pattern myself to solve this problem. That pattern should be elegant enough to solve this problem but should make it easier to add new problem.&lt;/p&gt;</description>
     </item>
     <item>
       <title>First Post</title>
       <link>http://localhost:1313/posts/first-post/</link>
       <pubDate>Sat, 27 Aug 2022 17:21:38 +0530</pubDate>
       <guid>http://localhost:1313/posts/first-post/</guid>
-      <description>My favorite quote It is always impossible until it is done. - Nelson Mandela</description>
+      <description>&lt;h1 id=&#34;my-favorite-quote&#34;&gt;My favorite quote&lt;/h1&gt;
+&lt;p&gt;It is always impossible until it is done. - Nelson Mandela&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

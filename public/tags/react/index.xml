@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>React on Welcome to Prafull&#39;s blog</title>
     <link>http://localhost:1313/tags/react/</link>
     <description>Recent content in React on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
-    <language>en</language>
+    <language>en-us</language>
     <lastBuildDate>Wed, 19 Oct 2022 16:56:43 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/react/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +13,16 @@
       <link>http://localhost:1313/posts/mistakes-done-while-using-usestate-hook/</link>
       <pubDate>Wed, 19 Oct 2022 16:56:43 +0530</pubDate>
       <guid>http://localhost:1313/posts/mistakes-done-while-using-usestate-hook/</guid>
-      <description>Mistakes while using non primitve state Same reference problem When state is of non primitive type then comparison is done based on reference. So even if value is changed but reference is same then it won&amp;rsquo;t execute the render the component again. To avoid this create copy of the state the pass it to setter of state.&#xA;To avoid this&#xA;In case of object, you can create copy by using spread operator for unchanged part of state and then putting changed part to be merged with it.</description>
+      <description>&lt;h1 id=&#34;mistakes-while-using-non-primitve-state&#34;&gt;Mistakes while using non primitve state&lt;/h1&gt;
+&lt;h2 id=&#34;same-reference-problem&#34;&gt;Same reference problem&lt;/h2&gt;
+&lt;p&gt;When state is of non primitive type then comparison is done based on reference. So even if value is changed but reference is same then it won&amp;rsquo;t execute the render the component again. To avoid this create copy of the state the pass it to setter of state.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;To avoid this&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;In case of object, you can create copy by using spread operator for unchanged part of state and then putting changed part to be merged with it.&lt;/li&gt;
+&lt;li&gt;In case of array, you can spread elements using spread operator or use slice function to create copy.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;different-reference-but-same-values&#34;&gt;Different reference but same values&lt;/h2&gt;
+&lt;p&gt;When values of object is same but reference is changed even then it will execute callback again.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

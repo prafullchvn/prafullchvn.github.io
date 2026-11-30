@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="noindex, nofollow">
+<title>Infrastructure and Devops | Welcome to Prafull&#39;s blog</title>
+<meta name="keywords" content="">
+<meta name="description" content="Infrastructure and Devops - Welcome to Prafull&#39;s blog">
+<meta name="author" content="">
+<link rel="canonical" href="http://localhost:1313/infrastructure-and-devops/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.95ae6e9689bd0037456375629f411acbf8ed76e0e9a7599900ad281f9526dee6.css" integrity="sha256-la5ulom9ADdFY3Vin0Eay/jtduDpp1mZAK0oH5Um3uY=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" type="application/rss+xml" href="http://localhost:1313/infrastructure-and-devops/index.xml" title="rss">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/infrastructure-and-devops/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script>
+</head>
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
+        <div class="logo">
+            <a href="http://localhost:1313/" accesskey="h" title="Welcome to Prafull&#39;s blog (Alt + H)">Welcome to Prafull&#39;s blog</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu" class="menu">
+            <li>
+                <a href="http://localhost:1313/archive" title="Archive">
+                    <span>Archive</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main"> 
+<header class="page-header">
+  <h1>
+    Infrastructure and Devops
+  </h1>
+</header>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Desired State and Current State
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Desired state One of the primary funciton of Terraform is to create real world resource that is described in Terraform Configuration file.
+Current state This is state of currently running resource.
+Terraform tries to match the desired state mensioned in TF configuration file. So if any property that is mensioned in TF state file is manually changed, TF will try to change it to match the desired state. Note: If some property that is not mensioned in TF configuration is changed then TF won’t try to change it because it is not configured in configuratio file.
+</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2023-02-17T08:45:49+05:30'>February 17, 2023</span></footer>
+  <a class="entry-link" aria-label="post link to Desired State and Current State" href="http://localhost:1313/infrastructure-and-devops/desired-state-and-current-state/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Terraform State File
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Terraform stores the state of real world resource created in file called terraform state file. Whenever trying to create the resource it terraform fetches cross checks it against state file. Before doing that it fetches the states from real world i.e. it refreshes the state. It contains the information about all the live resources. It contains all the informtion about the live running resource.
+</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2023-02-17T08:32:10+05:30'>February 17, 2023</span></footer>
+  <a class="entry-link" aria-label="post link to Terraform State File" href="http://localhost:1313/infrastructure-and-devops/tf-state-file/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Authenticate With Gitlab in Tf
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>How to authenticate with gitlab for fetching module To authenticate with GitLab in Terraform and fetch a module from a GitLab repository, you can use a personal access token. Here are the general steps:
+Generate a personal access token: In GitLab, go to your user settings and generate a personal access token with the “api” scope. Take note of the token value, as you won’t be able to see it again. Set the GitLab access token as an environment variable: In the shell or environment where you will run Terraform, set the TF_CLI_CONFIG_FILE environment variable to point to a file where you will store the Terraform configuration. Then add the GitLab access token as a variable to the credentials section of this file. For example, if you are using the Bash shell: bashCopy code export TF_CLI_CONFIG_FILE=&#34;$HOME/.terraformrc&#34; echo &#39;credentials &#34;gitlab.com&#34; { token = &#34;&lt;your-personal-access-token&gt;&#34; }&#39; &gt;&gt; &#34;$TF_CLI_CONFIG_FILE&#34; This will create a ~/.terraformrc file with the GitLab personal access token.
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2023-02-17T08:23:58+05:30'>February 17, 2023</span></footer>
+  <a class="entry-link" aria-label="post link to Authenticate With Gitlab in Tf" href="http://localhost:1313/infrastructure-and-devops/authenticate-with-gitlab-in-tf/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Provider in Tf
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>TF Provider Plugins to interact with various cloud vendors. Available in TF registry Provider configuration It is generally stored in root directory of module.
+These configuration are global to all files.
+provider &#34;name-of-provider&#34; { # config required by provider lias = &#34;some-alias&#34; vaersion = &#34;~&gt;3.0&#34; } These provider need to be declared in required_provider block of terraform block.
+terraform { required_providers { mycloud = { source = &#34;mycorp/mycloud&#34; version = &#34;~&gt;1.0&#34; } } } Here mycloud is local name that can be used to refer within module.
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2023-02-17T08:19:09+05:30'>February 17, 2023</span></footer>
+  <a class="entry-link" aria-label="post link to Provider in Tf" href="http://localhost:1313/infrastructure-and-devops/provider-in-tf/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Nodeport Service in K8
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Here to demonstrate the use of nodeport service we will create some nginx pod and nodeport service to access it.
+Deployment file apiVersion: apps/v1 kind: Deployment metadata: name: nginx-deployment labels: app: nginx spec: replicas: 3 selector: matchLabels: app: testing template: metadata: labels: app: testing for: nodeport-svc spec: containers: - name: nginx image: nginx:1.14.2 ports: - containerPort: 80 Here we are creating 3 pods with nginx running inside of it. We have exposed port 80 of container. Nginx service runs by default on port 80 hence port 80.
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2023-02-08T15:51:55+05:30'>February 8, 2023</span></footer>
+  <a class="entry-link" aria-label="post link to Nodeport Service in K8" href="http://localhost:1313/infrastructure-and-devops/nodeport-service-in-k8/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Functions in Gitlab
+      <span class="entry-hint" title="Draft">
+        <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 -960 960 960" fill="currentColor">
+          <path
+            d="M160-410v-60h300v60H160Zm0-165v-60h470v60H160Zm0-165v-60h470v60H160Zm360 580v-123l221-220q9-9 20-13t22-4q12 0 23 4.5t20 13.5l37 37q9 9 13 20t4 22q0 11-4.5 22.5T862.09-380L643-160H520Zm300-263-37-37 37 37ZM580-220h38l121-122-18-19-19-18-122 121v38Zm141-141-19-18 37 37-18-19Z" />
+        </svg>
+      </span>
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>setup.yml image: alpine .setup: script: - echo &#34;in setup action&#34; - echo &#34;ending setup action&#34; .teardown: script: - echo &#34;in teardown action&#34; - echo &#34;ending teardown action&#34; use of it setup.yml include: - setup.yml test: script: - echo &#34;before running setup - !reference [.setup, script] - !reference [.teardown, script] </p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2023-02-08T10:41:29+05:30'>February 8, 2023</span></footer>
+  <a class="entry-link" aria-label="post link to Functions in Gitlab" href="http://localhost:1313/infrastructure-and-devops/functions-in-gitlab/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Stages in Gitlab Pipeline
+      <span class="entry-hint" title="Draft">
+        <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 -960 960 960" fill="currentColor">
+          <path
+            d="M160-410v-60h300v60H160Zm0-165v-60h470v60H160Zm0-165v-60h470v60H160Zm360 580v-123l221-220q9-9 20-13t22-4q12 0 23 4.5t20 13.5l37 37q9 9 13 20t4 22q0 11-4.5 22.5T862.09-380L643-160H520Zm300-263-37-37 37 37ZM580-220h38l121-122-18-19-19-18-122 121v38Zm141-141-19-18 37 37-18-19Z" />
+        </svg>
+      </span>
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>allow_failure If value to this stage is set to
+true : even if that job fails then rest of the pipeline will continue. false : then pipeline will fail &amp; will be marked as failed. when This field is used to configure when that particular job must run. We can give following values to this field
+on_success : run when all jobs in prior stage have succed. manual : run when someone manually triggers it. always : run regardless of status of previous stage. on_failure : run when at least one job have failed in prior stage. delayed : delay the execution of job for specific period of time. never : never run the job. depedency</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2023-02-08T09:58:26+05:30'>February 8, 2023</span></footer>
+  <a class="entry-link" aria-label="post link to Stages in Gitlab Pipeline" href="http://localhost:1313/infrastructure-and-devops/stages-in-gitlab-pipeline/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Yaml in Kubernetes
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Fields in kubernetes Example :
+apiVersion: v1 kind: Pod metadata: name: pod-demo labels: pod-name: yaml-in-k8-tutorial spec: containers: - name: nginx-container image: nginx apiVersion - String Depending on what type of resource you are trying to create apiVersion will change.
+Syntax Description POD v1 Service v1 Replica Set app/v1 Deployment app/v1 How to choose apiVersion if there are two options available:
+Latest Compatiblity Depedency kind - String It is type of resource that we are trying to create. It can be replica set, deployment, service, job etc.
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2023-02-06T15:43:13+05:30'>February 6, 2023</span></footer>
+  <a class="entry-link" aria-label="post link to Yaml in Kubernetes" href="http://localhost:1313/infrastructure-and-devops/yaml-in-kubernetes/"></a>
+</article>
+<footer class="page-footer">
+  <nav class="pagination">
+    <a class="prev" href="http://localhost:1313/infrastructure-and-devops/">
+      «&nbsp;Prev&nbsp;
+    </a>
+  </nav>
+</footer>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="http://localhost:1313/">Welcome to Prafull&#39;s blog</a></span> · 
+
+    
+    
+    <span>
+        Powered by
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                target.scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                target.scrollIntoView();
+            }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
+        }
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>
