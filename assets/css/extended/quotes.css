@@ -1,0 +1,76 @@
+.quote-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.quote-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 20px 16px;
+  background: var(--entry);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: transform 0.2s ease;
+}
+
+.quote-card:hover {
+  transform: translateY(-3px);
+}
+
+.quote-mark {
+  font-size: 56px;
+  line-height: 0.6;
+  height: 28px;
+  color: var(--secondary);
+  font-family: Georgia, serif;
+}
+
+.quote-body {
+  flex: 1;
+  font-size: 17px;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.quote-body h1,
+.quote-body h2,
+.quote-body h3 {
+  display: none;
+}
+
+.quote-body blockquote {
+  margin: 0 0 8px;
+  padding: 0;
+  border: 0;
+}
+
+.quote-body p {
+  margin: 0 0 8px;
+}
+
+.quote-body cite {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  font-style: normal;
+  color: var(--secondary);
+}
+
+.quote-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--secondary);
+}
+
+.quote-footer a {
+  color: inherit;
+  text-decoration: underline;
+}

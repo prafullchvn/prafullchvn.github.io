@@ -1,0 +1,19 @@
+{{- define "main" }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+</header>
+
+{{- $pages := where site.RegularPages "Params.categories" "intersect" (slice "Quotes") }}
+<div class="quote-grid">
+  {{- range $pages.ByDate.Reverse }}
+  <article class="quote-card">
+    <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+    <div class="quote-body">{{ .Content }}</div>
+    <footer class="quote-footer">
+      <a href="{{ .Permalink }}">{{ .Title | markdownify }}</a>
+      <span>{{ .Date.Format "Jan 2, 2006" }}</span>
+    </footer>
+  </article>
+  {{- end }}
+</div>
+{{- end }}

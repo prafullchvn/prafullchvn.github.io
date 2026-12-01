@@ -925,5 +925,12 @@ There are many front end framework that makes this problem easier like React, An
       <description>&lt;h1 id=&#34;my-favorite-quote&#34;&gt;My favorite quote&lt;/h1&gt;
 &lt;p&gt;It is always impossible until it is done. - Nelson Mandela&lt;/p&gt;</description>
     </item>
+    <item>
+      <title>Quotes</title>
+      <link>http://localhost:1313/quotes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/</guid>
+      <description>quotes</description>
+    </item>
   </channel>
 </rss>

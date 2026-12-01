@@ -229,6 +229,8 @@
   </url><url>
     <loc>http://localhost:1313/archive/</loc>
   </url><url>
+    <loc>http://localhost:1313/quotes/</loc>
+  </url><url>
     <loc>http://localhost:1313/series/</loc>
   </url>
 </urlset>
