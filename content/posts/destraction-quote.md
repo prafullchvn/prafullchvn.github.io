@@ -1,6 +1,8 @@
 ---
 title: 'Destraction Quote'
 date: 2022-10-25T16:38:16+05:30
+categories:
+  - Quotes
 draft: false
 tags:
   - quote

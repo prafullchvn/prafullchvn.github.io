@@ -1,6 +1,8 @@
 ---
 title: 'Testing Java Code Using Junit'
 date: 2022-09-04T11:37:32+05:30
+categories:
+  - Programming
 draft: false
 tags:
   - java

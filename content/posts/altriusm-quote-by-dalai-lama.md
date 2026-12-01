@@ -1,6 +1,8 @@
 ---
 title: 'Altriusm Quote by Dalai Lama'
 date: 2022-10-20T09:32:28+05:30
+categories:
+  - Quotes
 draft: false
 tags:
   - quote

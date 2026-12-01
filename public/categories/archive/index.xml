@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Archive on Welcome to Prafull&#39;s blog</title>
+    <link>http://localhost:1313/categories/archive/</link>
+    <description>Recent content in Archive on Welcome to Prafull&#39;s blog</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 13 Jan 2023 16:45:36 +0530</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/archive/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kubernetes References</title>
+      <link>http://localhost:1313/posts/kubernetes-references/</link>
+      <pubDate>Fri, 13 Jan 2023 16:45:36 +0530</pubDate>
+      <guid>http://localhost:1313/posts/kubernetes-references/</guid>
+      <description>&lt;h1 id=&#34;kubernetes-working&#34;&gt;Kubernetes working&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.ibm.com/topics/kubernetes&#34;&gt;https://www.ibm.com/topics/kubernetes&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id=&#34;docker-vs-kubernetes&#34;&gt;Docker vs Kubernetes&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.atlassian.com/microservices/microservices-architecture/kubernetes-vs-docker&#34;&gt;https://www.atlassian.com/microservices/microservices-architecture/kubernetes-vs-docker&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://azure.microsoft.com/en-in/solutions/kubernetes-vs-docker/#:~:text=Kubernetes%20is%20open%2Dsource%20orchestration,containers%2C%20deployed%20across%20multiple%20servers&#34;&gt;https://azure.microsoft.com/en-in/solutions/kubernetes-vs-docker/#:~:text=Kubernetes%20is%20open%2Dsource%20orchestration,containers%2C%20deployed%20across%20multiple%20servers&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;kubernetes-namespace&#34;&gt;Kubernetes Namespace&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.vmware.com/topics/glossary/content/kubernetes-namespace.html#:~:text=Namespaces%20are%20a%20way%20to,to%20communicate%20with%20each%20other&#34;&gt;https://www.vmware.com/topics/glossary/content/kubernetes-namespace.html#:~:text=Namespaces%20are%20a%20way%20to,to%20communicate%20with%20each%20other&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;kubectl&#34;&gt;Kubectl&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://kubernetes.io/docs/reference/kubectl/#in-cluster-authentication-and-namespace-overrides&#34;&gt;https://kubernetes.io/docs/reference/kubectl/#in-cluster-authentication-and-namespace-overrides&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Docker References</title>
+      <link>http://localhost:1313/posts/docker-references/</link>
+      <pubDate>Thu, 12 Jan 2023 17:28:43 +0530</pubDate>
+      <guid>http://localhost:1313/posts/docker-references/</guid>
+      <description>&lt;h1 id=&#34;what-are-layers-in-docker-image&#34;&gt;What are layers in docker image?&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.howtogeek.com/devops/what-are-docker-image-layers/#:~:text=What%20are%20Layers%3F,don%27t%20affect%20the%20filesystem&#34;&gt;https://www.howtogeek.com/devops/what-are-docker-image-layers/#:~:text=What%20are%20Layers%3F,don&#39;t%20affect%20the%20filesystem&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;ways-of-communication-between-docker-cli-and-docker-api&#34;&gt;Ways of communication between docker cli and docker api&lt;/h1&gt;
+&lt;h1 id=&#34;docker-overview&#34;&gt;Docker overview&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://docs.docker.com/get-started/overview/#:~:text=The%20Docker%20client%20and%20daemon%20communicate%20using%20a%20REST%20API,of%20a%20set%20of%20containers&#34;&gt;https://docs.docker.com/get-started/overview/#:~:text=The%20Docker%20client%20and%20daemon%20communicate%20using%20a%20REST%20API,of%20a%20set%20of%20containers&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;docker-cheetsheat&#34;&gt;Docker cheetsheat&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://collabnix.com/docker-cheatsheet/&#34;&gt;https://collabnix.com/docker-cheatsheet/&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id=&#34;docker-tag&#34;&gt;Docker tag&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.baeldung.com/ops/docker-tag#:~:text=The%20Docker%20tag%20helps%20maintain,similar%20to%20a%20specific%20commit&#34;&gt;https://www.baeldung.com/ops/docker-tag#:~:text=The%20Docker%20tag%20helps%20maintain,similar%20to%20a%20specific%20commit&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Multithreading in Java</title>
+      <link>http://localhost:1313/posts/multithreading-in-java/</link>
+      <pubDate>Tue, 13 Sep 2022 14:07:57 +0530</pubDate>
+      <guid>http://localhost:1313/posts/multithreading-in-java/</guid>
+      <description>&lt;h1 id=&#34;references&#34;&gt;References&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html&#34;&gt;Concurrency&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/javase/tutorial/essential/concurrency/highlevel.html&#34;&gt;Higher Level Concurrency Object&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Collection Data Structure</title>
+      <link>http://localhost:1313/posts/collection-data-structure/</link>
+      <pubDate>Sat, 10 Sep 2022 17:04:31 +0530</pubDate>
+      <guid>http://localhost:1313/posts/collection-data-structure/</guid>
+      <description>&lt;h1 id=&#34;hierarchy&#34;&gt;Hierarchy&lt;/h1&gt;
+&lt;h2 id=&#34;interface&#34;&gt;Interface&lt;/h2&gt;
+&lt;h2&gt;&lt;/h2&gt;</description>
+    </item>
+    <item>
+      <title>Abstract Class and Methods</title>
+      <link>http://localhost:1313/posts/abstract-class-and-methods/</link>
+      <pubDate>Wed, 07 Sep 2022 09:14:13 +0530</pubDate>
+      <guid>http://localhost:1313/posts/abstract-class-and-methods/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

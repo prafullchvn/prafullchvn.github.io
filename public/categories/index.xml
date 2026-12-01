@@ -6,6 +6,28 @@
     <description>Recent content in Categories on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
+    <lastBuildDate>Fri, 13 Jan 2023 16:45:36 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Archive</title>
+      <link>http://localhost:1313/categories/archive/</link>
+      <pubDate>Fri, 13 Jan 2023 16:45:36 +0530</pubDate>
+      <guid>http://localhost:1313/categories/archive/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Programming</title>
+      <link>http://localhost:1313/categories/programming/</link>
+      <pubDate>Thu, 17 Nov 2022 10:50:21 +0530</pubDate>
+      <guid>http://localhost:1313/categories/programming/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Quotes</title>
+      <link>http://localhost:1313/categories/quotes/</link>
+      <pubDate>Tue, 25 Oct 2022 16:38:16 +0530</pubDate>
+      <guid>http://localhost:1313/categories/quotes/</guid>
+      <description></description>
+    </item>
   </channel>
 </rss>

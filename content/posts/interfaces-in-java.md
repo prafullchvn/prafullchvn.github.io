@@ -1,6 +1,8 @@
 ---
 title: 'Interfaces in Java'
 date: 2022-09-07T12:39:26+05:30
+categories:
+  - Programming
 draft: false
 tags:
   - java

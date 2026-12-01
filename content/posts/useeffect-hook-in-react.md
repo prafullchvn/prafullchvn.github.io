@@ -1,6 +1,8 @@
 ---
 title: 'Useeffect Hook in React'
 date: 2022-10-19T16:31:43+05:30
+categories:
+  - Programming
 draft: false
 tags:
   - react-native

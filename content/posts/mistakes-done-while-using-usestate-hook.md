@@ -1,6 +1,8 @@
 ---
 title: 'Mistakes Done While Using Usestate Hook'
 date: 2022-10-19T16:56:43+05:30
+categories:
+  - Programming
 draft: false
 tags:
   - react

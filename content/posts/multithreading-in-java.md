@@ -1,6 +1,8 @@
 ---
 title: 'Multithreading in Java'
 date: 2022-09-13T14:07:57+05:30
+categories:
+  - Archive
 draft: true
 ---
 

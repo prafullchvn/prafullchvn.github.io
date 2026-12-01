@@ -1,6 +1,8 @@
 ---
 title: 'Kubernetes References'
 date: 2023-01-13T16:45:36+05:30
+categories:
+  - Archive
 draft: true
 ---
 

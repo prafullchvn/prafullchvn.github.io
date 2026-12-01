@@ -1,6 +1,8 @@
 ---
 title: 'Things to Know When Programming in Oop'
 date: 2022-09-16T08:52:59+05:30
+categories:
+  - Programming
 draft: true
 ---
 

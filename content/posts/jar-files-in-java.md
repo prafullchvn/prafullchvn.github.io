@@ -1,6 +1,8 @@
 ---
 title: 'Jar Files in Java'
 date: 2022-09-03T15:18:53+05:30
+categories:
+  - Programming
 draft: false
 tags:
   - java

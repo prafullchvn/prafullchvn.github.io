@@ -1,6 +1,8 @@
 ---
 title: 'Design Paradigm'
 date: 2022-08-27T17:54:59+05:30
+categories:
+  - Programming
 draft: true
 tags:
   - UI/UX

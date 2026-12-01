@@ -1,6 +1,8 @@
 ---
 title: 'Debugging in Chrome'
 date: 2022-09-01T18:38:52+05:30
+categories:
+  - Programming
 draft: false
 tags:
   - debugging

@@ -1,6 +1,8 @@
 ---
 title: 'Problems while setting Up React Native developer environment'
 date: 2022-10-18T18:21:01+05:30
+categories:
+  - Programming
 draft: false
 tags:
   - react-native

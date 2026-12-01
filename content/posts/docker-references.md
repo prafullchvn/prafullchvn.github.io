@@ -1,6 +1,8 @@
 ---
 title: 'Docker References'
 date: 2023-01-12T17:28:43+05:30
+categories:
+  - Archive
 draft: true
 ---
 

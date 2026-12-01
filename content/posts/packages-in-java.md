@@ -1,6 +1,8 @@
 ---
 title: 'Packages in Java'
 date: 2022-09-03T11:27:21+05:30
+categories:
+  - Programming
 draft: false
 tags:
   - java
