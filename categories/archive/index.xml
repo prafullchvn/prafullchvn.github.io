@@ -1,67 +1,117 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
-  <channel>
-    <title>Archive on Welcome to Prafull&#39;s blog</title>
-    <link>http://localhost:1313/categories/archive/</link>
-    <description>Recent content in Archive on Welcome to Prafull&#39;s blog</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Fri, 13 Jan 2023 16:45:36 +0530</lastBuildDate>
-    <atom:link href="http://localhost:1313/categories/archive/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Kubernetes References</title>
-      <link>http://localhost:1313/posts/kubernetes-references/</link>
-      <pubDate>Fri, 13 Jan 2023 16:45:36 +0530</pubDate>
-      <guid>http://localhost:1313/posts/kubernetes-references/</guid>
-      <description>&lt;h1 id=&#34;kubernetes-working&#34;&gt;Kubernetes working&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.ibm.com/topics/kubernetes&#34;&gt;https://www.ibm.com/topics/kubernetes&lt;/a&gt;&lt;/p&gt;
-&lt;h1 id=&#34;docker-vs-kubernetes&#34;&gt;Docker vs Kubernetes&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.atlassian.com/microservices/microservices-architecture/kubernetes-vs-docker&#34;&gt;https://www.atlassian.com/microservices/microservices-architecture/kubernetes-vs-docker&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://azure.microsoft.com/en-in/solutions/kubernetes-vs-docker/#:~:text=Kubernetes%20is%20open%2Dsource%20orchestration,containers%2C%20deployed%20across%20multiple%20servers&#34;&gt;https://azure.microsoft.com/en-in/solutions/kubernetes-vs-docker/#:~:text=Kubernetes%20is%20open%2Dsource%20orchestration,containers%2C%20deployed%20across%20multiple%20servers&lt;/a&gt;.&lt;/p&gt;
-&lt;h1 id=&#34;kubernetes-namespace&#34;&gt;Kubernetes Namespace&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.vmware.com/topics/glossary/content/kubernetes-namespace.html#:~:text=Namespaces%20are%20a%20way%20to,to%20communicate%20with%20each%20other&#34;&gt;https://www.vmware.com/topics/glossary/content/kubernetes-namespace.html#:~:text=Namespaces%20are%20a%20way%20to,to%20communicate%20with%20each%20other&lt;/a&gt;.&lt;/p&gt;
-&lt;h1 id=&#34;kubectl&#34;&gt;Kubectl&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://kubernetes.io/docs/reference/kubectl/#in-cluster-authentication-and-namespace-overrides&#34;&gt;https://kubernetes.io/docs/reference/kubectl/#in-cluster-authentication-and-namespace-overrides&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Docker References</title>
-      <link>http://localhost:1313/posts/docker-references/</link>
-      <pubDate>Thu, 12 Jan 2023 17:28:43 +0530</pubDate>
-      <guid>http://localhost:1313/posts/docker-references/</guid>
-      <description>&lt;h1 id=&#34;what-are-layers-in-docker-image&#34;&gt;What are layers in docker image?&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.howtogeek.com/devops/what-are-docker-image-layers/#:~:text=What%20are%20Layers%3F,don%27t%20affect%20the%20filesystem&#34;&gt;https://www.howtogeek.com/devops/what-are-docker-image-layers/#:~:text=What%20are%20Layers%3F,don&#39;t%20affect%20the%20filesystem&lt;/a&gt;.&lt;/p&gt;
-&lt;h1 id=&#34;ways-of-communication-between-docker-cli-and-docker-api&#34;&gt;Ways of communication between docker cli and docker api&lt;/h1&gt;
-&lt;h1 id=&#34;docker-overview&#34;&gt;Docker overview&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://docs.docker.com/get-started/overview/#:~:text=The%20Docker%20client%20and%20daemon%20communicate%20using%20a%20REST%20API,of%20a%20set%20of%20containers&#34;&gt;https://docs.docker.com/get-started/overview/#:~:text=The%20Docker%20client%20and%20daemon%20communicate%20using%20a%20REST%20API,of%20a%20set%20of%20containers&lt;/a&gt;.&lt;/p&gt;
-&lt;h1 id=&#34;docker-cheetsheat&#34;&gt;Docker cheetsheat&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://collabnix.com/docker-cheatsheet/&#34;&gt;https://collabnix.com/docker-cheatsheet/&lt;/a&gt;&lt;/p&gt;
-&lt;h1 id=&#34;docker-tag&#34;&gt;Docker tag&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.baeldung.com/ops/docker-tag#:~:text=The%20Docker%20tag%20helps%20maintain,similar%20to%20a%20specific%20commit&#34;&gt;https://www.baeldung.com/ops/docker-tag#:~:text=The%20Docker%20tag%20helps%20maintain,similar%20to%20a%20specific%20commit&lt;/a&gt;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Multithreading in Java</title>
-      <link>http://localhost:1313/posts/multithreading-in-java/</link>
-      <pubDate>Tue, 13 Sep 2022 14:07:57 +0530</pubDate>
-      <guid>http://localhost:1313/posts/multithreading-in-java/</guid>
-      <description>&lt;h1 id=&#34;references&#34;&gt;References&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html&#34;&gt;Concurrency&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/javase/tutorial/essential/concurrency/highlevel.html&#34;&gt;Higher Level Concurrency Object&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Collection Data Structure</title>
-      <link>http://localhost:1313/posts/collection-data-structure/</link>
-      <pubDate>Sat, 10 Sep 2022 17:04:31 +0530</pubDate>
-      <guid>http://localhost:1313/posts/collection-data-structure/</guid>
-      <description>&lt;h1 id=&#34;hierarchy&#34;&gt;Hierarchy&lt;/h1&gt;
-&lt;h2 id=&#34;interface&#34;&gt;Interface&lt;/h2&gt;
-&lt;h2&gt;&lt;/h2&gt;</description>
-    </item>
-    <item>
-      <title>Abstract Class and Methods</title>
-      <link>http://localhost:1313/posts/abstract-class-and-methods/</link>
-      <pubDate>Wed, 07 Sep 2022 09:14:13 +0530</pubDate>
-      <guid>http://localhost:1313/posts/abstract-class-and-methods/</guid>
-      <description></description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Archive on Welcome to Prafull's blog</title><link>http://prafullchvn.github.io/categories/archive/</link><description>Recent content in Archive on Welcome to Prafull's blog</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 25 Oct 2022 12:38:08 +0530</lastBuildDate><atom:link href="http://prafullchvn.github.io/categories/archive/index.xml" rel="self" type="application/rss+xml"/><item><title>Refactoring variable or keyword in Vscode</title><link>http://prafullchvn.github.io/posts/refactoring-var-name-in-vscode/</link><pubDate>Tue, 25 Oct 2022 12:38:08 +0530</pubDate><guid>http://prafullchvn.github.io/posts/refactoring-var-name-in-vscode/</guid><description>&lt;p&gt;To refactor the variable name in particular file in vscode.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Take cursor to the variable name and press f2 to change name.
+To see the priview where all the change will be applied press shift + f2.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Refactoring something which is not the variable name&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Press command + shift + f2&lt;/li&gt;
+&lt;li&gt;Expanding the drop down you will get an option to replace.&lt;/li&gt;
+&lt;li&gt;If you wanna skip some file, then you can hover over file and press cross in front of that file to skip that file from being changed.&lt;/li&gt;
+&lt;li&gt;Here you get optin to change selective file by hovering over search results.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>Testing in React Native Project</title><link>http://prafullchvn.github.io/posts/testing-in-react-native-project/</link><pubDate>Fri, 21 Oct 2022 08:33:45 +0530</pubDate><guid>http://prafullchvn.github.io/posts/testing-in-react-native-project/</guid><description>&lt;h1 id="setup"&gt;Setup&lt;/h1&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-sh" data-lang="sh"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;npm install --save-dev @testing-library/react-native --legacy-peer-deps
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id="jest-function"&gt;Jest function&lt;/h1&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-js" data-lang="js"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expecte&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;actual&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;______&lt;/span&gt;; &lt;span style="color:#75715e"&gt;// where _____ you can put building method to assert further
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="jest-api-functions"&gt;Jest Api functions&lt;/h2&gt;
+&lt;h3 id="general-functions"&gt;General functions&lt;/h3&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-js" data-lang="js"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toEqual&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;someOtherValue&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toStrictEqual&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;someOtherValue&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toMatch&lt;/span&gt;(&lt;span style="color:#e6db74"&gt;/someRegex/&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;someObject&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toMatchObject&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;subsetOfObject&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toBeTruth&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toBeFalsy&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toBeDefined&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toBeUndefined&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toBeNull&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;value&lt;/span&gt;).&lt;span style="color:#a6e22e"&gt;toBeNaN&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="based-on-assertion-made"&gt;Based on assertion made&lt;/h3&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-js" data-lang="js"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;assertions&lt;/span&gt;(&lt;span style="color:#ae81ff"&gt;3&lt;/span&gt;); &lt;span style="color:#75715e"&gt;// ensures that 3 assertion have been made in test
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;expect&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;hasAssertions&lt;/span&gt;(); &lt;span style="color:#75715e"&gt;// ensures that test have at least one assertion
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="asserting-the-array"&gt;Asserting the array&lt;/h3&gt;
+&lt;p&gt;You can check whether array have particular value or not.&lt;/p&gt;</description></item><item><title>Mistakes Done While Using Usestate Hook</title><link>http://prafullchvn.github.io/posts/mistakes-done-while-using-usestate-hook/</link><pubDate>Wed, 19 Oct 2022 16:56:43 +0530</pubDate><guid>http://prafullchvn.github.io/posts/mistakes-done-while-using-usestate-hook/</guid><description>&lt;h1 id="mistakes-while-using-non-primitve-state"&gt;Mistakes while using non primitve state&lt;/h1&gt;
+&lt;h2 id="same-reference-problem"&gt;Same reference problem&lt;/h2&gt;
+&lt;p&gt;When state is of non primitive type then comparison is done based on reference. So even if value is changed but reference is same then it won&amp;rsquo;t execute the render the component again. To avoid this create copy of the state the pass it to setter of state.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;To avoid this&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;In case of object, you can create copy by using spread operator for unchanged part of state and then putting changed part to be merged with it.&lt;/li&gt;
+&lt;li&gt;In case of array, you can spread elements using spread operator or use slice function to create copy.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="different-reference-but-same-values"&gt;Different reference but same values&lt;/h2&gt;
+&lt;p&gt;When values of object is same but reference is changed even then it will execute callback again.&lt;/p&gt;</description></item><item><title>Useeffect Hook in React</title><link>http://prafullchvn.github.io/posts/useeffect-hook-in-react/</link><pubDate>Wed, 19 Oct 2022 16:31:43 +0530</pubDate><guid>http://prafullchvn.github.io/posts/useeffect-hook-in-react/</guid><description>&lt;p&gt;useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.&lt;/p&gt;
+&lt;h1 id="without-dependency"&gt;Without dependency&lt;/h1&gt;
+&lt;p&gt;Following version of useEffect runs the callback each time the component that it is used in is rendered.&lt;/p&gt;
+&lt;p&gt;Syntax -&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-js" data-lang="js"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;useEffect&lt;/span&gt;(() =&amp;gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#75715e"&gt;/**
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt; * some code here
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt; */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;});
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id="with-dependency"&gt;With dependency&lt;/h1&gt;
+&lt;p&gt;Following version of useEffect is executed each time depedency is changes. Dependency are passed as second argument to useEffect hook in form of array.&lt;/p&gt;</description></item><item><title>Problems while setting Up React Native developer environment</title><link>http://prafullchvn.github.io/posts/setting-up-react-native-env/</link><pubDate>Tue, 18 Oct 2022 18:21:01 +0530</pubDate><guid>http://prafullchvn.github.io/posts/setting-up-react-native-env/</guid><description>&lt;h1 id="build-failed-failed-to-execute-the-installdebug-command-in-android"&gt;Build failed. Failed to execute the installDebug command in android.&lt;/h1&gt;
+&lt;p&gt;This problem happens mainly when your virtual device is running less on memory and is trying to install new build but failing because of insufficient storage.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;To solve this -&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Uninstall the previous build and try running build again.&lt;/li&gt;
+&lt;li&gt;Wipe the data of virtual device
+&lt;ol&gt;
+&lt;li&gt;You can do this by going to virtual device manager.&lt;/li&gt;
+&lt;li&gt;Then Click vertical ellipsis symbol.&lt;/li&gt;
+&lt;li&gt;Click on option to wipe data.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;If above steps doesn&amp;rsquo;t work then re-create the virtual device.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;To avoid this problem -&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>Testing Java Code Using Junit</title><link>http://prafullchvn.github.io/posts/testing-java-code-using-junit/</link><pubDate>Sun, 04 Sep 2022 11:37:32 +0530</pubDate><guid>http://prafullchvn.github.io/posts/testing-java-code-using-junit/</guid><description>&lt;h2 id="conecpts"&gt;Conecpts&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Container&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A node in test tree that contains other tests or container&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Test&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A method in test tree that checks the assertion.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Life Cycle methods&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Methods which are executed at particular moment of execution of tree node. Generall they are marked using &lt;code&gt;@BeforeEach&lt;/code&gt;, &lt;code&gt;@AfterEach&lt;/code&gt;, &lt;code&gt;@BeforeAll&lt;/code&gt; and &lt;code&gt;@AfterAll&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Test Class&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Any top-level class, static member class or nested class that contains at least one method i.e. container. Test classes must not be abstract and must have a single constructor.&lt;/p&gt;</description></item><item><title>Separating Src and Class Files in Java</title><link>http://prafullchvn.github.io/posts/separating-src-and-class-files-in-java/</link><pubDate>Sat, 03 Sep 2022 15:54:33 +0530</pubDate><guid>http://prafullchvn.github.io/posts/separating-src-and-class-files-in-java/</guid><description>&lt;h1 id="src-directory"&gt;src directory&lt;/h1&gt;
+&lt;p&gt;It is directory where all the &lt;code&gt;.java&lt;/code&gt; file are stored. Generally in structure which your package should follow.&lt;/p&gt;
+&lt;h1 id="out-directory"&gt;out directory&lt;/h1&gt;
+&lt;p&gt;It is directory where all the &lt;code&gt;.class&lt;/code&gt; file are stored. It also follows structure of package.&lt;/p&gt;
+&lt;p&gt;Example&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-sh" data-lang="sh"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;├── out
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   └── com
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   └── tw
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   └── step
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   └── graphics
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   ├── Canvas.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   ├── ShapesMain.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   └── shapes
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   ├── Circle.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;│   └── Rectangle.class
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;├── shapes.jar
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;└── src
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; └── com
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; └── tw
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; └── step
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; └── graphics
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; ├── Canvas.java
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; ├── ShapesMain.java
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; └── shapes
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; ├── Circle.java
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; └── Rectangle.java
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id="how-to-separate"&gt;How to separate&lt;/h1&gt;
+&lt;h2 id="compiling"&gt;Compiling&lt;/h2&gt;
+&lt;p&gt;While compiling use follow following structure.&lt;/p&gt;</description></item><item><title>Isolation Property</title><link>http://prafullchvn.github.io/posts/isolation-property/</link><pubDate>Thu, 01 Sep 2022 17:48:22 +0530</pubDate><guid>http://prafullchvn.github.io/posts/isolation-property/</guid><description>&lt;h3 id="z-index"&gt;z-index&lt;/h3&gt;
+&lt;p&gt;Z index is used to push the element to behind some other element on HTML page.&lt;/p&gt;
+&lt;p&gt;Syntax :&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-css" data-lang="css"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;z-index&lt;/span&gt;&lt;span style="color:#f92672"&gt;:&lt;/span&gt; &lt;span style="color:#f92672"&gt;&amp;lt;&lt;/span&gt;&lt;span style="color:#f92672"&gt;number&lt;/span&gt;&lt;span style="color:#f92672"&gt;&amp;gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;But z-index by default pushed it to the back of element with respect to whole document.&lt;/p&gt;
+&lt;p&gt;But sometime this is not case. We want to push the element to back in particular group of elements and not with respect to document elements.&lt;/p&gt;
+&lt;p&gt;So in that case you can use isolation property on parent element to isolate it from other element in document and then you can put z-index on it.
+Isolation property takes value &lt;code&gt;isolate&lt;/code&gt;, &lt;code&gt;revert&lt;/code&gt;, &lt;code&gt;revert-layer&lt;/code&gt;.
+To make make z-index work relative to particular group of elements then use &lt;code&gt;isolate&lt;/code&gt; value with &lt;code&gt;isolation&lt;/code&gt;&lt;/p&gt;</description></item></channel></rss>

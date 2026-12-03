@@ -1,21 +1,322 @@
-<!doctype html><html lang=en dir=auto data-theme=auto><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=robots content="index, follow"><title>Programming | Welcome to Prafull's blog</title><meta name=keywords content><meta name=description content><meta name=author content><link rel=canonical href=http://prafullchvn.github.io/categories/programming/><link crossorigin=anonymous href=/assets/css/stylesheet.6abf7b2aac896fe881666abc65ea3558904a3158301e06d26c004081fe01ee70.css integrity="sha256-ar97KqyJb+iBZmq8Zeo1WJBKMVgwHgbSbABAgf4B7nA=" rel="preload stylesheet" as=style><link rel=icon href=http://prafullchvn.github.io/favicon.ico><link rel=icon type=image/png sizes=16x16 href=http://prafullchvn.github.io/favicon-16x16.png><link rel=icon type=image/png sizes=32x32 href=http://prafullchvn.github.io/favicon-32x32.png><link rel=apple-touch-icon href=http://prafullchvn.github.io/apple-touch-icon.png><link rel=mask-icon href=http://prafullchvn.github.io/safari-pinned-tab.svg><meta name=theme-color content="#2e2e33"><meta name=msapplication-TileColor content="#2e2e33"><link rel=alternate type=application/rss+xml href=http://prafullchvn.github.io/categories/programming/index.xml title=rss><link rel=alternate hreflang=en href=http://prafullchvn.github.io/categories/programming/><noscript><style>#theme-toggle,.top-link{display:none}</style><style>@media(prefers-color-scheme:dark){:root{--theme:rgb(29,30,32);--entry:rgb(46,46,51);--primary:rgb(218,218,219);--secondary:rgb(155,156,157);--tertiary:rgb(65,66,68);--content:rgb(196,196,197);--code-block-bg:rgb(46,46,51);--code-bg:rgb(55,56,62);--border:rgb(51,51,51);color-scheme:dark}.list{background:var(--theme)}.toc{background:var(--entry)}}</style></noscript><script>localStorage.getItem("pref-theme")==="dark"?document.querySelector("html").dataset.theme="dark":localStorage.getItem("pref-theme")==="light"?document.querySelector("html").dataset.theme="light":window.matchMedia("(prefers-color-scheme: dark)").matches?document.querySelector("html").dataset.theme="dark":document.querySelector("html").dataset.theme="light"</script><meta property="og:url" content="http://prafullchvn.github.io/categories/programming/"><meta property="og:site_name" content="Welcome to Prafull's blog"><meta property="og:title" content="Programming"><meta property="og:locale" content="en_us"><meta property="og:type" content="website"><meta name=twitter:card content="summary"><meta name=twitter:title content="Programming"></head><body class=list id=top><header class=header><nav class=header-nav><div class=logo><a href=http://prafullchvn.github.io/ accesskey=h title="Welcome to Prafull's blog (Alt + H)">Welcome to Prafull's blog</a><div class=logo-switches><button id=theme-toggle class=theme-toggle accesskey=t title="(Alt + T)" aria-label="Toggle theme">
-<svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
-<svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></div><ul id=menu class=menu><li><a href=http://prafullchvn.github.io/archive title=Archive><span>Archive</span></a></li><li><a href=http://prafullchvn.github.io/categories/programming title=Programming><span class=active>Programming</span></a></li><li><a href=http://prafullchvn.github.io/quotes title=Quotes><span>Quotes</span></a></li></ul></nav></header><main class=main><header class=page-header><h1>Programming</h1></header><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>Packages in Java</h2></header><div class=entry-content><p>Package Package is group of related types.
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="noindex, nofollow">
+<title>Programming | Welcome to Prafull&#39;s blog</title>
+<meta name="keywords" content="">
+<meta name="description" content="">
+<meta name="author" content="">
+<link rel="canonical" href="http://localhost:1313/categories/programming/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.21a6a404425219de2a6e5a09b84b479e84c1589a990f3f50b9749aa21c43e0c6.css" integrity="sha256-IaakBEJSGd4qbloJuEtHnoTBWJqZDz9QuXSaohxD4MY=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" type="application/rss+xml" href="http://localhost:1313/categories/programming/index.xml" title="rss">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/categories/programming/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script>
+</head>
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
+        <div class="logo">
+            <a href="http://localhost:1313/" accesskey="h" title="Welcome to Prafull&#39;s blog (Alt + H)">Welcome to Prafull&#39;s blog</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu" class="menu">
+            <li>
+                <a href="http://localhost:1313/archive" title="Archive">
+                    <span>Archive</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/categories/programming" title="Programming">
+                    <span class="active">Programming</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/quotes" title="Quotes">
+                    <span>Quotes</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main"> 
+<header class="page-header">
+  <h1>
+    Programming
+  </h1>
+</header>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Separating Src and Class Files in Java
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>rc directory
+It is directory where all the .java file are stored. Generally in structure which your package should follow.
+out directory It is directory where all the .class file are stored. It also follows structure of package.
+Example
+├── out │ └── com │ └── tw │ └── step │ └── graphics │ ├── Canvas.class │ ├── ShapesMain.class │ └── shapes │ ├── Circle.class │ └── Rectangle.class ├── shapes.jar └── src └── com └── tw └── step └── graphics ├── Canvas.java ├── ShapesMain.java └── shapes ├── Circle.java └── Rectangle.java How to separate Compiling While compiling use follow following structure.
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2022-09-03T15:54:33+05:30'>September 3, 2022</span></footer>
+  <a class="entry-link" aria-label="post link to Separating Src and Class Files in Java" href="http://localhost:1313/posts/separating-src-and-class-files-in-java/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Jar Files in Java
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>JAR file (Java Archive) JAR file is used to bundle the software files. This makes it easier to send across the devices and run it without hussle.
+Syntax jar {ctxui}[vfmn0PMe] [jar-file] [manifest-file] [entry-point] [-C dir] files ... Options c : Create jar file. t : Print content of jar file. C : Change to specified directory. e : To indicate that entry point is mensioned in command. x : To extract the files from jar file. u : To update the existing archive. m : To specify the manifest file path. E.g.
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2022-09-03T15:18:53+05:30'>September 3, 2022</span></footer>
+  <a class="entry-link" aria-label="post link to Jar Files in Java" href="http://localhost:1313/posts/jar-files-in-java/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Packages in Java
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Package Package is group of related types.
 Types here mean
 classes interfaces E.g. java.lang is package with basec classes of java, java.io is package with reading and writing classes
 Creating package First, you have to decide on package name. You have to mension package name in each file which is to be included in that package.
 package com.example.className; It must be first line of file. Each file can belong to only one package which means we can’t write above line more than once in file.
-...</p></div><footer class=entry-footer><span title=2022-09-03T11:27:21+05:30>September 3, 2022</span></footer><a class=entry-link aria-label="post link to Packages in Java" href=http://prafullchvn.github.io/posts/packages-in-java/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>Debugging in Chrome</h2></header><div class=entry-content><p>How to debug in chrome? Most obvious answer will be console.log. But writing console.log all over the places can get messy.
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2022-09-03T11:27:21+05:30'>September 3, 2022</span></footer>
+  <a class="entry-link" aria-label="post link to Packages in Java" href="http://localhost:1313/posts/packages-in-java/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Debugging in Chrome
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>How to debug in chrome? Most obvious answer will be console.log. But writing console.log all over the places can get messy.
 But there are some easy ways to do that.
-Live Expression Open DevTools > Go to console tab > click on eye like symbol
+Live Expression Open DevTools &gt; Go to console tab &gt; click on eye like symbol
 Type expressin that you wanna watch. This expression will be maintained for all the site you visit. Instead of flooding your console it will show the live value.
-...</p></div><footer class=entry-footer><span title=2022-09-01T18:38:52+05:30>September 1, 2022</span></footer><a class=entry-link aria-label="post link to Debugging in Chrome" href=http://prafullchvn.github.io/posts/debugging-in-chrome/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>Isolation Property</h2></header><div class=entry-content><p>z-index Z index is used to push the element to behind some other element on HTML page.
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2022-09-01T18:38:52+05:30'>September 1, 2022</span></footer>
+  <a class="entry-link" aria-label="post link to Debugging in Chrome" href="http://localhost:1313/posts/debugging-in-chrome/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Isolation Property
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>z-index
+Z index is used to push the element to behind some other element on HTML page.
 Syntax :
-z-index: &lt;number>; But z-index by default pushed it to the back of element with respect to whole document.
+z-index: &lt;number&gt;; But z-index by default pushed it to the back of element with respect to whole document.
 But sometime this is not case. We want to push the element to back in particular group of elements and not with respect to document elements.
 So in that case you can use isolation property on parent element to isolate it from other element in document and then you can put z-index on it. Isolation property takes value isolate, revert, revert-layer. To make make z-index work relative to particular group of elements then use isolate value with isolation
-...</p></div><footer class=entry-footer><span title=2022-09-01T17:48:22+05:30>September 1, 2022</span></footer><a class=entry-link aria-label="post link to Isolation Property" href=http://prafullchvn.github.io/posts/isolation-property/></a></article><footer class=page-footer><nav class=pagination><a class=prev href=http://prafullchvn.github.io/categories/programming/>«&nbsp;Prev&nbsp;</a></nav></footer></main><footer class=footer><span>&copy; 2026 <a href=http://prafullchvn.github.io/>Welcome to Prafull's blog</a></span> ·
-<span>Powered by
-<a href="https://gohugo.io/?utm_source=papermod" rel=noopener target=_blank>Hugo</a> &
-<a href=https://github.com/adityatelange/hugo-PaperMod/ rel=noopener target=_blank>PaperMod</a></span></footer><a href=#top id=top-link class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey=g><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up"><polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/></svg>
-</a><script>let menu=document.getElementById("menu");if(menu){const e=localStorage.getItem("menu-scroll-position");e&&(menu.scrollLeft=parseInt(e,10));let t;menu.addEventListener("scroll",function(){clearTimeout(t),t=setTimeout(function(){localStorage.setItem("menu-scroll-position",menu.scrollLeft)},150)},{passive:!0})}document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){e.preventDefault();var n=this.getAttribute("href").substr(1);const t=document.querySelector(`[id='${decodeURIComponent(n)}']`);window.matchMedia("(prefers-reduced-motion: reduce)").matches?t.scrollIntoView():t.scrollIntoView({behavior:"smooth"}),t.tabIndex<0&&!t.hasAttribute("tabindex")&&t.setAttribute("tabindex","-1"),t.focus({preventScroll:!0}),n==="top"?history.replaceState(null,null," "):history.pushState(null,null,`#${n}`)})})</script><script>var toplink=document.getElementById("top-link"),scrollTicking=!1;window.addEventListener("scroll",function(){if(scrollTicking)return;scrollTicking=!0,requestAnimationFrame(function(){const e=window.innerHeight,t=document.body.scrollTop>e||document.documentElement.scrollTop>e;toplink.classList.toggle("hidden",!t),scrollTicking=!1})},{passive:!0})</script><script>document.getElementById("theme-toggle").addEventListener("click",()=>{const e=document.querySelector("html");e.dataset.theme==="dark"?(e.dataset.theme="light",localStorage.setItem("pref-theme","light")):(e.dataset.theme="dark",localStorage.setItem("pref-theme","dark"))})</script></body></html>
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2022-09-01T17:48:22+05:30'>September 1, 2022</span></footer>
+  <a class="entry-link" aria-label="post link to Isolation Property" href="http://localhost:1313/posts/isolation-property/"></a>
+</article>
+<footer class="page-footer">
+  <nav class="pagination">
+    <a class="prev" href="http://localhost:1313/categories/programming/">
+      «&nbsp;Prev&nbsp;
+    </a>
+  </nav>
+</footer>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="http://localhost:1313/">Welcome to Prafull&#39;s blog</a></span> · 
+
+    
+    
+    <span>
+        Powered by
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                target.scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                target.scrollIntoView();
+            }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
+        }
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>
