@@ -17,6 +17,8 @@ params:
         url: '/categories/programming'
       - name: Quotes
         url: '/quotes'
+      - name: General
+        url: '/categories/general'
       - name: Archive
         url: '/archive'
       - name: Infrastructure & Devops
@@ -43,5 +45,7 @@ languages:
           url: /categories/programming
         - name: Quotes
           url: /quotes
+        - name: General
+          url: /categories/general
         - name: Archive
           url: /archive
