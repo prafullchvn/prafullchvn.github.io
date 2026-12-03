@@ -19,8 +19,6 @@ params:
         url: '/quotes'
       - name: General
         url: '/categories/general'
-      - name: Archive
-        url: '/archive'
       - name: Infrastructure & Devops
         url: '/infra'
       - name: Github
@@ -47,5 +45,3 @@ languages:
           url: /quotes
         - name: General
           url: /categories/general
-        - name: Archive
-          url: /archive
