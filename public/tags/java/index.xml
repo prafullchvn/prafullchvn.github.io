@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Java on Welcome to Prafull&#39;s blog</title>
-    <link>http://localhost:1313/tags/java/</link>
+    <link>http://localhost:49840/tags/java/</link>
     <description>Recent content in Java on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Wed, 07 Sep 2022 12:39:26 +0530</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/java/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:49840/tags/java/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Interfaces in Java</title>
-      <link>http://localhost:1313/posts/interfaces-in-java/</link>
+      <link>http://localhost:49840/posts/interfaces-in-java/</link>
       <pubDate>Wed, 07 Sep 2022 12:39:26 +0530</pubDate>
-      <guid>http://localhost:1313/posts/interfaces-in-java/</guid>
+      <guid>http://localhost:49840/posts/interfaces-in-java/</guid>
       <description>&lt;p&gt;In java, whenever you pass some value to some function, the type of value that you pass to that function defines the contract. As long as your the values satisfies the contract you are good to go.&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;Interface&lt;/code&gt; is good example of it. Interaface can be created to enforce some contract.&lt;/p&gt;
 &lt;p&gt;Let&amp;rsquo;s take example of payment using some payment instrument like credit card, debit card or net banking.&lt;/p&gt;
@@ -20,9 +20,9 @@
     </item>
     <item>
       <title>Testing Java Code Using Junit</title>
-      <link>http://localhost:1313/posts/testing-java-code-using-junit/</link>
+      <link>http://localhost:49840/posts/testing-java-code-using-junit/</link>
       <pubDate>Sun, 04 Sep 2022 11:37:32 +0530</pubDate>
-      <guid>http://localhost:1313/posts/testing-java-code-using-junit/</guid>
+      <guid>http://localhost:49840/posts/testing-java-code-using-junit/</guid>
       <description>&lt;h2 id=&#34;conecpts&#34;&gt;Conecpts&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Container&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;A node in test tree that contains other tests or container&lt;/p&gt;
@@ -35,9 +35,9 @@
     </item>
     <item>
       <title>Separating Src and Class Files in Java</title>
-      <link>http://localhost:1313/posts/separating-src-and-class-files-in-java/</link>
+      <link>http://localhost:49840/posts/separating-src-and-class-files-in-java/</link>
       <pubDate>Sat, 03 Sep 2022 15:54:33 +0530</pubDate>
-      <guid>http://localhost:1313/posts/separating-src-and-class-files-in-java/</guid>
+      <guid>http://localhost:49840/posts/separating-src-and-class-files-in-java/</guid>
       <description>&lt;h1 id=&#34;src-directory&#34;&gt;src directory&lt;/h1&gt;
 &lt;p&gt;It is directory where all the &lt;code&gt;.java&lt;/code&gt; file are stored. Generally in structure which your package should follow.&lt;/p&gt;
 &lt;h1 id=&#34;out-directory&#34;&gt;out directory&lt;/h1&gt;
@@ -70,9 +70,9 @@
     </item>
     <item>
       <title>Jar Files in Java</title>
-      <link>http://localhost:1313/posts/jar-files-in-java/</link>
+      <link>http://localhost:49840/posts/jar-files-in-java/</link>
       <pubDate>Sat, 03 Sep 2022 15:18:53 +0530</pubDate>
-      <guid>http://localhost:1313/posts/jar-files-in-java/</guid>
+      <guid>http://localhost:49840/posts/jar-files-in-java/</guid>
       <description>&lt;h1 id=&#34;jar-file-java-archive&#34;&gt;JAR file (Java Archive)&lt;/h1&gt;
 &lt;p&gt;JAR file is used to bundle the software files. This makes it easier to send across the devices and run it without hussle.&lt;/p&gt;
 &lt;h3 id=&#34;syntax&#34;&gt;Syntax&lt;/h3&gt;
@@ -91,9 +91,9 @@
     </item>
     <item>
       <title>Packages in Java</title>
-      <link>http://localhost:1313/posts/packages-in-java/</link>
+      <link>http://localhost:49840/posts/packages-in-java/</link>
       <pubDate>Sat, 03 Sep 2022 11:27:21 +0530</pubDate>
-      <guid>http://localhost:1313/posts/packages-in-java/</guid>
+      <guid>http://localhost:49840/posts/packages-in-java/</guid>
       <description>&lt;h1 id=&#34;package&#34;&gt;Package&lt;/h1&gt;
 &lt;p&gt;Package is group of related types.&lt;/p&gt;
 &lt;p&gt;Types here mean&lt;/p&gt;

@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>CSS on Welcome to Prafull&#39;s blog</title>
-    <link>http://localhost:1313/tags/css/</link>
+    <link>http://localhost:49840/tags/css/</link>
     <description>Recent content in CSS on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Thu, 01 Sep 2022 17:48:22 +0530</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/css/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:49840/tags/css/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Isolation Property</title>
-      <link>http://localhost:1313/posts/isolation-property/</link>
+      <link>http://localhost:49840/posts/isolation-property/</link>
       <pubDate>Thu, 01 Sep 2022 17:48:22 +0530</pubDate>
-      <guid>http://localhost:1313/posts/isolation-property/</guid>
+      <guid>http://localhost:49840/posts/isolation-property/</guid>
       <description>&lt;h3 id=&#34;z-index&#34;&gt;z-index&lt;/h3&gt;
 &lt;p&gt;Z index is used to push the element to behind some other element on HTML page.&lt;/p&gt;
 &lt;p&gt;Syntax :&lt;/p&gt;

@@ -14,37 +14,9 @@ tags:
 
 DDD is a way of structuring software so that it aligns closely with the terminology of the business domain it serves, rather than with technical or database concerns. It gives people with different roles — technical and non-technical alike — a shared way to reason about the system they're building together. By modeling the software around the domain itself, DDD reduces the friction that usually comes from translating between "how the business talks about the problem" and "how the code represents it."
 
-Let's walk through its core concepts using one running example: **placing an order** in an e-commerce system. We'll carry this same `Order` example through the rest of the article.
+Let's ground its core concepts in one running example: **placing an order** in an e-commerce system. We'll carry this same `Order` example through the rest of the article.
 
-**1. Entities** — have identity, not just data.
-An `Order` is an entity. Two orders with identical items and prices are still different orders — each has its own `orderId`, and that identity is what you track as the order moves from `Placed` → `Shipped` → `Delivered`.
-
-**2. Value Objects** — defined by their data, not identity.
-`Money(amount: 499, currency: "INR")` is a value object. Two `Money` instances with the same amount and currency are interchangeable — there's no "which one" question, unlike with the `Order`. `Address` is another — two identical addresses are just... the same address.
-
-**3. Aggregates** — a consistency boundary around related objects.
-An `Order` isn't just the order row — it's the order *plus* its `LineItems`. You can't have a `LineItem` with a negative quantity, or an `Order` whose total doesn't match the sum of its items. The `Order` and its `LineItems` together form one aggregate, because that invariant has to hold across both.
-
-**4. Aggregate Root** — the single door into the aggregate.
-`Order` itself is the root. Code never reaches into `order.lineItems` and mutates a line item directly — it calls `order.addItem(product, quantity)`, and the `Order` is responsible for keeping its own invariants intact (e.g., rejecting a zero-quantity item).
-
-**5. Domain Events** — a record of something that happened.
-When the order is successfully placed, the domain raises `OrderPlaced(orderId, placedAt)`. Nothing forces whoever reacts to this (sending a confirmation email, notifying the warehouse) to be coupled to the checkout code that triggered it.
-
-**6. Repositories** — an interface for retrieving/storing aggregates, hiding how.
-`OrderRepository` with methods like `save(order)` and `findById(orderId)` — the checkout use case just asks for an order and gets one back. It has no idea whether that order came from Postgres, a cache, or an in-memory list in a test.
-
-**7. Domain Services** — logic that doesn't belong to one entity.
-Calculating shipping cost might depend on both the `Order` and a `ShippingPolicy` that isn't naturally "owned" by either — that calculation lives in a domain service like `ShippingCostCalculator`, rather than being forced awkwardly into the `Order` entity.
-
-**8. Application Layer (Use Cases)** — orchestrates a use case, no business rules of its own.
-`PlaceOrderUseCase` is the thing a controller actually calls. It fetches the cart, builds the `Order` aggregate, calls `order.place()`, saves it via `OrderRepository`, and publishes `OrderPlaced`. Notice it doesn't decide *whether* the order is valid — the `Order` entity does that. It just coordinates the steps.
-
-**9. Bounded Context** — the same word can mean different things in different contexts.
-"Customer" in the **Checkout** context just needs a shipping address and payment method. "Customer" in the **Support** context needs a ticket history and account tier. Same word, two different models — and that's fine, because each lives in its own bounded context.
-
-**10. Ubiquitous Language** — one vocabulary, used everywhere.
-If the business says "Place an Order" (not "create a transaction record"), the use case is called `PlaceOrderUseCase`, not `CreateTransactionHandler`. The word used in a planning meeting should be the word you find in the code.
+DDD's core vocabulary — [Entities](#entities), [Value Objects](#value-objects), [Aggregates](#aggregates), [Aggregate Root](#aggregate-root), [Domain Events](#domain-events), [Repositories](#repositories), [Domain Services](#domain-services), [Application Layer (Use Cases)](#application-layer-use-cases), [Bounded Context](#bounded-context) and [Ubiquitous Language](#ubiquitous-language) — is defined in the [Glossary](#glossary) at the end, each term illustrated with the `Order` example.
 
 ### Which things belong where?
 
@@ -108,3 +80,57 @@ The hexagon shape itself isn't meaningful — it's just a convenient way to draw
 Layered architecture (Presentation → Business → Data Access) looks similar but has one key difference: in a typical layered setup, the business layer often depends directly on the data access layer. In hexagonal architecture, the application layer depends only on a *port it owns* — the data access adapter depends on the application layer, not the other way around. This is the **Dependency Inversion Principle** applied at an architectural scale, and it's what makes the core testable and swappable in a way layered architecture usually isn't.
 
 This overview sets up the next blog — how these ports and adapters actually get organized into files, folders, and a wired-together application, continuing with the `Order` example.
+
+## Glossary
+
+The DDD building blocks referenced throughout this article, each illustrated with the same `Order` example.
+
+### Entities
+
+*Have identity, not just data.*
+An `Order` is an entity. Two orders with identical items and prices are still different orders — each has its own `orderId`, and that identity is what you track as the order moves from `Placed` → `Shipped` → `Delivered`.
+
+### Value Objects
+
+*Defined by their data, not identity.*
+`Money(amount: 499, currency: "INR")` is a value object. Two `Money` instances with the same amount and currency are interchangeable — there's no "which one" question, unlike with the `Order`. `Address` is another — two identical addresses are just... the same address.
+
+### Aggregates
+
+*A consistency boundary around related objects.*
+An `Order` isn't just the order row — it's the order *plus* its `LineItems`. You can't have a `LineItem` with a negative quantity, or an `Order` whose total doesn't match the sum of its items. The `Order` and its `LineItems` together form one aggregate, because that invariant has to hold across both.
+
+### Aggregate Root
+
+*The single door into the aggregate.*
+`Order` itself is the root. Code never reaches into `order.lineItems` and mutates a line item directly — it calls `order.addItem(product, quantity)`, and the `Order` is responsible for keeping its own invariants intact (e.g., rejecting a zero-quantity item).
+
+### Domain Events
+
+*A record of something that happened.*
+When the order is successfully placed, the domain raises `OrderPlaced(orderId, placedAt)`. Nothing forces whoever reacts to this (sending a confirmation email, notifying the warehouse) to be coupled to the checkout code that triggered it.
+
+### Repositories
+
+*An interface for retrieving/storing aggregates, hiding how.*
+`OrderRepository` with methods like `save(order)` and `findById(orderId)` — the checkout use case just asks for an order and gets one back. It has no idea whether that order came from Postgres, a cache, or an in-memory list in a test.
+
+### Domain Services
+
+*Logic that doesn't belong to one entity.*
+Calculating shipping cost might depend on both the `Order` and a `ShippingPolicy` that isn't naturally "owned" by either — that calculation lives in a domain service like `ShippingCostCalculator`, rather than being forced awkwardly into the `Order` entity.
+
+### Application Layer (Use Cases)
+
+*Orchestrates a use case, no business rules of its own.*
+`PlaceOrderUseCase` is the thing a controller actually calls. It fetches the cart, builds the `Order` aggregate, calls `order.place()`, saves it via `OrderRepository`, and publishes `OrderPlaced`. Notice it doesn't decide *whether* the order is valid — the `Order` entity does that. It just coordinates the steps.
+
+### Bounded Context
+
+*The same word can mean different things in different contexts.*
+"Customer" in the **Checkout** context just needs a shipping address and payment method. "Customer" in the **Support** context needs a ticket history and account tier. Same word, two different models — and that's fine, because each lives in its own bounded context.
+
+### Ubiquitous Language
+
+*One vocabulary, used everywhere.*
+If the business says "Place an Order" (not "create a transaction record"), the use case is called `PlaceOrderUseCase`, not `CreateTransactionHandler`. The word used in a planning meeting should be the word you find in the code.

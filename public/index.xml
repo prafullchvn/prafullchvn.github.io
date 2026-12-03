@@ -13,7 +13,9 @@
       <link>http://localhost:1313/posts/hexagonal-file-structure/</link>
       <pubDate>Wed, 02 Dec 2026 10:50:21 +0530</pubDate>
       <guid>http://localhost:1313/posts/hexagonal-file-structure/</guid>
-      <description></description>
+      <description>&lt;h2 id=&#34;picking-up-where-we-left-off&#34;&gt;Picking up where we left off&lt;/h2&gt;
+&lt;p&gt;In the first part of this series, we covered the theory: what Domain-Driven Design gives you — entities, aggregates, bounded contexts, a shared language between business and engineering — and how Hexagonal Architecture turns that into an enforceable structure, with the domain at the center, ports as the contracts it declares, and adapters plugging in from the outside.&lt;/p&gt;
+&lt;p&gt;This part is about putting that theory to work. We&amp;rsquo;ll use one running example throughout — a &lt;strong&gt;Pricing&lt;/strong&gt; service responsible for calculating a deal&amp;rsquo;s final price, applying discounts, and handling tax — and walk through how it actually gets built: the folder structure, where each piece of logic lives, how the boundary between layers gets enforced rather than just documented, the kinds of problems this architecture is genuinely good at solving, when it&amp;rsquo;s overkill, and a hands-on exercise to try it yourself.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Hexagonal Architecture</title>
@@ -646,7 +648,7 @@ To see the priview where all the change will be applied press shift + f2.&lt;/p&
       <link>http://localhost:1313/posts/useeffect-hook-in-react/</link>
       <pubDate>Wed, 19 Oct 2022 16:31:43 +0530</pubDate>
       <guid>http://localhost:1313/posts/useeffect-hook-in-react/</guid>
-      <description>&lt;p&gt;useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.&lt;/p&gt;
+      <description>&lt;p&gt;Effect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.&lt;/p&gt;
 &lt;h1 id=&#34;without-dependency&#34;&gt;Without dependency&lt;/h1&gt;
 &lt;p&gt;Following version of useEffect runs the callback each time the component that it is used in is rendered.&lt;/p&gt;
 &lt;p&gt;Syntax -&lt;/p&gt;
@@ -663,7 +665,7 @@ To see the priview where all the change will be applied press shift + f2.&lt;/p&
       <link>http://localhost:1313/posts/setting-up-react-native-env/</link>
       <pubDate>Tue, 18 Oct 2022 18:21:01 +0530</pubDate>
       <guid>http://localhost:1313/posts/setting-up-react-native-env/</guid>
-      <description>&lt;h1 id=&#34;build-failed-failed-to-execute-the-installdebug-command-in-android&#34;&gt;Build failed. Failed to execute the installDebug command in android.&lt;/h1&gt;
+      <description>&lt;p&gt;uild failed. Failed to execute the installDebug command in android.&lt;/p&gt;
 &lt;p&gt;This problem happens mainly when your virtual device is running less on memory and is trying to install new build but failing because of insufficient storage.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;To solve this -&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
@@ -684,7 +686,7 @@ To see the priview where all the change will be applied press shift + f2.&lt;/p&
       <link>http://localhost:1313/posts/things-to-know-when-programming-in-oop/</link>
       <pubDate>Fri, 16 Sep 2022 08:52:59 +0530</pubDate>
       <guid>http://localhost:1313/posts/things-to-know-when-programming-in-oop/</guid>
-      <description>&lt;h1 id=&#34;things-to-keep-in-mind&#34;&gt;Things to keep in mind&lt;/h1&gt;
+      <description>&lt;p&gt;hings to keep in mind&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;Read the problem statement correctly&lt;/p&gt;
@@ -730,7 +732,7 @@ To see the priview where all the change will be applied press shift + f2.&lt;/p&
       <link>http://localhost:1313/posts/exception-in-java/</link>
       <pubDate>Tue, 13 Sep 2022 09:03:42 +0530</pubDate>
       <guid>http://localhost:1313/posts/exception-in-java/</guid>
-      <description>&lt;h1 id=&#34;catch-or-specify-requirement&#34;&gt;Catch or Specify Requirement&lt;/h1&gt;
+      <description>&lt;p&gt;atch or Specify Requirement&lt;/p&gt;
 &lt;h1 id=&#34;types-of-exeception&#34;&gt;Types of Exeception&lt;/h1&gt;
 &lt;h2 id=&#34;checked-exception&#34;&gt;Checked Exception&lt;/h2&gt;
 &lt;p&gt;E.g. Reading file whose path is given by user.
@@ -775,7 +777,7 @@ These are internal to application and application can not anticipate or recover 
       <link>http://localhost:1313/posts/enum-in-java/</link>
       <pubDate>Tue, 06 Sep 2022 18:51:14 +0530</pubDate>
       <guid>http://localhost:1313/posts/enum-in-java/</guid>
-      <description>&lt;p&gt;Often, in a project you have some constants that you use often. Most of the time they can be string and can have some data associated with them. In those cases, creating constant for them helps. Java provides something called enum classes.&lt;/p&gt;
+      <description>&lt;p&gt;en, in a project you have some constants that you use often. Most of the time they can be string and can have some data associated with them. In those cases, creating constant for them helps. Java provides something called enum classes.&lt;/p&gt;
 &lt;h1 id=&#34;enum-declaration&#34;&gt;enum Declaration&lt;/h1&gt;
 &lt;h1 id=&#34;enum-instance-methods&#34;&gt;enum instance methods&lt;/h1&gt;
 &lt;h2 id=&#34;boolean-equalsobject-obj&#34;&gt;boolean equals(Object obj)&lt;/h2&gt;
@@ -786,7 +788,8 @@ These are internal to application and application can not anticipate or recover 
 &lt;h2 id=&#34;object-values&#34;&gt;Object[] values()&lt;/h2&gt;
 &lt;h2 id=&#34;object-valueofstring-str&#34;&gt;Object valueOf(String str)&lt;/h2&gt;
 &lt;h1 id=&#34;reference&#34;&gt;Reference&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/javase/tutorial/java/javaOO/enum.html&#34;&gt;Enum In Java&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;a href=&#34;https://docs.oracle.com/javase/tutorial/java/javaOO/enum.html&#34;&gt;Enum In Java&lt;/a&gt;
+����&lt;/p&gt;</description>
     </item>
     <item>
       <title>Surely You Are Joking Mr Feynman</title>
@@ -805,7 +808,7 @@ These are internal to application and application can not anticipate or recover 
       <link>http://localhost:1313/posts/testing-java-code-using-junit/</link>
       <pubDate>Sun, 04 Sep 2022 11:37:32 +0530</pubDate>
       <guid>http://localhost:1313/posts/testing-java-code-using-junit/</guid>
-      <description>&lt;h2 id=&#34;conecpts&#34;&gt;Conecpts&lt;/h2&gt;
+      <description>&lt;p&gt;Conecpts&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Container&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;A node in test tree that contains other tests or container&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Test&lt;/strong&gt;&lt;/p&gt;
@@ -820,7 +823,7 @@ These are internal to application and application can not anticipate or recover 
       <link>http://localhost:1313/posts/separating-src-and-class-files-in-java/</link>
       <pubDate>Sat, 03 Sep 2022 15:54:33 +0530</pubDate>
       <guid>http://localhost:1313/posts/separating-src-and-class-files-in-java/</guid>
-      <description>&lt;h1 id=&#34;src-directory&#34;&gt;src directory&lt;/h1&gt;
+      <description>&lt;p&gt;rc directory&lt;/p&gt;
 &lt;p&gt;It is directory where all the &lt;code&gt;.java&lt;/code&gt; file are stored. Generally in structure which your package should follow.&lt;/p&gt;
 &lt;h1 id=&#34;out-directory&#34;&gt;out directory&lt;/h1&gt;
 &lt;p&gt;It is directory where all the &lt;code&gt;.class&lt;/code&gt; file are stored. It also follows structure of package.&lt;/p&gt;
@@ -907,7 +910,7 @@ But writing console.log all over the places can get messy.&lt;/p&gt;
       <link>http://localhost:1313/posts/isolation-property/</link>
       <pubDate>Thu, 01 Sep 2022 17:48:22 +0530</pubDate>
       <guid>http://localhost:1313/posts/isolation-property/</guid>
-      <description>&lt;h3 id=&#34;z-index&#34;&gt;z-index&lt;/h3&gt;
+      <description>&lt;p&gt;z-index&lt;/p&gt;
 &lt;p&gt;Z index is used to push the element to behind some other element on HTML page.&lt;/p&gt;
 &lt;p&gt;Syntax :&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;z-index&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;:&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;number&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;;&lt;/span&gt;

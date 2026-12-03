@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Vscode on Welcome to Prafull&#39;s blog</title>
-    <link>http://localhost:1313/tags/vscode/</link>
+    <link>http://localhost:49840/tags/vscode/</link>
     <description>Recent content in Vscode on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Tue, 25 Oct 2022 12:38:08 +0530</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/vscode/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:49840/tags/vscode/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Refactoring variable or keyword in Vscode</title>
-      <link>http://localhost:1313/posts/refactoring-var-name-in-vscode/</link>
+      <link>http://localhost:49840/posts/refactoring-var-name-in-vscode/</link>
       <pubDate>Tue, 25 Oct 2022 12:38:08 +0530</pubDate>
-      <guid>http://localhost:1313/posts/refactoring-var-name-in-vscode/</guid>
+      <guid>http://localhost:49840/posts/refactoring-var-name-in-vscode/</guid>
       <description>&lt;p&gt;To refactor the variable name in particular file in vscode.&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;

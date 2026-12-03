@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Docker on Welcome to Prafull&#39;s blog</title>
-    <link>http://localhost:1313/tags/docker/</link>
+    <link>http://localhost:49840/tags/docker/</link>
     <description>Recent content in Docker on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Sun, 09 Jun 2024 20:44:31 +0530</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/docker/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:49840/tags/docker/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Multi architecture management in Colima</title>
-      <link>http://localhost:1313/docker/multi-arch-build-using-colima/</link>
+      <link>http://localhost:49840/docker/multi-arch-build-using-colima/</link>
       <pubDate>Sun, 09 Jun 2024 20:44:31 +0530</pubDate>
-      <guid>http://localhost:1313/docker/multi-arch-build-using-colima/</guid>
+      <guid>http://localhost:49840/docker/multi-arch-build-using-colima/</guid>
       <description>&lt;h3 id=&#34;multi-profiles-management&#34;&gt;Multi-profiles management&lt;/h3&gt;
 &lt;p&gt;One of the most exciting Colima features is instances management. To do so, Colima is using profiles.&lt;/p&gt;
 &lt;p&gt;To create an instance with a profile name, add the &lt;code&gt;-p&lt;/code&gt; flag to the command line. For example, &lt;code&gt;colima start -p funny_profile&lt;/code&gt; will create a default instance with&lt;code&gt;funny_profile&lt;/code&gt;as profile name.&lt;code&gt;colima start -p intel -a x86_64 -c 1&lt;/code&gt;will start an intel instance with 1 CPU using the&lt;code&gt;intel&lt;/code&gt;name.&lt;/p&gt;
@@ -20,9 +20,9 @@
     </item>
     <item>
       <title>Multi architecture management in Colima</title>
-      <link>http://localhost:1313/infrastructure-and-devops/building-arch64-images/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/building-arch64-images/</link>
       <pubDate>Sun, 09 Jun 2024 20:44:31 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/building-arch64-images/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/building-arch64-images/</guid>
       <description>&lt;h3 id=&#34;multi-profiles-management&#34;&gt;Multi-profiles management&lt;/h3&gt;
 &lt;p&gt;One of the most exciting Colima features is instances management. To do so, Colima is using profiles.&lt;/p&gt;
 &lt;p&gt;To create an instance with a profile name, add the &lt;code&gt;-p&lt;/code&gt; flag to the command line. For example, &lt;code&gt;colima start -p funny_profile&lt;/code&gt; will create a default instance with&lt;code&gt;funny_profile&lt;/code&gt;as profile name.&lt;code&gt;colima start -p intel -a x86_64 -c 1&lt;/code&gt;will start an intel instance with 1 CPU using the&lt;code&gt;intel&lt;/code&gt;name.&lt;/p&gt;

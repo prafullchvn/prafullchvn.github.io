@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Springboots on Welcome to Prafull&#39;s blog</title>
-    <link>http://localhost:1313/springboot/</link>
+    <link>http://localhost:49840/springboot/</link>
     <description>Recent content in Springboots on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Tue, 02 Apr 2024 16:25:46 +0530</lastBuildDate>
-    <atom:link href="http://localhost:1313/springboot/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:49840/springboot/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Security concepts using springboot</title>
-      <link>http://localhost:1313/springboot/security_concepts_using_springboot/</link>
+      <link>http://localhost:49840/springboot/security_concepts_using_springboot/</link>
       <pubDate>Tue, 02 Apr 2024 16:25:46 +0530</pubDate>
-      <guid>http://localhost:1313/springboot/security_concepts_using_springboot/</guid>
+      <guid>http://localhost:49840/springboot/security_concepts_using_springboot/</guid>
       <description>&lt;h1 id=&#34;security-concepts-using-spring-boot&#34;&gt;Security Concepts using Spring Boot&lt;/h1&gt;
 &lt;p&gt;There are many ways to secure your application using spring boot. Some of the ways are as follows:&lt;/p&gt;
 &lt;ol&gt;
@@ -26,9 +26,9 @@
     </item>
     <item>
       <title>Springboot and Kafka</title>
-      <link>http://localhost:1313/springboot/springboot-and-kafka/</link>
+      <link>http://localhost:49840/springboot/springboot-and-kafka/</link>
       <pubDate>Sat, 03 Feb 2024 08:33:43 +0530</pubDate>
-      <guid>http://localhost:1313/springboot/springboot-and-kafka/</guid>
+      <guid>http://localhost:49840/springboot/springboot-and-kafka/</guid>
       <description>&lt;p&gt;As part of this article, we will see how to integrate Kafka with Springboot. You should at least know basics of Springboot and Kafka concepts.&lt;/p&gt;
 &lt;p&gt;Let&amp;rsquo;s start with what is kafka.&lt;/p&gt;
 &lt;blockquote&gt;

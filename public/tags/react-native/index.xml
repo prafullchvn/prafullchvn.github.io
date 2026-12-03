@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>React-Native on Welcome to Prafull&#39;s blog</title>
-    <link>http://localhost:1313/tags/react-native/</link>
+    <link>http://localhost:49840/tags/react-native/</link>
     <description>Recent content in React-Native on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Thu, 17 Nov 2022 10:50:21 +0530</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/react-native/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:49840/tags/react-native/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Codepush Setup for Android</title>
-      <link>http://localhost:1313/posts/codepush/</link>
+      <link>http://localhost:49840/posts/codepush/</link>
       <pubDate>Thu, 17 Nov 2022 10:50:21 +0530</pubDate>
-      <guid>http://localhost:1313/posts/codepush/</guid>
+      <guid>http://localhost:49840/posts/codepush/</guid>
       <description>&lt;p&gt;Codepush is feature that allows to make changes in code on live application.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Codepush is microsoft solution to update code.&lt;/li&gt;
@@ -21,7 +21,7 @@
 &lt;li&gt;Codepush supports React Native.&lt;/li&gt;
 &lt;li&gt;In Case of react native, using codepush we can make changes in JS code only.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/codepush-setup/codepush.jpeg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:49840/images/codepush-setup/codepush.jpeg&#34;&gt;&lt;/p&gt;
 &lt;p&gt;Setting up Codepush&lt;/p&gt;
 &lt;p&gt;In order to implement there are 4 broader steps.&lt;/p&gt;
 &lt;ol&gt;
@@ -33,9 +33,9 @@
     </item>
     <item>
       <title>Testing in React Native Project</title>
-      <link>http://localhost:1313/posts/testing-in-react-native-project/</link>
+      <link>http://localhost:49840/posts/testing-in-react-native-project/</link>
       <pubDate>Fri, 21 Oct 2022 08:33:45 +0530</pubDate>
-      <guid>http://localhost:1313/posts/testing-in-react-native-project/</guid>
+      <guid>http://localhost:49840/posts/testing-in-react-native-project/</guid>
       <description>&lt;h1 id=&#34;setup&#34;&gt;Setup&lt;/h1&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npm install --save-dev @testing-library/react-native --legacy-peer-deps
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;jest-function&#34;&gt;Jest function&lt;/h1&gt;
@@ -64,9 +64,9 @@
     </item>
     <item>
       <title>Useeffect Hook in React</title>
-      <link>http://localhost:1313/posts/useeffect-hook-in-react/</link>
+      <link>http://localhost:49840/posts/useeffect-hook-in-react/</link>
       <pubDate>Wed, 19 Oct 2022 16:31:43 +0530</pubDate>
-      <guid>http://localhost:1313/posts/useeffect-hook-in-react/</guid>
+      <guid>http://localhost:49840/posts/useeffect-hook-in-react/</guid>
       <description>&lt;p&gt;useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.&lt;/p&gt;
 &lt;h1 id=&#34;without-dependency&#34;&gt;Without dependency&lt;/h1&gt;
 &lt;p&gt;Following version of useEffect runs the callback each time the component that it is used in is rendered.&lt;/p&gt;
@@ -81,9 +81,9 @@
     </item>
     <item>
       <title>Problems while setting Up React Native developer environment</title>
-      <link>http://localhost:1313/posts/setting-up-react-native-env/</link>
+      <link>http://localhost:49840/posts/setting-up-react-native-env/</link>
       <pubDate>Tue, 18 Oct 2022 18:21:01 +0530</pubDate>
-      <guid>http://localhost:1313/posts/setting-up-react-native-env/</guid>
+      <guid>http://localhost:49840/posts/setting-up-react-native-env/</guid>
       <description>&lt;h1 id=&#34;build-failed-failed-to-execute-the-installdebug-command-in-android&#34;&gt;Build failed. Failed to execute the installDebug command in android.&lt;/h1&gt;
 &lt;p&gt;This problem happens mainly when your virtual device is running less on memory and is trying to install new build but failing because of insufficient storage.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;To solve this -&lt;/strong&gt;&lt;/p&gt;

@@ -2,26 +2,26 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Quotes on Welcome to Prafull&#39;s blog</title>
-    <link>http://localhost:1313/categories/quotes/</link>
+    <link>http://localhost:49840/categories/quotes/</link>
     <description>Recent content in Quotes on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Tue, 25 Oct 2022 16:38:16 +0530</lastBuildDate>
-    <atom:link href="http://localhost:1313/categories/quotes/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:49840/categories/quotes/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Destraction Quote</title>
-      <link>http://localhost:1313/posts/destraction-quote/</link>
+      <link>http://localhost:49840/posts/destraction-quote/</link>
       <pubDate>Tue, 25 Oct 2022 16:38:16 +0530</pubDate>
-      <guid>http://localhost:1313/posts/destraction-quote/</guid>
+      <guid>http://localhost:49840/posts/destraction-quote/</guid>
       <description>&lt;blockquote&gt;
 &lt;p&gt;Distaction at its core is just confusion about what matters.&lt;/p&gt;
 &lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Altriusm Quote by Dalai Lama</title>
-      <link>http://localhost:1313/posts/altriusm-quote-by-dalai-lama/</link>
+      <link>http://localhost:49840/posts/altriusm-quote-by-dalai-lama/</link>
       <pubDate>Thu, 20 Oct 2022 09:32:28 +0530</pubDate>
-      <guid>http://localhost:1313/posts/altriusm-quote-by-dalai-lama/</guid>
+      <guid>http://localhost:49840/posts/altriusm-quote-by-dalai-lama/</guid>
       <description>&lt;blockquote&gt;
 &lt;p&gt;“Idealistic as it may sound, altruism should be the driving force in business, not just competition and a desire for wealth.”&lt;/p&gt;
 &lt;p&gt;&amp;ndash; &lt;!-- raw HTML omitted --&gt;Dalai Lama&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
@@ -29,9 +29,9 @@
     </item>
     <item>
       <title>How to Know Worth of Something</title>
-      <link>http://localhost:1313/posts/how-to-know-worth-of-something/</link>
+      <link>http://localhost:49840/posts/how-to-know-worth-of-something/</link>
       <pubDate>Sat, 10 Sep 2022 17:00:35 +0530</pubDate>
-      <guid>http://localhost:1313/posts/how-to-know-worth-of-something/</guid>
+      <guid>http://localhost:49840/posts/how-to-know-worth-of-something/</guid>
       <description>&lt;h1 id=&#34;why-something-is-there&#34;&gt;Why something is there?&lt;/h1&gt;
 &lt;p&gt;Thinking about why something exist, what is need of that thing gives great insights into why something is needed.&lt;/p&gt;
 &lt;h1 id=&#34;what-would-happen-if-something-is-not-there&#34;&gt;What would happen if something is not there?&lt;/h1&gt;
@@ -39,9 +39,9 @@
     </item>
     <item>
       <title>Surely You Are Joking Mr Feynman</title>
-      <link>http://localhost:1313/posts/surely-you-are-joking-mr-feynman/</link>
+      <link>http://localhost:49840/posts/surely-you-are-joking-mr-feynman/</link>
       <pubDate>Tue, 06 Sep 2022 09:02:02 +0530</pubDate>
-      <guid>http://localhost:1313/posts/surely-you-are-joking-mr-feynman/</guid>
+      <guid>http://localhost:49840/posts/surely-you-are-joking-mr-feynman/</guid>
       <description>&lt;blockquote&gt;
 &lt;p&gt;Don&amp;rsquo;t belive blindly in someone&amp;rsquo;s expertise, often people with most experience can be wrong don&amp;rsquo;t forget to have your own opinion and verify it.&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -51,9 +51,9 @@
     </item>
     <item>
       <title>First Post</title>
-      <link>http://localhost:1313/posts/first-post/</link>
+      <link>http://localhost:49840/posts/first-post/</link>
       <pubDate>Sat, 27 Aug 2022 17:21:38 +0530</pubDate>
-      <guid>http://localhost:1313/posts/first-post/</guid>
+      <guid>http://localhost:49840/posts/first-post/</guid>
       <description>&lt;h1 id=&#34;my-favorite-quote&#34;&gt;My favorite quote&lt;/h1&gt;
 &lt;p&gt;It is always impossible until it is done. - Nelson Mandela&lt;/p&gt;</description>
     </item>

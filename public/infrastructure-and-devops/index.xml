@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Infrastructure and Devops on Welcome to Prafull&#39;s blog</title>
-    <link>http://localhost:1313/infrastructure-and-devops/</link>
+    <link>http://localhost:49840/infrastructure-and-devops/</link>
     <description>Recent content in Infrastructure and Devops on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Sun, 09 Jun 2024 20:44:31 +0530</lastBuildDate>
-    <atom:link href="http://localhost:1313/infrastructure-and-devops/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:49840/infrastructure-and-devops/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Multi architecture management in Colima</title>
-      <link>http://localhost:1313/infrastructure-and-devops/building-arch64-images/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/building-arch64-images/</link>
       <pubDate>Sun, 09 Jun 2024 20:44:31 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/building-arch64-images/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/building-arch64-images/</guid>
       <description>&lt;h3 id=&#34;multi-profiles-management&#34;&gt;Multi-profiles management&lt;/h3&gt;
 &lt;p&gt;One of the most exciting Colima features is instances management. To do so, Colima is using profiles.&lt;/p&gt;
 &lt;p&gt;To create an instance with a profile name, add the &lt;code&gt;-p&lt;/code&gt; flag to the command line. For example, &lt;code&gt;colima start -p funny_profile&lt;/code&gt; will create a default instance with&lt;code&gt;funny_profile&lt;/code&gt;as profile name.&lt;code&gt;colima start -p intel -a x86_64 -c 1&lt;/code&gt;will start an intel instance with 1 CPU using the&lt;code&gt;intel&lt;/code&gt;name.&lt;/p&gt;
@@ -20,16 +20,16 @@
     </item>
     <item>
       <title>Volumes in Docker</title>
-      <link>http://localhost:1313/infrastructure-and-devops/volumes-in-docker/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/volumes-in-docker/</link>
       <pubDate>Mon, 27 Feb 2023 08:58:46 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/volumes-in-docker/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/volumes-in-docker/</guid>
       <description></description>
     </item>
     <item>
       <title>Docker Basics</title>
-      <link>http://localhost:1313/infrastructure-and-devops/docker-basics/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/docker-basics/</link>
       <pubDate>Sun, 26 Feb 2023 17:19:46 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/docker-basics/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/docker-basics/</guid>
       <description>&lt;p&gt;Docker is prime examle of platform which provides containerisation. There are mainy instances through which we can implement the containers but docker is one of the most popular to do so.&lt;/p&gt;
 &lt;h1 id=&#34;docker-architecture&#34;&gt;Docker architecture&lt;/h1&gt;
 &lt;p&gt;&lt;img alt=&#34;Docker architecture&#34; loading=&#34;lazy&#34; src=&#34;https://www.oreilly.com/api/v2/epubs/9781788992329/files/assets/7310b2e5-4a3d-4ee4-ad85-ee534de55540.png&#34;&gt;&lt;/p&gt;
@@ -42,9 +42,9 @@
     </item>
     <item>
       <title>Resource Acronyms in K8</title>
-      <link>http://localhost:1313/infrastructure-and-devops/resource-acronyms-in-k8/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/resource-acronyms-in-k8/</link>
       <pubDate>Fri, 24 Feb 2023 15:56:17 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/resource-acronyms-in-k8/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/resource-acronyms-in-k8/</guid>
       <description>&lt;table&gt;
 	&lt;thead&gt;
 			&lt;tr&gt;
@@ -86,9 +86,9 @@
     </item>
     <item>
       <title>K9s Shortcuts</title>
-      <link>http://localhost:1313/infrastructure-and-devops/k9s-shortcuts/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/k9s-shortcuts/</link>
       <pubDate>Fri, 24 Feb 2023 15:29:34 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/k9s-shortcuts/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/k9s-shortcuts/</guid>
       <description>&lt;h1 id=&#34;shortcuts&#34;&gt;Shortcuts&lt;/h1&gt;
 &lt;table&gt;
 	&lt;thead&gt;
@@ -159,9 +159,9 @@
     </item>
     <item>
       <title>Intro to Helm</title>
-      <link>http://localhost:1313/infrastructure-and-devops/intro-to-helm/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/intro-to-helm/</link>
       <pubDate>Fri, 24 Feb 2023 09:05:31 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/intro-to-helm/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/intro-to-helm/</guid>
       <description>&lt;p&gt;Helm acts like package manager for kubernetes. Kubernetes at its core doesn&amp;rsquo;t care about application as whole. It just cares that all the deployment told to it are up and running. But for us creating those resources one by one and applying them is tedious job especially in case of application with various resources such as ConfigMap, Secretes, Services etc.&lt;/p&gt;
 &lt;p&gt;Suppose you have to create resources for wordpress&lt;/p&gt;
 &lt;blockquote&gt;
@@ -169,9 +169,9 @@
     </item>
     <item>
       <title>Workspaces in Terraform</title>
-      <link>http://localhost:1313/infrastructure-and-devops/workspaces-in-terraform/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/workspaces-in-terraform/</link>
       <pubDate>Wed, 22 Feb 2023 16:17:28 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/workspaces-in-terraform/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/workspaces-in-terraform/</guid>
       <description>&lt;p&gt;Workspaces in terraform gives us freedom to have same infrastructure for different environment with different values.&lt;/p&gt;
 &lt;p&gt;You can interact with workspaces in terraform using following commands&lt;/p&gt;
 &lt;p&gt;For help&lt;/p&gt;
@@ -204,9 +204,9 @@ variable &amp;#34;instance_type&amp;#34; {
     </item>
     <item>
       <title>Modules in Terraform</title>
-      <link>http://localhost:1313/infrastructure-and-devops/modules-in-terraform/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/modules-in-terraform/</link>
       <pubDate>Wed, 22 Feb 2023 08:34:41 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/modules-in-terraform/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/modules-in-terraform/</guid>
       <description>&lt;p&gt;You can reuse the block of terraform configuration code used to create part of infrastructure instead of writing new one. This will initialise that module in your current project.&lt;/p&gt;
 &lt;p&gt;Syntax -&lt;/p&gt;
 &lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;module &amp;#34;name-of-module&amp;#34; {
@@ -225,17 +225,17 @@ variable &amp;#34;instance_type&amp;#34; {
     </item>
     <item>
       <title>Resource Dependencies in Terraform</title>
-      <link>http://localhost:1313/infrastructure-and-devops/implicit-and-explicit-dependency-in-terraform/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/implicit-and-explicit-dependency-in-terraform/</link>
       <pubDate>Wed, 22 Feb 2023 08:33:07 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/implicit-and-explicit-dependency-in-terraform/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/implicit-and-explicit-dependency-in-terraform/</guid>
       <description>&lt;p&gt;Have you ever wondered how does Terraform knows the order in which to create the resources? When we provision the infra one resource might have depedency on other for e.g. if we have create some resource on azure we need to create resource group first for it and then create the resource under that resource group.&lt;/p&gt;
 &lt;p&gt;Terraform uses this dependency information to determine the correct order in which to create the different resources. To do so, it creates a dependency graph of all of the resources defined by the configuration&lt;/p&gt;</description>
     </item>
     <item>
       <title>Attributes and Output Values</title>
-      <link>http://localhost:1313/infrastructure-and-devops/attributes-and-output-values/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/attributes-and-output-values/</link>
       <pubDate>Fri, 17 Feb 2023 08:57:30 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/attributes-and-output-values/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/attributes-and-output-values/</guid>
       <description>&lt;p&gt;TF have capabilities to output the values of resources once they are applied. You can do that using &lt;code&gt;outout&lt;/code&gt; block. You can use the attributes that is being created to create other resources.&lt;/p&gt;
 &lt;p&gt;E.g.&lt;/p&gt;
 &lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;resource &amp;#34;azurerm_resource_group&amp;#34; &amp;#34;example&amp;#34; {
@@ -251,9 +251,9 @@ resource &amp;#34;azurerm_dns_zone&amp;#34; &amp;#34;example&amp;#34; {
     </item>
     <item>
       <title>Desired State and Current State</title>
-      <link>http://localhost:1313/infrastructure-and-devops/desired-state-and-current-state/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/desired-state-and-current-state/</link>
       <pubDate>Fri, 17 Feb 2023 08:45:49 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/desired-state-and-current-state/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/desired-state-and-current-state/</guid>
       <description>&lt;h1 id=&#34;desired-state&#34;&gt;Desired state&lt;/h1&gt;
 &lt;p&gt;One of the primary funciton of Terraform is to create real world resource that is described in Terraform Configuration file.&lt;/p&gt;
 &lt;h1 id=&#34;current-state&#34;&gt;Current state&lt;/h1&gt;
@@ -262,17 +262,17 @@ resource &amp;#34;azurerm_dns_zone&amp;#34; &amp;#34;example&amp;#34; {
     </item>
     <item>
       <title>Terraform State File</title>
-      <link>http://localhost:1313/infrastructure-and-devops/tf-state-file/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/tf-state-file/</link>
       <pubDate>Fri, 17 Feb 2023 08:32:10 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/tf-state-file/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/tf-state-file/</guid>
       <description>&lt;p&gt;Terraform stores the state of real world resource created in file called terraform state file.
 Whenever trying to create the resource it terraform fetches cross checks it against state file. Before doing that it fetches the states from real world i.e. it refreshes the state. It contains the information about all the live resources. It contains all the informtion about the live running resource.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Authenticate With Gitlab in Tf</title>
-      <link>http://localhost:1313/infrastructure-and-devops/authenticate-with-gitlab-in-tf/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/authenticate-with-gitlab-in-tf/</link>
       <pubDate>Fri, 17 Feb 2023 08:23:58 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/authenticate-with-gitlab-in-tf/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/authenticate-with-gitlab-in-tf/</guid>
       <description>&lt;h1 id=&#34;how-to-authenticate-with-gitlab-for-fetching-module&#34;&gt;How to authenticate with gitlab for fetching module&lt;/h1&gt;
 &lt;p&gt;To authenticate with GitLab in Terraform and fetch a module from a GitLab repository, you can use a personal access token. Here are the general steps:&lt;/p&gt;
 &lt;ol&gt;
@@ -288,9 +288,9 @@ echo &amp;#39;credentials &amp;#34;gitlab.com&amp;#34; {
     </item>
     <item>
       <title>Provider in Tf</title>
-      <link>http://localhost:1313/infrastructure-and-devops/provider-in-tf/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/provider-in-tf/</link>
       <pubDate>Fri, 17 Feb 2023 08:19:09 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/provider-in-tf/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/provider-in-tf/</guid>
       <description>&lt;h1 id=&#34;tf-provider&#34;&gt;TF Provider&lt;/h1&gt;
 &lt;ul&gt;
 &lt;li&gt;Plugins to interact with various cloud vendors.&lt;/li&gt;
@@ -317,9 +317,9 @@ echo &amp;#39;credentials &amp;#34;gitlab.com&amp;#34; {
     </item>
     <item>
       <title>Nodeport Service in K8</title>
-      <link>http://localhost:1313/infrastructure-and-devops/nodeport-service-in-k8/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/nodeport-service-in-k8/</link>
       <pubDate>Wed, 08 Feb 2023 15:51:55 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/nodeport-service-in-k8/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/nodeport-service-in-k8/</guid>
       <description>&lt;p&gt;Here to demonstrate the use of nodeport service we will create some nginx pod and nodeport service to access it.&lt;/p&gt;
 &lt;h1 id=&#34;deployment-file&#34;&gt;Deployment file&lt;/h1&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-yml&#34; data-lang=&#34;yml&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;apiVersion&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;apps/v1&lt;/span&gt;
@@ -349,9 +349,9 @@ Nginx service runs by default on port 80 hence port 80.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Functions in Gitlab</title>
-      <link>http://localhost:1313/infrastructure-and-devops/functions-in-gitlab/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/functions-in-gitlab/</link>
       <pubDate>Wed, 08 Feb 2023 10:41:29 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/functions-in-gitlab/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/functions-in-gitlab/</guid>
       <description>&lt;h2 id=&#34;setupyml&#34;&gt;setup.yml&lt;/h2&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-yml&#34; data-lang=&#34;yml&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;image&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;alpine&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;.setup&lt;/span&gt;:
@@ -374,9 +374,9 @@ Nginx service runs by default on port 80 hence port 80.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Stages in Gitlab Pipeline</title>
-      <link>http://localhost:1313/infrastructure-and-devops/stages-in-gitlab-pipeline/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/stages-in-gitlab-pipeline/</link>
       <pubDate>Wed, 08 Feb 2023 09:58:26 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/stages-in-gitlab-pipeline/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/stages-in-gitlab-pipeline/</guid>
       <description>&lt;h1 id=&#34;allow_failure&#34;&gt;&lt;code&gt;allow_failure&lt;/code&gt;&lt;/h1&gt;
 &lt;p&gt;If value to this stage is set to&lt;/p&gt;
 &lt;ul&gt;
@@ -397,9 +397,9 @@ Nginx service runs by default on port 80 hence port 80.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Yaml in Kubernetes</title>
-      <link>http://localhost:1313/infrastructure-and-devops/yaml-in-kubernetes/</link>
+      <link>http://localhost:49840/infrastructure-and-devops/yaml-in-kubernetes/</link>
       <pubDate>Mon, 06 Feb 2023 15:43:13 +0530</pubDate>
-      <guid>http://localhost:1313/infrastructure-and-devops/yaml-in-kubernetes/</guid>
+      <guid>http://localhost:49840/infrastructure-and-devops/yaml-in-kubernetes/</guid>
       <description>&lt;h1 id=&#34;fields-in-kubernetes&#34;&gt;Fields in kubernetes&lt;/h1&gt;
 &lt;p&gt;Example :&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-yml&#34; data-lang=&#34;yml&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;apiVersion&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;v1&lt;/span&gt;
