@@ -2,7 +2,7 @@
 title: 'Isolation Property'
 date: 2022-09-01T17:48:22+05:30
 categories:
-  - Programming
+  - Archive
 draft: false
 tags:
   - CSS

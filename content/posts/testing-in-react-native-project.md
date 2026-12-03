@@ -2,7 +2,7 @@
 title: 'Testing in React Native Project'
 date: 2022-10-21T08:33:45+05:30
 categories:
-  - Programming
+  - archive
 draft: false
 tags:
   - react-native

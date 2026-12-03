@@ -6,8 +6,29 @@
     <description>Recent content in Tags on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 09 Jun 2024 20:44:31 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:50:21 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ddd</title>
+      <link>http://localhost:1313/tags/ddd/</link>
+      <pubDate>Wed, 02 Dec 2026 10:50:21 +0530</pubDate>
+      <guid>http://localhost:1313/tags/ddd/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Domian</title>
+      <link>http://localhost:1313/tags/domian/</link>
+      <pubDate>Wed, 02 Dec 2026 10:50:21 +0530</pubDate>
+      <guid>http://localhost:1313/tags/domian/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hexagona</title>
+      <link>http://localhost:1313/tags/hexagona/</link>
+      <pubDate>Wed, 02 Dec 2026 10:50:21 +0530</pubDate>
+      <guid>http://localhost:1313/tags/hexagona/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Aarch64</title>
       <link>http://localhost:1313/tags/aarch64/</link>
@@ -132,6 +153,13 @@
       <link>http://localhost:1313/tags/ui/ux/</link>
       <pubDate>Sat, 27 Aug 2022 17:54:59 +0530</pubDate>
       <guid>http://localhost:1313/tags/ui/ux/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Archive</title>
+      <link>http://localhost:1313/tags/archive/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/archive/</guid>
       <description></description>
     </item>
   </channel>

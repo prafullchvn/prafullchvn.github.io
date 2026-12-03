@@ -2,8 +2,7 @@
 title: 'Refactoring variable or keyword in Vscode'
 date: 2022-10-25T12:38:08+05:30
 categories:
-  - Programming
-draft: false
+  - archive
 tags:
   - vscode
 ---

@@ -2,7 +2,7 @@
 title: 'Enum in Java'
 date: 2022-09-06T18:51:14+05:30
 categories:
-  - Programming
+  - Archive
 draft: true
 ---
 

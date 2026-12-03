@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Hexagona on Welcome to Prafull&#39;s blog</title>
+    <link>http://localhost:1313/tags/hexagona/</link>
+    <description>Recent content in Hexagona on Welcome to Prafull&#39;s blog</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 02 Dec 2026 10:50:21 +0530</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/hexagona/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>File structure in Hexagonal Architecture</title>
+      <link>http://localhost:1313/posts/hexagonal-file-structure/</link>
+      <pubDate>Wed, 02 Dec 2026 10:50:21 +0530</pubDate>
+      <guid>http://localhost:1313/posts/hexagonal-file-structure/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hexagonal Architecture</title>
+      <link>http://localhost:1313/posts/hexagonal-architecture-and-ddd/</link>
+      <pubDate>Wed, 02 Dec 2026 10:50:21 +0530</pubDate>
+      <guid>http://localhost:1313/posts/hexagonal-architecture-and-ddd/</guid>
+      <description>&lt;h2 id=&#34;ddd-domain-driven-design&#34;&gt;DDD (Domain-Driven Design)&lt;/h2&gt;
+&lt;p&gt;DDD is a way of structuring software so that it aligns closely with the terminology of the business domain it serves, rather than with technical or database concerns. It gives people with different roles — technical and non-technical alike — a shared way to reason about the system they&amp;rsquo;re building together. By modeling the software around the domain itself, DDD reduces the friction that usually comes from translating between &amp;ldquo;how the business talks about the problem&amp;rdquo; and &amp;ldquo;how the code represents it.&amp;rdquo;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

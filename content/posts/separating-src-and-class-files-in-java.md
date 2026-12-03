@@ -2,7 +2,7 @@
 title: 'Separating Src and Class Files in Java'
 date: 2022-09-03T15:54:33+05:30
 categories:
-  - Programming
+  - Archive
 draft: false
 tags:
   - java

@@ -6,8 +6,23 @@
     <description>Recent content on Welcome to Prafull&#39;s blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 09 Jun 2024 20:44:31 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:50:21 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>File structure in Hexagonal Architecture</title>
+      <link>http://localhost:1313/posts/hexagonal-file-structure/</link>
+      <pubDate>Wed, 02 Dec 2026 10:50:21 +0530</pubDate>
+      <guid>http://localhost:1313/posts/hexagonal-file-structure/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hexagonal Architecture</title>
+      <link>http://localhost:1313/posts/hexagonal-architecture-and-ddd/</link>
+      <pubDate>Wed, 02 Dec 2026 10:50:21 +0530</pubDate>
+      <guid>http://localhost:1313/posts/hexagonal-architecture-and-ddd/</guid>
+      <description>&lt;h2 id=&#34;ddd-domain-driven-design&#34;&gt;DDD (Domain-Driven Design)&lt;/h2&gt;
+&lt;p&gt;DDD is a way of structuring software so that it aligns closely with the terminology of the business domain it serves, rather than with technical or database concerns. It gives people with different roles — technical and non-technical alike — a shared way to reason about the system they&amp;rsquo;re building together. By modeling the software around the domain itself, DDD reduces the friction that usually comes from translating between &amp;ldquo;how the business talks about the problem&amp;rdquo; and &amp;ldquo;how the code represents it.&amp;rdquo;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Multi architecture management in Colima</title>
       <link>http://localhost:1313/docker/multi-arch-build-using-colima/</link>
@@ -754,13 +769,6 @@ These are internal to application and application can not anticipate or recover 
 &lt;p&gt;&lt;code&gt;Interface&lt;/code&gt; is good example of it. Interaface can be created to enforce some contract.&lt;/p&gt;
 &lt;p&gt;Let&amp;rsquo;s take example of payment using some payment instrument like credit card, debit card or net banking.&lt;/p&gt;
 &lt;p&gt;What contract these all should satisfy so that amount can withdrawn from these. It can be that amount should be debitable. As long as all these satisfy debitable contract they can be used for withdrawing money.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Abstract Class and Methods</title>
-      <link>http://localhost:1313/posts/abstract-class-and-methods/</link>
-      <pubDate>Wed, 07 Sep 2022 09:14:13 +0530</pubDate>
-      <guid>http://localhost:1313/posts/abstract-class-and-methods/</guid>
-      <description></description>
     </item>
     <item>
       <title>Enum in Java</title>

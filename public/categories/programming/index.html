@@ -123,6 +123,37 @@
 
 <article class="post-entry tag-entry"> 
   <header class="entry-header">
+    <h2 class="entry-hint-parent">File structure in Hexagonal Architecture
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Picking up where we left off In the first part of this series, we covered the theory: what Domain-Driven Design gives you — entities, aggregates, bounded contexts, a shared language between business and engineering — and how Hexagonal Architecture turns that into an enforceable structure, with the domain at the center, ports as the contracts it declares, and adapters plugging in from the outside.
+This part is about putting that theory to work. We’ll use one running example throughout — a Pricing service responsible for calculating a deal’s final price, applying discounts, and handling tax — and walk through how it actually gets built: the folder structure, where each piece of logic lives, how the boundary between layers gets enforced rather than just documented, the kinds of problems this architecture is genuinely good at solving, when it’s overkill, and a hands-on exercise to try it yourself.
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2026-12-02T10:50:21+05:30'>December 2, 2026</span></footer>
+  <a class="entry-link" aria-label="post link to File structure in Hexagonal Architecture" href="http://localhost:1313/posts/hexagonal-file-structure/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Hexagonal Architecture
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>DDD (Domain-Driven Design) DDD is a way of structuring software so that it aligns closely with the terminology of the business domain it serves, rather than with technical or database concerns. It gives people with different roles — technical and non-technical alike — a shared way to reason about the system they’re building together. By modeling the software around the domain itself, DDD reduces the friction that usually comes from translating between “how the business talks about the problem” and “how the code represents it.”
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2026-12-02T10:50:21+05:30'>December 2, 2026</span></footer>
+  <a class="entry-link" aria-label="post link to Hexagonal Architecture" href="http://localhost:1313/posts/hexagonal-architecture-and-ddd/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
     <h2 class="entry-hint-parent">Codepush Setup for Android
     </h2>
   </header>
@@ -141,61 +172,11 @@ Create app on app center. Implement SDK in project. Uploading changes to app cen
 
 <article class="post-entry tag-entry"> 
   <header class="entry-header">
-    <h2 class="entry-hint-parent">Refactoring variable or keyword in Vscode
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>To refactor the variable name in particular file in vscode.
-Take cursor to the variable name and press f2 to change name. To see the priview where all the change will be applied press shift &#43; f2.
-Refactoring something which is not the variable name
-Press command &#43; shift &#43; f2 Expanding the drop down you will get an option to replace. If you wanna skip some file, then you can hover over file and press cross in front of that file to skip that file from being changed. Here you get optin to change selective file by hovering over search results. </p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2022-10-25T12:38:08+05:30'>October 25, 2022</span></footer>
-  <a class="entry-link" aria-label="post link to Refactoring variable or keyword in Vscode" href="http://localhost:1313/posts/refactoring-var-name-in-vscode/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">Testing in React Native Project
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>Setup npm install --save-dev @testing-library/react-native --legacy-peer-deps Jest function Syntax -
-expecte(actual).______; // where _____ you can put building method to assert further Jest Api functions General functions expect(value).toEqual(someOtherValue); expect(value).toStrictEqual(someOtherValue); expect(value).toMatch(/someRegex/); expect(someObject).toMatchObject(subsetOfObject); expect(value).toBeTruth(); expect(value).toBeFalsy(); expect(value).toBeDefined(); expect(value).toBeUndefined(); expect(value).toBeNull(); expect(value).toBeNaN(); Based on assertion made expect.assertions(3); // ensures that 3 assertion have been made in test expect.hasAssertions(); // ensures that test have at least one assertion Asserting the array You can check whether array have particular value or not.
-...</p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2022-10-21T08:33:45+05:30'>October 21, 2022</span></footer>
-  <a class="entry-link" aria-label="post link to Testing in React Native Project" href="http://localhost:1313/posts/testing-in-react-native-project/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">Mistakes Done While Using Usestate Hook
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>Mistakes while using non primitve state Same reference problem When state is of non primitive type then comparison is done based on reference. So even if value is changed but reference is same then it won’t execute the render the component again. To avoid this create copy of the state the pass it to setter of state.
-To avoid this
-In case of object, you can create copy by using spread operator for unchanged part of state and then putting changed part to be merged with it. In case of array, you can spread elements using spread operator or use slice function to create copy. Different reference but same values When values of object is same but reference is changed even then it will execute callback again.
-</p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2022-10-19T16:56:43+05:30'>October 19, 2022</span></footer>
-  <a class="entry-link" aria-label="post link to Mistakes Done While Using Usestate Hook" href="http://localhost:1313/posts/mistakes-done-while-using-usestate-hook/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
     <h2 class="entry-hint-parent">Useeffect Hook in React
     </h2>
   </header>
   <div class="entry-content">
-    <p>useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.
+    <p>Effect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.
 Without dependency Following version of useEffect runs the callback each time the component that it is used in is rendered.
 Syntax -
 useEffect(() =&gt; { /** * some code here */ }); With dependency Following version of useEffect is executed each time depedency is changes. Dependency are passed as second argument to useEffect hook in form of array.
@@ -213,7 +194,8 @@ useEffect(() =&gt; { /** * some code here */ }); With dependency Following versi
     </h2>
   </header>
   <div class="entry-content">
-    <p>Build failed. Failed to execute the installDebug command in android. This problem happens mainly when your virtual device is running less on memory and is trying to install new build but failing because of insufficient storage.
+    <p>uild failed. Failed to execute the installDebug command in android.
+This problem happens mainly when your virtual device is running less on memory and is trying to install new build but failing because of insufficient storage.
 To solve this -
 Uninstall the previous build and try running build again. Wipe the data of virtual device You can do this by going to virtual device manager. Then Click vertical ellipsis symbol. Click on option to wipe data. If above steps doesn’t work then re-create the virtual device. To avoid this problem -
 ...</p>
@@ -236,7 +218,8 @@ Uninstall the previous build and try running build again. Wipe the data of virtu
     </h2>
   </header>
   <div class="entry-content">
-    <p>Things to keep in mind Read the problem statement correctly
+    <p>hings to keep in mind
+Read the problem statement correctly
 Think in the domain
 Use constants instead of magic numbers
 Avoid using primitives
@@ -266,7 +249,8 @@ Use this to invoke method in a method if it is taking argument of the same type
     </h2>
   </header>
   <div class="entry-content">
-    <p>Catch or Specify Requirement Types of Exeception Checked Exception E.g. Reading file whose path is given by user. Requires Catch or Specify Requirement.
+    <p>atch or Specify Requirement
+Types of Exeception Checked Exception E.g. Reading file whose path is given by user. Requires Catch or Specify Requirement.
 Unchecked Exception Don’t requires Catch or Specify Requirement. Indication of bug present in application. If application throw this kind of exception then application logic should be changed in such way that it doesn’t cause exception. These are internal to application and application can not anticipate or recover from.
 ...</p>
   </div>
@@ -306,14 +290,37 @@ What contract these all should satisfy so that amount can withdrawn from these. 
     </h2>
   </header>
   <div class="entry-content">
-    <p>Often, in a project you have some constants that you use often. Most of the time they can be string and can have some data associated with them. In those cases, creating constant for them helps. Java provides something called enum classes.
-enum Declaration enum instance methods boolean equals(Object obj) int compareTo(Object obj) String name(Object obj) int ordinal(Objec obj) static methods Object[] values() Object valueOf(String str) Reference Enum In Java
+    <p>en, in a project you have some constants that you use often. Most of the time they can be string and can have some data associated with them. In those cases, creating constant for them helps. Java provides something called enum classes.
+enum Declaration enum instance methods boolean equals(Object obj) int compareTo(Object obj) String name(Object obj) int ordinal(Objec obj) static methods Object[] values() Object valueOf(String str) Reference Enum In Java ����
 </p>
   </div>
   <footer class="entry-footer">
 
 <span title='2022-09-06T18:51:14+05:30'>September 6, 2022</span></footer>
   <a class="entry-link" aria-label="post link to Enum in Java" href="http://localhost:1313/posts/enum-in-java/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Testing Java Code Using Junit
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Conecpts
+Container
+A node in test tree that contains other tests or container
+Test
+A method in test tree that checks the assertion.
+Life Cycle methods
+Methods which are executed at particular moment of execution of tree node. Generall they are marked using @BeforeEach, @AfterEach, @BeforeAll and @AfterAll.
+Test Class
+Any top-level class, static member class or nested class that contains at least one method i.e. container. Test classes must not be abstract and must have a single constructor.
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2022-09-04T11:37:32+05:30'>September 4, 2022</span></footer>
+  <a class="entry-link" aria-label="post link to Testing Java Code Using Junit" href="http://localhost:1313/posts/testing-java-code-using-junit/"></a>
 </article>
 <footer class="page-footer">
   <nav class="pagination">

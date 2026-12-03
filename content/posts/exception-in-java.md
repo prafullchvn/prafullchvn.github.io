@@ -2,7 +2,7 @@
 title: 'Exception in Java'
 date: 2022-09-13T09:03:42+05:30
 categories:
-  - Programming
+  - Archive
 draft: true
 ---
 

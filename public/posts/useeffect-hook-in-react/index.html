@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Useeffect Hook in React | Welcome to Prafull&#39;s blog</title>
 <meta name="keywords" content="react-native">
-<meta name="description" content="useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.
+<meta name="description" content="Effect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.
 Without dependency
 Following version of useEffect runs the callback each time the component that it is used in is rendered.
 Syntax -
@@ -137,7 +137,7 @@ Following version of useEffect is executed each time depedency is changes. Depen
 
 </div>
   </header> 
-  <div class="post-content md-content"><p>useEffect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.</p>
+  <div class="post-content md-content"><p>Effect hook in react native is one of the very useful and most used hook, (at least for me it is ;) ). There are various versions of useEffect hook that I am going to talk about in this blog.</p>
 <h1 id="without-dependency">Without dependency<a hidden class="anchor" aria-hidden="true" href="#without-dependency">#</a></h1>
 <p>Following version of useEffect runs the callback each time the component that it is used in is rendered.</p>
 <p>Syntax -</p>
@@ -189,7 +189,8 @@ Following version of useEffect is executed each time depedency is changes. Depen
 <h3 id="mistakes-while-using-non-primitve-dependency">Mistakes while using non primitve dependency<a hidden class="anchor" aria-hidden="true" href="#mistakes-while-using-non-primitve-dependency">#</a></h3>
 <p>Callback of useEffect is executed when dependency changes. When depedency is of non primitive type then comparison is done based on reference. So even if value is changed but reference is same then it won&rsquo;t execute the callback. This is same for useState hook when state is of non primitive type.</p>
 <p>When values of object is same but reference is changed even then it will execute callback again.
-To avoid this you can use <code>useMemo</code> hook or specify each the dependency separately.</p>
+To avoid this you can use <code>useMemo</code> hook or specify each the dependency separately.
+����</p>
 
 
   </div>

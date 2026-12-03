@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="noindex, nofollow">
+<title>File structure in Hexagonal Architecture | Welcome to Prafull&#39;s blog</title>
+<meta name="keywords" content="hexagona, ddd, domian">
+<meta name="description" content="Picking up where we left off
+In the first part of this series, we covered the theory: what Domain-Driven Design gives you — entities, aggregates, bounded contexts, a shared language between business and engineering — and how Hexagonal Architecture turns that into an enforceable structure, with the domain at the center, ports as the contracts it declares, and adapters plugging in from the outside.
+This part is about putting that theory to work. We&rsquo;ll use one running example throughout — a Pricing service responsible for calculating a deal&rsquo;s final price, applying discounts, and handling tax — and walk through how it actually gets built: the folder structure, where each piece of logic lives, how the boundary between layers gets enforced rather than just documented, the kinds of problems this architecture is genuinely good at solving, when it&rsquo;s overkill, and a hands-on exercise to try it yourself.">
+<meta name="author" content="">
+<link rel="canonical" href="http://localhost:1313/posts/hexagonal-file-structure/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.21a6a404425219de2a6e5a09b84b479e84c1589a990f3f50b9749aa21c43e0c6.css" integrity="sha256-IaakBEJSGd4qbloJuEtHnoTBWJqZDz9QuXSaohxD4MY=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/posts/hexagonal-file-structure/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script>
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="header-nav">
+        <div class="logo">
+            <a href="http://localhost:1313/" accesskey="h" title="Welcome to Prafull&#39;s blog (Alt + H)">Welcome to Prafull&#39;s blog</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu" class="menu">
+            <li>
+                <a href="http://localhost:1313/archive" title="Archive">
+                    <span>Archive</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/categories/programming" title="Programming">
+                    <span>Programming</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/quotes" title="Quotes">
+                    <span>Quotes</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    
+    <h1 class="post-title entry-hint-parent">
+      File structure in Hexagonal Architecture
+    </h1>
+    <div class="post-meta">
+
+<span title='2026-12-02T10:50:21+05:30'>December 2, 2026</span>
+
+</div>
+  </header> 
+  <div class="post-content md-content"><h2 id="picking-up-where-we-left-off">Picking up where we left off<a hidden class="anchor" aria-hidden="true" href="#picking-up-where-we-left-off">#</a></h2>
+<p>In the first part of this series, we covered the theory: what Domain-Driven Design gives you — entities, aggregates, bounded contexts, a shared language between business and engineering — and how Hexagonal Architecture turns that into an enforceable structure, with the domain at the center, ports as the contracts it declares, and adapters plugging in from the outside.</p>
+<p>This part is about putting that theory to work. We&rsquo;ll use one running example throughout — a <strong>Pricing</strong> service responsible for calculating a deal&rsquo;s final price, applying discounts, and handling tax — and walk through how it actually gets built: the folder structure, where each piece of logic lives, how the boundary between layers gets enforced rather than just documented, the kinds of problems this architecture is genuinely good at solving, when it&rsquo;s overkill, and a hands-on exercise to try it yourself.</p>
+<p>If a term like &ldquo;port,&rdquo; &ldquo;domain service,&rdquo; or &ldquo;bounded context&rdquo; doesn&rsquo;t ring a bell, the first article covers all of it — worth a quick read before continuing here.</p>
+<h2 id="how-it-is-implemented">How It Is Implemented<a hidden class="anchor" aria-hidden="true" href="#how-it-is-implemented">#</a></h2>
+<p>The DDD and Hexagonal articles gave you the vocabulary and the boundary rule. This section is about turning that into an actual folder structure, actual files, and an actual wiring step — using <code>Pricing</code> as the running example, the same one we used for ports in the earlier article.</p>
+<h3 id="organizing-by-layer-not-by-technology">Organizing by layer, not by technology<a hidden class="anchor" aria-hidden="true" href="#organizing-by-layer-not-by-technology">#</a></h3>
+<p>The first decision is how files are grouped. The common mistake is grouping by technical kind (<code>controllers/</code>, <code>services/</code>, <code>repositories/</code>) across the whole codebase — that groups things by <em>how they&rsquo;re built</em>, not by <em>what boundary they belong to</em>, and it&rsquo;s how inner-layer-imports-outer-layer violations sneak in unnoticed.</p>
+<p>Group by layer first, feature second:</p>
+<pre tabindex="0"><code>pricing/
+├── domain/              # Entities, value objects, domain services, domain ports
+├── application/         # Use cases, application ports
+└── infrastructure/      # Adapters — inbound and outbound, by direction
+    ├── inbound/
+    └── outbound/
+</code></pre><p>Within each layer, further split by feature if the codebase is large enough to need it (<code>domain/calculation/</code>, <code>domain/discount/</code>). The layer boundary is the one that matters architecturally; the feature split is just organization.</p>
+<h3 id="domain-layer">Domain layer<a hidden class="anchor" aria-hidden="true" href="#domain-layer">#</a></h3>
+<p>This is where <code>Price</code> (a value object — <code>amount</code> + <code>currency</code>) and the discount calculation rules live. If applying a discount involves logic that doesn&rsquo;t belong to one entity alone, it sits in a domain service — e.g. <code>DiscountCalculator</code>, which takes a base price and a discount policy and returns a discounted one. None of this code imports anything from <code>infrastructure/</code> — it&rsquo;s pure computation, testable with plain unit tests and no mocks.</p>
+<p>This is also where the domain port lives, if the business rule needs outside data to resolve. Recall from the earlier article: <code>PricingEngine</code> — Pricing needs a base price to do its job, so it declares the contract, in its own language, with no idea who implements it.</p>
+<pre tabindex="0"><code>domain/
+├── Price.kt                  # Value object
+├── DiscountCalculator.kt      # Domain service
+└── PricingEngine.kt          # Domain port (interface only)
+</code></pre><h3 id="application-layer">Application layer<a hidden class="anchor" aria-hidden="true" href="#application-layer">#</a></h3>
+<p><code>CalculateFinalPriceUseCase</code> lives here. Its job is orchestration, not computation: fetch the base price (via the <code>PricingEngine</code> port), run it through the domain&rsquo;s discount and tax logic, and return the result — maybe also publishing a <code>PriceCalculated</code> event along the way. If that event-publishing needs its own port, that&rsquo;s an application port (<code>EventPublisher</code>), since it&rsquo;s about completing the use case, not evaluating a business rule.</p>
+<pre tabindex="0"><code>application/
+├── CalculateFinalPriceUseCase.kt
+└── EventPublisher.kt         # Application port (interface only)
+</code></pre><p>Notice what&rsquo;s <em>not</em> here: no HTTP, no database client, no knowledge of which service actually supplies the base price.</p>
+<h3 id="infrastructure--adapters">Infrastructure — adapters<a hidden class="anchor" aria-hidden="true" href="#infrastructure--adapters">#</a></h3>
+<p>This is where the ports get implementations, organized by direction, not by which layer declared the port they implement (as covered in the Adapters section of the Hexagonal article):</p>
+<pre tabindex="0"><code>infrastructure/
+├── inbound/
+│   └── PricingController.kt          # calls CalculateFinalPriceUseCase
+└── outbound/
+    ├── DealsServiceHttpClient.kt     # implements PricingEngine
+    ├── InMemoryPricingEngine.kt      # test double for PricingEngine
+    └── KafkaEventPublisher.kt        # implements EventPublisher
+</code></pre><p><code>DealsServiceHttpClient.kt</code> and <code>InMemoryPricingEngine.kt</code> sit side by side — same port, two adapters, and <code>CalculateFinalPriceUseCase</code> never knows which one it&rsquo;s wired to.</p>
+<h3 id="the-composition-root">The composition root<a hidden class="anchor" aria-hidden="true" href="#the-composition-root">#</a></h3>
+<p>The composition root is the one place allowed to know about every layer at once — it exists purely to connect adapters to the ports they implement, and hand the wired-up use case to whatever triggers it:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-kotlin" data-lang="kotlin"><span style="display:flex;"><span><span style="color:#75715e">// CompositionRoot.kt
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">val</span> pricingEngine: PricingEngine = DealsServiceHttpClient(dealsServiceUrl)
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">val</span> useCase = CalculateFinalPriceUseCase(pricingEngine)
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">val</span> controller = PricingController(useCase)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>app.registerRoute(<span style="color:#e6db74">&#34;/price&#34;</span>, controller)
+</span></span></code></pre></div><p><code>CalculateFinalPriceUseCase</code> never sees <code>DealsServiceHttpClient</code> by name anywhere else in the codebase — it just receives something satisfying <code>PricingEngine</code>. Swap that one line in a test (<code>InMemoryPricingEngine(...)</code> instead), and nothing else changes.</p>
+<h3 id="enforcing-it-with-architecture-tests">Enforcing it with architecture tests<a hidden class="anchor" aria-hidden="true" href="#enforcing-it-with-architecture-tests">#</a></h3>
+<p>Folder structure alone doesn&rsquo;t stop a violation — nothing prevents someone from importing <code>DealsServiceHttpClient.kt</code> directly inside <code>DiscountCalculator.kt</code> except discipline, and discipline doesn&rsquo;t scale. A rule that lives only in a document is, to an agent or a new teammate, a suggestion.</p>
+<p>Architecture tests make the boundary a build failure instead of a hope. A rule like <em>&ldquo;nothing in <code>pricing.domain</code> may depend on <code>pricing.infrastructure</code>&rdquo;</em> can be codified with tools like <strong>ArchUnit</strong> or <strong>Konsist</strong> on the JVM/Kotlin side. Run in CI, this catches the two anti-patterns from the Hexagonal article automatically:</p>
+<ol>
+<li>An inbound adapter importing an outbound adapter directly, skipping the core.</li>
+<li>An inner layer (domain) importing an outer one (infrastructure).</li>
+</ol>
+<p>Boundaries tell you <em>where</em> something is allowed to sit; conventions help with <em>how</em> it&rsquo;s written inside that boundary. Architecture tests are what make the &ldquo;where&rdquo; non-negotiable.</p>
+<h2 id="use-cases">Use Cases<a hidden class="anchor" aria-hidden="true" href="#use-cases">#</a></h2>
+<p>The question &ldquo;does my domain benefit from this?&rdquo; isn&rsquo;t really about industry or tech stack — it comes down to a handful of structural properties. When a domain has most of these, hexagonal architecture earns its keep. When it has none of them, it&rsquo;s overhead for no reason.</p>
+<h3 id="what-makes-a-domain-a-good-fit">What makes a domain a good fit<a hidden class="anchor" aria-hidden="true" href="#what-makes-a-domain-a-good-fit">#</a></h3>
+<p><strong>1. The business logic is genuinely non-trivial and likely to change.</strong>
+If the core computation is a one-line formula that nobody will ever argue about, there&rsquo;s little to protect. But domains where a business expert and an engineer would genuinely debate an edge case — tax rules that vary by region, eligibility rules with exceptions, risk scores combining multiple weighted signals — have real logic worth isolating, testing, and evolving independently of everything around it.</p>
+<p><strong>2. It depends on something external that&rsquo;s volatile or likely to be swapped.</strong>
+A domain that talks to exactly one stable thing it will never replace doesn&rsquo;t benefit much from a port/adapter seam. One that depends on a service, a vendor, or a data source that&rsquo;s realistically going to change — a pricing engine switching data providers, a fraud system swapping risk-signal vendors, a notification service changing delivery channels — benefits enormously, because the domain logic stays untouched when the dependency changes.</p>
+<p><strong>3. Multiple callers need to drive the same logic differently.</strong>
+When the same business logic needs to be triggered from a web request, an admin tool, a batch job, and an event consumer, hexagonal architecture gives each of those its own inbound adapter hitting one shared core — instead of the logic being copy-pasted (and slowly drifting) across each entry point.</p>
+<p><strong>4. Correctness carries real consequences.</strong>
+Domains where a bug has a direct financial, legal, or safety cost are exactly where exhaustive, fast, deterministic unit tests matter most — and that&rsquo;s only possible when the domain has zero dependency on a database or network call during testing.</p>
+<p><strong>5. The domain will outlive any one implementation detail around it.</strong>
+Logic that&rsquo;s expected to live for years, touched by many engineers, while the infrastructure around it gets replatformed every couple of years, benefits from ports that let the core survive those replatforms untouched.</p>
+<h3 id="what-it-brings-in">What it brings in<a hidden class="anchor" aria-hidden="true" href="#what-it-brings-in">#</a></h3>
+<p>Across all of these, the payoff looks the same:</p>
+<ul>
+<li><strong>Isolated correctness</strong> — core logic tested with pure, fast unit tests, with no network or database involved and no flaky integration test standing between a real bug and someone noticing it.</li>
+<li><strong>Swappability without fear</strong> — a vendor, data source, or underlying service can be replaced with a new adapter, with zero changes to the logic that depends on it.</li>
+<li><strong>Parallel development</strong> — one team builds the domain logic against an agreed port while another builds the adapter that implements it, without blocking each other on a shared understanding alone.</li>
+<li><strong>A stable seam for multiple consumers</strong> — every caller (web, admin, batch, events) drives the same core through its own inbound adapter, instead of the same logic being re-implemented and drifting apart across entry points.</li>
+<li><strong>Protection against infrastructure churn</strong> — the business rules that took months to get right survive a replatform, a vendor migration, or a new data source, because none of that was ever visible to the domain in the first place.</li>
+</ul>
+<h2 id="when-to-use-it">When to Use It<a hidden class="anchor" aria-hidden="true" href="#when-to-use-it">#</a></h2>
+<p>The real question isn&rsquo;t a checklist — it&rsquo;s a short conversation with yourself about what you&rsquo;re building.</p>
+<p>Start with the logic: would a business person have opinions about it, argue an edge case, ask for an exception next quarter? If it&rsquo;s genuinely just &ldquo;subtract this from that,&rdquo; no architecture fixes that, and you should keep it simple. If you can already picture that Slack argument, there&rsquo;s a domain here worth protecting.</p>
+<p>Then look at what it depends on. A dependency you fully control and will never replace doesn&rsquo;t need a seam. One that lives on someone else&rsquo;s roadmap — a vendor, another team&rsquo;s service, something already swapped once — is worth separating from now, before a migration forces the issue.</p>
+<p>Think about who calls it. One caller today is fine as-is. If you can already see a second one coming, that&rsquo;s the moment to build the core once and let both be adapters — otherwise the second caller just copies the first, and they quietly drift apart.</p>
+<p>Picture the cost of a mistake. A wrong price, a bad approval, a skipped safety check — if that&rsquo;s expensive or legally awkward, you want logic you can test exhaustively and fast, with nothing external in the way.</p>
+<p>And notice where this sits in the codebase&rsquo;s story. Pulling something out of a tangle because it&rsquo;s become painful to touch is exactly the moment to do this deliberately, since you&rsquo;re already deciding what&rsquo;s core anyway.</p>
+<p>If most of these point the same way, that&rsquo;s not a maybe — it&rsquo;s earned its place. If only one or two do, it&rsquo;s fine to wait until the pressure actually shows up.</p>
+<h2 id="when-not-to-use-it">When Not to Use It<a hidden class="anchor" aria-hidden="true" href="#when-not-to-use-it">#</a></h2>
+<p>The same conversation, run in reverse, usually gives you the answer faster than any new reasoning would.</p>
+<p>If the logic is simple enough that no one would argue about it, if the dependency it talks to will never realistically change, if there&rsquo;s only ever going to be one caller, if a mistake here is cheap to notice and fix, and if nothing is forcing an extraction — there&rsquo;s nothing to protect yet. The boundary would just be ceremony around code that isn&rsquo;t under any real pressure.</p>
+<p>This is also the honest case for most CRUD apps, small internal tools, prototypes, and short-lived scripts: the overhead — more files, more indirection, a steeper read for anyone new — costs more than it returns. Add the structure when the pressure shows up, not before.</p>
+<h2 id="takeaway">Takeaway<a hidden class="anchor" aria-hidden="true" href="#takeaway">#</a></h2>
+<p>Hexagonal architecture and DDD aren&rsquo;t a style to apply everywhere by default — they&rsquo;re a response to specific pressure: logic worth protecting, a dependency likely to move, more than one caller, a mistake that would actually cost something. When that pressure is real, the payoff is concrete, not theoretical — a domain you can test in milliseconds with no database in sight, a dependency you can swap by writing one new adapter, and a boundary that survives replatforms because it was never aware of the thing being replaced.</p>
+<p>None of that comes from a folder structure alone. The composition root is what wires it together, and architecture tests are what keep the boundary honest once more than one person is touching the code — a rule that only lives in a doc is a suggestion, not a guarantee.</p>
+<h2 id="exercise">Exercise<a hidden class="anchor" aria-hidden="true" href="#exercise">#</a></h2>
+<p>Domain for this one: a <strong>Library Lending</strong> system. No pricing, no money — just books, members, and loans. Should take about an hour; pseudocode or any language is fine, the goal is applying the structure, not shipping production code.</p>
+<p><strong>The domain, in one paragraph:</strong> A <code>Member</code> can borrow a <code>Book</code> by creating a <code>Loan</code>, due back in 14 days. A member can&rsquo;t borrow if they already have 3 active loans, or if they have any overdue loan. Book availability (is a copy currently in stock, how many copies exist) is tracked by a separate Catalog system elsewhere in the company — your service doesn&rsquo;t own that data, only asks for it.</p>
+<p><strong>1. Model the domain (10 min)</strong>
+Define <code>Book</code> (value object — ISBN + title), <code>Member</code>, and <code>Loan</code> as the aggregate (member + book + due date). Decide: does <code>Loan</code> enforce the due-date math itself, or does something else? Write just the shapes, no logic yet.</p>
+<p><strong>2. Write the eligibility rule as a domain service (10 min)</strong>
+<code>LoanEligibilityChecker</code> — given a member&rsquo;s current loans, decide if they&rsquo;re allowed to borrow another book. Encode both rules: max 3 active loans, zero overdue loans. Pure function, no I/O.</p>
+<p><strong>3. Declare a domain port (10 min)</strong>
+The Catalog system (checking if a copy is available) is external — Pricing&rsquo;s <code>PricingEngine</code> is the model to follow here. Name the port, decide what it returns, and make sure the domain layer has no idea whether it&rsquo;s HTTP, gRPC, or a database behind it.</p>
+<p><strong>4. Write the use case (15 min)</strong>
+<code>CheckoutBookUseCase</code> — orchestrates: ask the Catalog port if a copy&rsquo;s available, run <code>LoanEligibilityChecker</code>, create the <code>Loan</code> if both pass, return a result (or a clear rejection reason if either check fails).</p>
+<p><strong>5. Write two adapters for the same port (10 min)</strong>
+One that would call a real Catalog service (stub the actual network call, just show the shape), and one in-memory fake preloaded with a few books, for tests. Prove to yourself the use case doesn&rsquo;t change between them.</p>
+<p><strong>6. Wire it in a composition root (5 min)</strong>
+One file, connecting one adapter to the port and handing the use case to a trivial inbound trigger (a CLI command or a single function call is enough — no need for a real HTTP server).</p>
+<p><strong>Stretch goal, if you have extra time:</strong> write one architecture-style rule, even as a comment or a manual check, that would fail if someone imported your Catalog adapter directly inside <code>LoanEligibilityChecker</code>. You don&rsquo;t need a real tool wired up — just articulate the rule precisely enough that it <em>could</em> be automated.</p>
+<p>By the end you should have the same shape as the Pricing example — domain, application, a port, two adapters, and a composition root — just proven out on a domain you built yourself in under an hour.</p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+      <li><a href="http://localhost:1313/tags/hexagona/">Hexagona</a></li>
+      <li><a href="http://localhost:1313/tags/ddd/">Ddd</a></li>
+      <li><a href="http://localhost:1313/tags/domian/">Domian</a></li>
+    </ul>
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="http://localhost:1313/">Welcome to Prafull&#39;s blog</a></span> · 
+
+    
+    
+    <span>
+        Powered by
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                target.scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                target.scrollIntoView();
+            }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
+        }
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+<script>
+    document.querySelectorAll('pre > code').forEach((codeblock) => {
+        const container = codeblock.parentNode.parentNode;
+
+        const copybutton = document.createElement('button');
+        copybutton.classList.add('copy-code');
+        copybutton.innerHTML = 'copy';
+
+        function copyingDone() {
+            copybutton.innerHTML = 'copied!';
+            setTimeout(() => {
+                copybutton.innerHTML = 'copy';
+            }, 2000);
+        }
+
+        copybutton.addEventListener('click', (cb) => {
+            if ('clipboard' in navigator) {
+                navigator.clipboard.writeText(codeblock.textContent);
+                copyingDone();
+                return;
+            }
+
+            const range = document.createRange();
+            range.selectNodeContents(codeblock);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            try {
+                document.execCommand('copy');
+                copyingDone();
+            } catch (e) { };
+            selection.removeRange(range);
+        });
+
+        if (container.classList.contains("highlight")) {
+            container.appendChild(copybutton);
+        } else if (container.parentNode.firstChild == container) {
+            
+        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
+            
+            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
+        } else {
+            
+            codeblock.parentNode.appendChild(copybutton);
+        }
+    });
+</script>
+</body>
+
+</html>
